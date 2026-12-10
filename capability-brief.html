@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>THE LUXURY LORD — 1-Page Enterprise Turnkey Capability Brief (KO/EN · V10_40CUTS)</title>
+<style>
+  :root {
+    --ink: #0f172a;
+    --ink-2: #334155;
+    --muted: #64748b;
+    --line: #cbd5e1;
+    --line-soft: #e2e8f0;
+    --paper: #ffffff;
+    --bg: #eef2f6;
+    --subtle: #f8fafc;
+    --primary: #1d4ed8;
+    --primary-soft: #eff6ff;
+    --emerald: #047857;
+    --emerald-soft: #ecfdf5;
+    --amber: #b45309;
+    --amber-soft: #fffbeb;
+    --font: "Pretendard Variable", "Pretendard", "Inter", "Noto Sans CJK KR", "Noto Sans KR", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    --mono: "JetBrains Mono", "Cascadia Mono", "SFMono-Regular", Consolas, monospace;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font);
+    font-size: 12px;
+    line-height: 1.42;
+    word-break: keep-all;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  a { color: inherit; text-decoration: none; }
+  button { font-family: inherit; }
+
+  /* Floating Screen Toolbar (Hidden in Print) */
+  .toolbar {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(15, 23, 42, 0.95);
+    backdrop-filter: blur(8px);
+    color: #fff;
+    border-bottom: 1px solid #334155;
+    padding: 10px 18px;
+  }
+  .toolbar-inner {
+    max-width: 980px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .tb-brand {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 12.5px;
+    font-weight: 800;
+  }
+  .tb-pill {
+    font-family: var(--mono);
+    font-size: 10.5px;
+    background: rgba(59, 130, 246, 0.25);
+    border: 1px solid rgba(96, 165, 250, 0.5);
+    color: #bfdbfe;
+    padding: 2px 8px;
+    border-radius: 999px;
+  }
+  .tb-controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .mode-group {
+    display: inline-flex;
+    background: #1e293b;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    padding: 2px;
+  }
+  .mode-btn {
+    border: none;
+    background: transparent;
+    color: #cbd5e1;
+    font-size: 11.5px;
+    font-weight: 750;
+    padding: 5px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  .mode-btn.active {
+    background: #ffffff;
+    color: #0f172a;
+  }
+  .tb-btn {
+    border: 1px solid #475569;
+    background: #1e293b;
+    color: #f8fafc;
+    font-size: 11.5px;
+    font-weight: 750;
+    padding: 6px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  .tb-btn:hover { background: #334155; }
+  .tb-btn.primary {
+    background: #2563eb;
+    border-color: #60a5fa;
+    color: #ffffff;
+  }
+  .tb-btn.primary:hover { background: #1d4ed8; }
+
+  /* A4 Sheet Wrapper on Screen */
+  .stage-wrap {
+    max-width: 840px;
+    margin: 20px auto 36px;
+    padding: 0 14px;
+    display: grid;
+    gap: 22px;
+  }
+  .sheet {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    box-shadow: 0 16px 40px -12px rgba(15, 23, 42, 0.14);
+    padding: 22px 26px;
+    display: none;
+    flex-direction: column;
+    gap: 11px;
+  }
+  .sheet.visible {
+    display: flex;
+  }
+
+  /* Header Block */
+  .sheet-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 14px;
+    border-bottom: 2px solid var(--ink);
+    padding-bottom: 9px;
+  }
+  .kicker {
+    font-family: var(--mono);
+    font-size: 9.8px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    color: var(--primary);
+    text-transform: uppercase;
+  }
+  .headline {
+    font-size: 18.5px;
+    font-weight: 900;
+    letter-spacing: -0.025em;
+    line-height: 1.22;
+    color: var(--ink);
+    margin-top: 2px;
+  }
+  .subline {
+    font-size: 11.2px;
+    color: var(--ink-2);
+    margin-top: 3px;
+  }
+  .entity-box {
+    text-align: right;
+    font-family: var(--mono);
+    font-size: 9.8px;
+    color: var(--ink-2);
+    line-height: 1.48;
+    white-space: nowrap;
+    background: var(--subtle);
+    border: 1px solid var(--line-soft);
+    border-radius: 7px;
+    padding: 6px 10px;
+  }
+  .entity-box strong {
+    color: var(--ink);
+    font-size: 10.5px;
+  }
+
+  /* 4 KPI Strip */
+  .kpi-strip {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+  }
+  .kpi-cell {
+    background: var(--subtle);
+    border: 1px solid var(--line-soft);
+    border-left: 3px solid var(--primary);
+    border-radius: 6px;
+    padding: 6px 9px;
+  }
+  .kpi-cell.emerald { border-left-color: var(--emerald); }
+  .kpi-cell small {
+    display: block;
+    font-size: 9.6px;
+    color: var(--muted);
+    font-weight: 700;
+  }
+  .kpi-cell strong {
+    display: block;
+    font-size: 13.5px;
+    font-weight: 900;
+    color: var(--ink);
+    letter-spacing: -0.02em;
+    margin: 1px 0;
+  }
+  .kpi-cell span {
+    display: block;
+    font-family: var(--mono);
+    font-size: 9.2px;
+    color: var(--emerald);
+    font-weight: 700;
+  }
+
+  /* Section Headings */
+  .sec-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 4px;
+  }
+  .sec-title {
+    font-size: 11.8px;
+    font-weight: 900;
+    color: var(--ink);
+    letter-spacing: -0.01em;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .sec-num {
+    display: inline-grid;
+    place-items: center;
+    width: 17px;
+    height: 17px;
+    border-radius: 4px;
+    background: var(--ink);
+    color: #fff;
+    font-family: var(--mono);
+    font-size: 9.5px;
+    font-weight: 800;
+  }
+  .sec-tag {
+    font-family: var(--mono);
+    font-size: 9.5px;
+    font-weight: 750;
+    color: var(--primary);
+    background: var(--primary-soft);
+    border: 1px solid #bfdbfe;
+    padding: 1.5px 7px;
+    border-radius: 999px;
+  }
+
+  /* V10_40CUTS 10-Suite Compact Matrix */
+  .suite-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 10.4px;
+    border: 1px solid var(--line);
+  }
+  .suite-table th {
+    background: #f1f5f9;
+    color: var(--ink);
+    font-weight: 800;
+    text-align: left;
+    padding: 4.5px 7px;
+    border-bottom: 1px solid var(--line);
+    font-size: 9.8px;
+  }
+  .suite-table td {
+    padding: 4.2px 7px;
+    border-bottom: 1px solid var(--line-soft);
+    vertical-align: middle;
+  }
+  .suite-table tr:nth-child(even) td {
+    background: #fafcff;
+  }
+  .code-badge {
+    font-family: var(--mono);
+    font-size: 9.4px;
+    font-weight: 800;
+    color: var(--primary);
+    background: var(--primary-soft);
+    padding: 1px 5px;
+    border-radius: 4px;
+    white-space: nowrap;
+  }
+  .metric-mono {
+    font-family: var(--mono);
+    font-size: 9.7px;
+    font-weight: 750;
+    color: var(--emerald);
+    text-align: right;
+    white-space: nowrap;
+  }
+
+  /* Middle Two-Column Split: 48h Process + Turnkey Contract Terms */
+  .mid-grid {
+    display: grid;
+    grid-template-columns: 1.08fr 1fr;
+    gap: 12px;
+  }
+  .box-card {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 9px 11px;
+    background: #ffffff;
+  }
+  .step-list {
+    display: grid;
+    gap: 5px;
+    margin-top: 5px;
+  }
+  .step-row {
+    display: grid;
+    grid-template-columns: 74px 1fr;
+    gap: 7px;
+    align-items: baseline;
+    font-size: 10.4px;
+  }
+  .step-time {
+    font-family: var(--mono);
+    font-size: 9.4px;
+    font-weight: 800;
+    color: var(--primary);
+    background: var(--primary-soft);
+    border: 1px solid #bfdbfe;
+    border-radius: 4px;
+    padding: 1px 5px;
+    text-align: center;
+  }
+  .term-list {
+    list-style: none;
+    display: grid;
+    gap: 5px;
+    margin-top: 5px;
+    font-size: 10.4px;
+  }
+  .term-list li {
+    padding-left: 11px;
+    position: relative;
+  }
+  .term-list li::before {
+    content: "▪";
+    position: absolute;
+    left: 0;
+    color: var(--emerald);
+    font-weight: 900;
+  }
+
+  /* Bottom 3 Direct Conversion Hubs with Real Scannable QR SVGs */
+  .qr-hub-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 9px;
+  }
+  .qr-card {
+    display: grid;
+    grid-template-columns: 58px 1fr;
+    gap: 9px;
+    align-items: center;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 7px 9px;
+    background: var(--subtle);
+  }
+  .qr-card.highlight {
+    background: var(--primary-soft);
+    border-color: #93c5fd;
+  }
+  .qr-svg {
+    width: 58px;
+    height: 58px;
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    background: #fff;
+    display: block;
+  }
+  .qr-meta small {
+    display: block;
+    font-family: var(--mono);
+    font-size: 9px;
+    font-weight: 800;
+    color: var(--primary);
+    text-transform: uppercase;
+  }
+  .qr-meta strong {
+    display: block;
+    font-size: 11px;
+    font-weight: 850;
+    color: var(--ink);
+    margin: 1px 0;
+  }
+  .qr-meta p {
+    font-size: 9.6px;
+    color: var(--ink-2);
+    line-height: 1.32;
+  }
+  .qr-url {
+    display: inline-block;
+    margin-top: 2px;
+    font-family: var(--mono);
+    font-size: 8.9px;
+    font-weight: 750;
+    color: var(--primary);
+    text-decoration: underline;
+    word-break: break-all;
+  }
+
+  .sheet-foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 9.5px;
+    color: var(--muted);
+    border-top: 1px solid var(--line-soft);
+    padding-top: 5px;
+  }
+
+  .toast {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 90;
+    background: var(--ink);
+    color: #fff;
+    padding: 10px 15px;
+    border-radius: 9px;
+    font-size: 12px;
+    font-weight: 700;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.18s ease;
+  }
+  .toast.show { opacity: 1; }
+
+  @media (max-width: 760px) {
+    .kpi-strip { grid-template-columns: repeat(2, 1fr); }
+    .mid-grid, .qr-hub-grid { grid-template-columns: 1fr; }
+    .sheet-head { flex-direction: column; }
+    .entity-box { text-align: left; width: 100%; }
+  }
+
+  /* Strict A4 1-Page Print / PDF Optimization */
+  @page {
+    size: A4 portrait;
+    margin: 7mm 9.5mm;
+  }
+  @media print {
+    html, body {
+      background: #ffffff !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      font-size: 11px !important;
+      line-height: 1.34 !important;
+    }
+    .no-print {
+      display: none !important;
+    }
+    .stage-wrap {
+      max-width: 100% !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      gap: 0 !important;
+    }
+    .sheet {
+      border: none !important;
+      border-radius: 0 !important;
+      box-shadow: none !important;
+      padding: 0 !important;
+      gap: 6.5px !important;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .sheet.page-break-after {
+      break-after: page;
+      page-break-after: always;
+    }
+    .headline { font-size: 16.5px !important; }
+    .subline { font-size: 10.3px !important; }
+    .suite-table { font-size: 9.8px !important; }
+    .suite-table td, .suite-table th {
+      padding: 2.9px 5.5px !important;
+    }
+    .box-card { padding: 7px 9px !important; }
+    .step-row, .term-list { font-size: 9.8px !important; gap: 3.5px !important; }
+    .qr-card { padding: 5.5px 8px !important; grid-template-columns: 50px 1fr !important; }
+    .qr-svg { width: 50px !important; height: 50px !important; }
+  }
+</style>
+</head>
+<body>
+
+<header class="toolbar no-print">
+  <div class="toolbar-inner">
+    <div class="tb-brand">
+      <span>TLL HOUSE · 1-PAGE CAPABILITY BRIEF</span>
+      <span class="tb-pill">A4 PRINT-READY · V10_40CUTS</span>
+    </div>
+    <div class="tb-controls">
+      <div class="mode-group" role="group" aria-label="Language & Print Mode">
+        <button type="button" class="mode-btn active" id="btn-mode-ko">한국어 (1p)</button>
+        <button type="button" class="mode-btn" id="btn-mode-en">English (1p)</button>
+        <button type="button" class="mode-btn" id="btn-mode-dual">한·영 양면 (2p)</button>
+      </div>
+      <a href="./index.html" class="tb-btn" id="btn-back-showcase">← V10 10종 쇼케이스</a>
+      <a href="./assets/TLL_ENTERPRISE_1PAGE_CAPABILITY_KO.pdf" download="TLL_ENTERPRISE_1PAGE_CAPABILITY_KO.pdf" class="tb-btn" id="btn-dl-ko-direct">KO 1p PDF ⬇</a>
+      <a href="./assets/TLL_ENTERPRISE_1PAGE_CAPABILITY_EN.pdf" download="TLL_ENTERPRISE_1PAGE_CAPABILITY_EN.pdf" class="tb-btn" id="btn-dl-en-direct">EN 1p PDF ⬇</a>
+      <button type="button" class="tb-btn" id="btn-copy-pitch">5분 즉응 제안문 복사</button>
+      <button type="button" class="tb-btn primary" id="btn-print-pdf">A4 1페이지 인쇄 / PDF 저장</button>
+    </div>
+  </div>
+</header>
+
+<main class="stage-wrap">
+  <!-- ==================== KOREAN 1-PAGE SHEET ==================== -->
+  <article class="sheet visible" id="sheet-ko" lang="ko">
+    <header class="sheet-head">
+      <div>
+        <div class="kicker">ENTERPRISE TURNKEY ENGINEERING BRIEF · V10_40CUTS VERIFIED</div>
+        <h1 class="headline">더 럭셔리 로드 (TLL HOUSE) — 100% 원격 · 1인 단독 총괄 엔터프라이즈 턴키 역량서</h1>
+        <p class="subline">다인원 파견·소통 누수 없이 단일 풀스택 아키텍트가 기획·DB·백엔드·복식정산·보안·배포까지 직접 완공하며, <strong>계약 전 48시간 내 작동 웹 시안</strong>으로 먼저 검증합니다.</p>
+      </div>
+      <div class="entity-box">
+        <strong>THE LUXURY LORD (더 럭셔리 로드)</strong><br/>
+        사업자등록번호: 849-09-03410<br/>
+        D-U-N-S® Number: 696-696-021<br/>
+        Direct: hello@tllhouse.com
+      </div>
+    </header>
+
+    <section class="kpi-strip">
+      <div class="kpi-cell">
+        <small>검증 완공 엔터프라이즈 레퍼런스</small>
+        <strong>10대 산업군 · 40컷</strong>
+        <span>97~98/100 PASS · 콘솔에러 0건</span>
+      </div>
+      <div class="kpi-cell emerald">
+        <small>발주 리스크 제로 선검증 SLA</small>
+        <strong>48시간 작동 시안</strong>
+        <span>계약 확정 전 실동작 URL 선제공</span>
+      </div>
+      <div class="kpi-cell">
+        <small>수행 체제 · 아키텍트 참여율</small>
+        <strong>100% 원격 · 단독 총괄</strong>
+        <span>재하도급 0% · 의사소통 단일 창구</span>
+      </div>
+      <div class="kpi-cell emerald">
+        <small>금융·정산·보안 엔지니어링 표준</small>
+        <strong>복식원장 오차 ₩0</strong>
+        <span>Atomic CAS 락 · AES-256 · RBAC</span>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-bar">
+        <h2 class="sec-title"><span class="sec-num">1</span> V10_40CUTS 10대 산업군 프로덕트급 완공 아키텍처 매트릭스</h2>
+        <span class="sec-tag">전 종 실구동 UI · 4단 엔지니어링 명세 완비</span>
+      </div>
+      <table class="suite-table">
+        <thead>
+          <tr>
+            <th style="width:66px">코드</th>
+            <th style="width:155px">산업 도메인</th>
+            <th>핵심 구현 아키텍처 및 엔지니어링 스펙 (참여율 100% 단독 완공)</th>
+            <th style="width:148px;text-align:right">검증된 정량 KPI</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="code-badge">SUITE 01</span></td>
+            <td><strong>사내 ERP · eHR 정산</strong></td>
+            <td>다거점 장비 예약 유한상태머신(구간 충돌 잠금) · 교대/초과근무 2단계 스테이징 정산 · RBAC 마스킹</td>
+            <td class="metric-mono">중복예약 0건 · 마감 -78%</td>
+          </tr>
+          <tr>
+            <td><span class="code-badge">SUITE 02</span></td>
+            <td><strong>AI 문서 RAG · K8s Ops</strong></td>
+            <td>ACL 보안 필터 하이브리드 RAG(BM25+Vector RRF) · Airflow/DBT 컬럼 리니지 · ArgoCD 카나리 롤백</td>
+            <td class="metric-mono">인용정확도 96.8% · 롤백 4.2s</td>
+          </tr>
+          <tr>
+            <td><span class="code-badge">SUITE 03</span></td>
+            <td><strong>핀테크 · 300DPI 에디터</strong></td>
+            <td>무중단 블루-그린 금리·수수료 공시 스왑 · 간편결제 대사 원장 · HTML5 Canvas 멀티레이어 벡터 편집기</td>
+            <td class="metric-mono">공시중단 0ms · 300DPI 검수</td>
+          </tr>
+          <tr>
+            <td><span class="code-badge">SUITE 04</span></td>
+            <td><strong>커머스 · 입찰 크롤러</strong></td>
+            <td>토큰 버킷 분산 워커 풀 · DOM 개편 자가치유(Self-Healing) 파서 · 최저가 역전·품절 이상치 경보/CSV</td>
+            <td class="metric-mono">파싱 99.7% · 감지평균 18s</td>
+          </tr>
+          <tr>
+            <td><span class="code-badge">SUITE 05</span></td>
+            <td><strong>브랜드 광고 자동화</strong></td>
+            <td>식약처·공정위 표시광고법 금칙어 문맥 교정기 · 릴스/쇼츠 9:16 UI 세이프존 검증 · 골든타임 예약 큐</td>
+            <td class="metric-mono">심의반려 -91% · 공수 -85%</td>
+          </tr>
+          <tr>
+            <td><span class="code-badge">SUITE 06</span></td>
+            <td><strong>B2B SaaS 구독·분배정산</strong></td>
+            <td>시트 증감 초 단위 일할(Proration) 과금 · PG 웹훅 멱등성 키 · 미납 Dunning 재시도 · 파트너 복식원장</td>
+            <td class="metric-mono">미납회수 81.4% · 오차 ₩0</td>
+          </tr>
+          <tr>
+            <td><span class="code-badge">SUITE 07</span></td>
+            <td><strong>스마트공장 IoT · PdM</strong></td>
+            <td>OPC-UA/MQTT 엣지 링버퍼 수집 · 베어링 실시간 FFT 진동 스펙트럼 이상탐지 · RUL 감속 인터락/WO</td>
+            <td class="metric-mono">돌발정지 -74% · OEE 91.8%</td>
+          </tr>
+          <tr>
+            <td><span class="code-badge">SUITE 08</span></td>
+            <td><strong>병의원 예약 · 복식수납</strong></td>
+            <td>전문의·장비 CAS 슬롯 잠금 &amp; 대기열 3초 자동 승격 · HL7 FHIR 조건부 전자문진(AES-256) · 실손 패키저</td>
+            <td class="metric-mono">노쇼 -84% · 원내대기 -81%</td>
+          </tr>
+          <tr>
+            <td><span class="code-badge">SUITE 09</span></td>
+            <td><strong>3PL 물류 WMS · 운임정산</strong></td>
+            <td>멀티 화주사 유통기한 FEFO 재고 할당 · S-Shape 웨이브 &amp; GS1 바코드 송장 인터락 · CBM 부피운임 EDI 대사</td>
+            <td class="metric-mono">오출고 -98% · 142 UPH</td>
+          </tr>
+          <tr>
+            <td><span class="code-badge">SUITE 10</span></td>
+            <td><strong>에듀테크 LMS · 수료증</strong></td>
+            <td>서명 HLS 5초 세그먼트 비트맵 진도 판정(스킵 차단) · 평생교육법 자동 환불/강사배분 · SHA-256 전자수료증</td>
+            <td class="metric-mono">완강률 86.4% · 정산 -88%</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="mid-grid">
+      <div class="box-card">
+        <div class="sec-bar">
+          <h2 class="sec-title"><span class="sec-num">2</span> 48시간 작동 시안 선제공 &amp; 턴키 완공 프로세스</h2>
+        </div>
+        <div class="step-list">
+          <div class="step-row">
+            <span class="step-time">01 · 0~4h</span>
+            <div><strong>병목 해부 &amp; 베이스 매칭</strong>: 요구사항·정산 규칙 진단 후 V10 아키텍처 매핑</div>
+          </div>
+          <div class="step-row">
+            <span class="step-time">02 · 4~48h</span>
+            <div><strong>실동작 웹 시안 선제공</strong>: 문서가 아닌 귀사 핵심 화면·로직 작동 URL 우선 검증</div>
+          </div>
+          <div class="step-row">
+            <span class="step-time">03 · W1~W3</span>
+            <div><strong>1인 단독 풀스택 구축</strong>: DB·API·프론트·복식원장·RBAC 암호화 단일 창구 직결 구현</div>
+          </div>
+          <div class="step-row">
+            <span class="step-time">04 · W3~W4</span>
+            <div><strong>E2E 검수 &amp; 100% 인계</strong>: 자동화 테스트 통과, 프로덕션 배포 및 원본 소스 전량 이관</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="box-card">
+        <div class="sec-bar">
+          <h2 class="sec-title"><span class="sec-num">3</span> 100% 원격 · 1인 단독 총괄 턴키 계약 조건</h2>
+        </div>
+        <ul class="term-list">
+          <li><strong>수행 원칙</strong>: 100% 원격 외주 도급 완제품 납품 (상주·파견·재하도급 0%, 대표 아키텍트 직접 완공)</li>
+          <li><strong>선검증 안전장치</strong>: 48시간 내 작동 시안을 직접 클릭·검증한 뒤 마일스톤 본 계약 확정</li>
+          <li><strong>유연한 정산·에스크로</strong>: 세금계산서 · 국내/글로벌 법인카드 듀얼 PG · 플랫폼 에스크로 완벽 대응</li>
+          <li><strong>지식재산권·유지보수</strong>: 납품 원본 Git 저장소·DB 스키마·배포 스크립트 100% 발주사 귀속 및 안정화 지원</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-bar">
+        <h2 class="sec-title"><span class="sec-num">4</span> 실시간 무료 진단 · 스타터 코드킷 · 48시간 작동 시안 직결 채널 (QR 스캔 또는 링크 클릭)</h2>
+        <span class="sec-tag">ISO/IEC 18004 REAL QR VERIFIED</span>
+      </div>
+      <div class="qr-hub-grid">
+        <a class="qr-card" href="https://outwork.tllhouse.com/" target="_blank" rel="noopener">
+          <svg class="qr-svg" viewBox="0 0 29 29" shape-rendering="crispEdges" aria-label="outwork QR"><rect width="100%" height="100%" fill="#ffffff"/><path d="M2,2h1v1h-1zM3,2h1v1h-1zM4,2h1v1h-1zM5,2h1v1h-1zM6,2h1v1h-1zM7,2h1v1h-1zM8,2h1v1h-1zM11,2h1v1h-1zM12,2h1v1h-1zM14,2h1v1h-1zM15,2h1v1h-1zM16,2h1v1h-1zM17,2h1v1h-1zM20,2h1v1h-1zM21,2h1v1h-1zM22,2h1v1h-1zM23,2h1v1h-1zM24,2h1v1h-1zM25,2h1v1h-1zM26,2h1v1h-1zM2,3h1v1h-1zM8,3h1v1h-1zM12,3h1v1h-1zM13,3h1v1h-1zM14,3h1v1h-1zM15,3h1v1h-1zM16,3h1v1h-1zM17,3h1v1h-1zM20,3h1v1h-1zM26,3h1v1h-1zM2,4h1v1h-1zM4,4h1v1h-1zM5,4h1v1h-1zM6,4h1v1h-1zM8,4h1v1h-1zM10,4h1v1h-1zM11,4h1v1h-1zM12,4h1v1h-1zM13,4h1v1h-1zM16,4h1v1h-1zM20,4h1v1h-1zM22,4h1v1h-1zM23,4h1v1h-1zM24,4h1v1h-1zM26,4h1v1h-1zM2,5h1v1h-1zM4,5h1v1h-1zM5,5h1v1h-1zM6,5h1v1h-1zM8,5h1v1h-1zM11,5h1v1h-1zM12,5h1v1h-1zM16,5h1v1h-1zM17,5h1v1h-1zM18,5h1v1h-1zM20,5h1v1h-1zM22,5h1v1h-1zM23,5h1v1h-1zM24,5h1v1h-1zM26,5h1v1h-1zM2,6h1v1h-1zM4,6h1v1h-1zM5,6h1v1h-1zM6,6h1v1h-1zM8,6h1v1h-1zM12,6h1v1h-1zM13,6h1v1h-1zM14,6h1v1h-1zM15,6h1v1h-1zM16,6h1v1h-1zM17,6h1v1h-1zM20,6h1v1h-1zM22,6h1v1h-1zM23,6h1v1h-1zM24,6h1v1h-1zM26,6h1v1h-1zM2,7h1v1h-1zM8,7h1v1h-1zM11,7h1v1h-1zM13,7h1v1h-1zM14,7h1v1h-1zM15,7h1v1h-1zM16,7h1v1h-1zM17,7h1v1h-1zM20,7h1v1h-1zM26,7h1v1h-1zM2,8h1v1h-1zM3,8h1v1h-1zM4,8h1v1h-1zM5,8h1v1h-1zM6,8h1v1h-1zM7,8h1v1h-1zM8,8h1v1h-1zM10,8h1v1h-1zM12,8h1v1h-1zM14,8h1v1h-1zM16,8h1v1h-1zM18,8h1v1h-1zM20,8h1v1h-1zM21,8h1v1h-1zM22,8h1v1h-1zM23,8h1v1h-1zM24,8h1v1h-1zM25,8h1v1h-1zM26,8h1v1h-1zM10,9h1v1h-1zM11,9h1v1h-1zM12,9h1v1h-1zM13,9h1v1h-1zM14,9h1v1h-1zM15,9h1v1h-1zM18,9h1v1h-1zM2,10h1v1h-1zM3,10h1v1h-1zM4,10h1v1h-1zM6,10h1v1h-1zM7,10h1v1h-1zM8,10h1v1h-1zM9,10h1v1h-1zM10,10h1v1h-1zM12,10h1v1h-1zM13,10h1v1h-1zM14,10h1v1h-1zM15,10h1v1h-1zM17,10h1v1h-1zM18,10h1v1h-1zM19,10h1v1h-1zM20,10h1v1h-1zM24,10h1v1h-1zM2,11h1v1h-1zM3,11h1v1h-1zM6,11h1v1h-1zM7,11h1v1h-1zM9,11h1v1h-1zM10,11h1v1h-1zM12,11h1v1h-1zM14,11h1v1h-1zM20,11h1v1h-1zM26,11h1v1h-1zM2,12h1v1h-1zM3,12h1v1h-1zM4,12h1v1h-1zM5,12h1v1h-1zM8,12h1v1h-1zM11,12h1v1h-1zM16,12h1v1h-1zM19,12h1v1h-1zM20,12h1v1h-1zM21,12h1v1h-1zM24,12h1v1h-1zM25,12h1v1h-1zM26,12h1v1h-1zM3,13h1v1h-1zM10,13h1v1h-1zM14,13h1v1h-1zM15,13h1v1h-1zM22,13h1v1h-1zM25,13h1v1h-1zM2,14h1v1h-1zM3,14h1v1h-1zM5,14h1v1h-1zM7,14h1v1h-1zM8,14h1v1h-1zM9,14h1v1h-1zM10,14h1v1h-1zM13,14h1v1h-1zM14,14h1v1h-1zM15,14h1v1h-1zM17,14h1v1h-1zM18,14h1v1h-1zM19,14h1v1h-1zM20,14h1v1h-1zM23,14h1v1h-1zM25,14h1v1h-1zM26,14h1v1h-1zM3,15h1v1h-1zM5,15h1v1h-1zM9,15h1v1h-1zM10,15h1v1h-1zM14,15h1v1h-1zM18,15h1v1h-1zM20,15h1v1h-1zM23,15h1v1h-1zM26,15h1v1h-1zM2,16h1v1h-1zM4,16h1v1h-1zM5,16h1v1h-1zM6,16h1v1h-1zM7,16h1v1h-1zM8,16h1v1h-1zM10,16h1v1h-1zM15,16h1v1h-1zM18,16h1v1h-1zM19,16h1v1h-1zM20,16h1v1h-1zM21,16h1v1h-1zM24,16h1v1h-1zM25,16h1v1h-1zM26,16h1v1h-1zM3,17h1v1h-1zM4,17h1v1h-1zM9,17h1v1h-1zM11,17h1v1h-1zM12,17h1v1h-1zM15,17h1v1h-1zM16,17h1v1h-1zM19,17h1v1h-1zM22,17h1v1h-1zM25,17h1v1h-1zM2,18h1v1h-1zM5,18h1v1h-1zM8,18h1v1h-1zM11,18h1v1h-1zM14,18h1v1h-1zM15,18h1v1h-1zM18,18h1v1h-1zM19,18h1v1h-1zM20,18h1v1h-1zM21,18h1v1h-1zM22,18h1v1h-1zM23,18h1v1h-1zM10,19h1v1h-1zM12,19h1v1h-1zM14,19h1v1h-1zM15,19h1v1h-1zM16,19h1v1h-1zM18,19h1v1h-1zM22,19h1v1h-1zM23,19h1v1h-1zM25,19h1v1h-1zM26,19h1v1h-1zM2,20h1v1h-1zM3,20h1v1h-1zM4,20h1v1h-1zM5,20h1v1h-1zM6,20h1v1h-1zM7,20h1v1h-1zM8,20h1v1h-1zM10,20h1v1h-1zM11,20h1v1h-1zM14,20h1v1h-1zM17,20h1v1h-1zM18,20h1v1h-1zM20,20h1v1h-1zM22,20h1v1h-1zM23,20h1v1h-1zM25,20h1v1h-1zM26,20h1v1h-1zM2,21h1v1h-1zM8,21h1v1h-1zM10,21h1v1h-1zM11,21h1v1h-1zM14,21h1v1h-1zM15,21h1v1h-1zM16,21h1v1h-1zM18,21h1v1h-1zM22,21h1v1h-1zM23,21h1v1h-1zM2,22h1v1h-1zM4,22h1v1h-1zM5,22h1v1h-1zM6,22h1v1h-1zM8,22h1v1h-1zM10,22h1v1h-1zM11,22h1v1h-1zM13,22h1v1h-1zM14,22h1v1h-1zM15,22h1v1h-1zM18,22h1v1h-1zM19,22h1v1h-1zM20,22h1v1h-1zM21,22h1v1h-1zM22,22h1v1h-1zM23,22h1v1h-1zM25,22h1v1h-1zM2,23h1v1h-1zM4,23h1v1h-1zM5,23h1v1h-1zM6,23h1v1h-1zM8,23h1v1h-1zM11,23h1v1h-1zM12,23h1v1h-1zM15,23h1v1h-1zM16,23h1v1h-1zM18,23h1v1h-1zM21,23h1v1h-1zM22,23h1v1h-1zM23,23h1v1h-1zM24,23h1v1h-1zM2,24h1v1h-1zM4,24h1v1h-1zM5,24h1v1h-1zM6,24h1v1h-1zM8,24h1v1h-1zM10,24h1v1h-1zM15,24h1v1h-1zM16,24h1v1h-1zM17,24h1v1h-1zM19,24h1v1h-1zM22,24h1v1h-1zM26,24h1v1h-1zM2,25h1v1h-1zM8,25h1v1h-1zM10,25h1v1h-1zM11,25h1v1h-1zM13,25h1v1h-1zM14,25h1v1h-1zM15,25h1v1h-1zM16,25h1v1h-1zM17,25h1v1h-1zM18,25h1v1h-1zM22,25h1v1h-1zM23,25h1v1h-1zM25,25h1v1h-1zM2,26h1v1h-1zM3,26h1v1h-1zM4,26h1v1h-1zM5,26h1v1h-1zM6,26h1v1h-1zM7,26h1v1h-1zM8,26h1v1h-1zM10,26h1v1h-1zM11,26h1v1h-1zM12,26h1v1h-1zM14,26h1v1h-1zM15,26h1v1h-1zM17,26h1v1h-1zM18,26h1v1h-1zM19,26h1v1h-1zM21,26h1v1h-1zM25,26h1v1h-1zM26,26h1v1h-1z" fill="#0f172a"/></svg>
+          <div class="qr-meta">
+            <small>FREE DIAGNOSTIC HUB (66 PAGES)</small>
+            <strong>아웃워크 68+면 무료 진단 허브</strong>
+            <p>무설치 실무 웹툴 48종(ROI·견적·PG·세이프존) + 업종별 pSEO 20면 즉시 체험</p>
+            <span class="qr-url">outwork.tllhouse.com</span>
+          </div>
+        </a>
+
+        <a class="qr-card" href="https://aljjang95.github.io/tll-edge-starter-kits/" target="_blank" rel="noopener">
+          <svg class="qr-svg" viewBox="0 0 33 33" shape-rendering="crispEdges" aria-label="edgekits QR"><rect width="100%" height="100%" fill="#ffffff"/><path d="M2,2h1v1h-1zM3,2h1v1h-1zM4,2h1v1h-1zM5,2h1v1h-1zM6,2h1v1h-1zM7,2h1v1h-1zM8,2h1v1h-1zM11,2h1v1h-1zM12,2h1v1h-1zM14,2h1v1h-1zM15,2h1v1h-1zM16,2h1v1h-1zM17,2h1v1h-1zM18,2h1v1h-1zM21,2h1v1h-1zM24,2h1v1h-1zM25,2h1v1h-1zM26,2h1v1h-1zM27,2h1v1h-1zM28,2h1v1h-1zM29,2h1v1h-1zM30,2h1v1h-1zM2,3h1v1h-1zM8,3h1v1h-1zM12,3h1v1h-1zM13,3h1v1h-1zM14,3h1v1h-1zM15,3h1v1h-1zM16,3h1v1h-1zM17,3h1v1h-1zM18,3h1v1h-1zM19,3h1v1h-1zM20,3h1v1h-1zM21,3h1v1h-1zM24,3h1v1h-1zM30,3h1v1h-1zM2,4h1v1h-1zM4,4h1v1h-1zM5,4h1v1h-1zM6,4h1v1h-1zM8,4h1v1h-1zM10,4h1v1h-1zM11,4h1v1h-1zM12,4h1v1h-1zM13,4h1v1h-1zM22,4h1v1h-1zM24,4h1v1h-1zM26,4h1v1h-1zM27,4h1v1h-1zM28,4h1v1h-1zM30,4h1v1h-1zM2,5h1v1h-1zM4,5h1v1h-1zM5,5h1v1h-1zM6,5h1v1h-1zM8,5h1v1h-1zM11,5h1v1h-1zM12,5h1v1h-1zM16,5h1v1h-1zM17,5h1v1h-1zM20,5h1v1h-1zM24,5h1v1h-1zM26,5h1v1h-1zM27,5h1v1h-1zM28,5h1v1h-1zM30,5h1v1h-1zM2,6h1v1h-1zM4,6h1v1h-1zM5,6h1v1h-1zM6,6h1v1h-1zM8,6h1v1h-1zM12,6h1v1h-1zM13,6h1v1h-1zM14,6h1v1h-1zM17,6h1v1h-1zM20,6h1v1h-1zM21,6h1v1h-1zM24,6h1v1h-1zM26,6h1v1h-1zM27,6h1v1h-1zM28,6h1v1h-1zM30,6h1v1h-1zM2,7h1v1h-1zM8,7h1v1h-1zM11,7h1v1h-1zM13,7h1v1h-1zM14,7h1v1h-1zM17,7h1v1h-1zM18,7h1v1h-1zM21,7h1v1h-1zM24,7h1v1h-1zM30,7h1v1h-1zM2,8h1v1h-1zM3,8h1v1h-1zM4,8h1v1h-1zM5,8h1v1h-1zM6,8h1v1h-1zM7,8h1v1h-1zM8,8h1v1h-1zM10,8h1v1h-1zM12,8h1v1h-1zM14,8h1v1h-1zM16,8h1v1h-1zM18,8h1v1h-1zM20,8h1v1h-1zM22,8h1v1h-1zM24,8h1v1h-1zM25,8h1v1h-1zM26,8h1v1h-1zM27,8h1v1h-1zM28,8h1v1h-1zM29,8h1v1h-1zM30,8h1v1h-1zM10,9h1v1h-1zM11,9h1v1h-1zM12,9h1v1h-1zM15,9h1v1h-1zM16,9h1v1h-1zM18,9h1v1h-1zM19,9h1v1h-1zM21,9h1v1h-1zM22,9h1v1h-1zM2,10h1v1h-1zM3,10h1v1h-1zM4,10h1v1h-1zM6,10h1v1h-1zM7,10h1v1h-1zM8,10h1v1h-1zM9,10h1v1h-1zM10,10h1v1h-1zM12,10h1v1h-1zM15,10h1v1h-1zM18,10h1v1h-1zM19,10h1v1h-1zM20,10h1v1h-1zM23,10h1v1h-1zM24,10h1v1h-1zM28,10h1v1h-1zM3,11h1v1h-1zM6,11h1v1h-1zM7,11h1v1h-1zM12,11h1v1h-1zM14,11h1v1h-1zM15,11h1v1h-1zM16,11h1v1h-1zM18,11h1v1h-1zM22,11h1v1h-1zM23,11h1v1h-1zM24,11h1v1h-1zM27,11h1v1h-1zM30,11h1v1h-1zM2,12h1v1h-1zM4,12h1v1h-1zM6,12h1v1h-1zM8,12h1v1h-1zM9,12h1v1h-1zM11,12h1v1h-1zM14,12h1v1h-1zM18,12h1v1h-1zM19,12h1v1h-1zM24,12h1v1h-1zM28,12h1v1h-1zM29,12h1v1h-1zM30,12h1v1h-1zM2,13h1v1h-1zM4,13h1v1h-1zM5,13h1v1h-1zM6,13h1v1h-1zM7,13h1v1h-1zM10,13h1v1h-1zM13,13h1v1h-1zM14,13h1v1h-1zM15,13h1v1h-1zM17,13h1v1h-1zM18,13h1v1h-1zM19,13h1v1h-1zM21,13h1v1h-1zM25,13h1v1h-1zM26,13h1v1h-1zM29,13h1v1h-1zM2,14h1v1h-1zM5,14h1v1h-1zM7,14h1v1h-1zM8,14h1v1h-1zM15,14h1v1h-1zM18,14h1v1h-1zM19,14h1v1h-1zM21,14h1v1h-1zM22,14h1v1h-1zM23,14h1v1h-1zM24,14h1v1h-1zM27,14h1v1h-1zM29,14h1v1h-1zM30,14h1v1h-1zM3,15h1v1h-1zM4,15h1v1h-1zM5,15h1v1h-1zM10,15h1v1h-1zM11,15h1v1h-1zM14,15h1v1h-1zM15,15h1v1h-1zM18,15h1v1h-1zM22,15h1v1h-1zM23,15h1v1h-1zM24,15h1v1h-1zM27,15h1v1h-1zM30,15h1v1h-1zM3,16h1v1h-1zM4,16h1v1h-1zM5,16h1v1h-1zM7,16h1v1h-1zM8,16h1v1h-1zM10,16h1v1h-1zM16,16h1v1h-1zM20,16h1v1h-1zM23,16h1v1h-1zM27,16h1v1h-1zM29,16h1v1h-1zM30,16h1v1h-1zM4,17h1v1h-1zM5,17h1v1h-1zM6,17h1v1h-1zM9,17h1v1h-1zM10,17h1v1h-1zM12,17h1v1h-1zM13,17h1v1h-1zM15,17h1v1h-1zM16,17h1v1h-1zM17,17h1v1h-1zM18,17h1v1h-1zM19,17h1v1h-1zM20,17h1v1h-1zM22,17h1v1h-1zM23,17h1v1h-1zM24,17h1v1h-1zM25,17h1v1h-1zM26,17h1v1h-1zM27,17h1v1h-1zM29,17h1v1h-1zM8,18h1v1h-1zM11,18h1v1h-1zM13,18h1v1h-1zM14,18h1v1h-1zM15,18h1v1h-1zM18,18h1v1h-1zM19,18h1v1h-1zM22,18h1v1h-1zM23,18h1v1h-1zM24,18h1v1h-1zM27,18h1v1h-1zM29,18h1v1h-1zM30,18h1v1h-1zM3,19h1v1h-1zM5,19h1v1h-1zM6,19h1v1h-1zM11,19h1v1h-1zM12,19h1v1h-1zM14,19h1v1h-1zM15,19h1v1h-1zM16,19h1v1h-1zM18,19h1v1h-1zM22,19h1v1h-1zM23,19h1v1h-1zM24,19h1v1h-1zM27,19h1v1h-1zM28,19h1v1h-1zM30,19h1v1h-1zM2,20h1v1h-1zM4,20h1v1h-1zM5,20h1v1h-1zM6,20h1v1h-1zM7,20h1v1h-1zM8,20h1v1h-1zM9,20h1v1h-1zM10,20h1v1h-1zM11,20h1v1h-1zM15,20h1v1h-1zM16,20h1v1h-1zM19,20h1v1h-1zM22,20h1v1h-1zM23,20h1v1h-1zM24,20h1v1h-1zM26,20h1v1h-1zM29,20h1v1h-1zM30,20h1v1h-1zM3,21h1v1h-1zM4,21h1v1h-1zM6,21h1v1h-1zM7,21h1v1h-1zM12,21h1v1h-1zM15,21h1v1h-1zM17,21h1v1h-1zM18,21h1v1h-1zM19,21h1v1h-1zM20,21h1v1h-1zM22,21h1v1h-1zM24,21h1v1h-1zM26,21h1v1h-1zM27,21h1v1h-1zM29,21h1v1h-1zM2,22h1v1h-1zM7,22h1v1h-1zM8,22h1v1h-1zM11,22h1v1h-1zM12,22h1v1h-1zM13,22h1v1h-1zM14,22h1v1h-1zM15,22h1v1h-1zM17,22h1v1h-1zM18,22h1v1h-1zM19,22h1v1h-1zM20,22h1v1h-1zM21,22h1v1h-1zM22,22h1v1h-1zM23,22h1v1h-1zM24,22h1v1h-1zM25,22h1v1h-1zM26,22h1v1h-1zM10,23h1v1h-1zM11,23h1v1h-1zM12,23h1v1h-1zM14,23h1v1h-1zM15,23h1v1h-1zM16,23h1v1h-1zM21,23h1v1h-1zM22,23h1v1h-1zM26,23h1v1h-1zM28,23h1v1h-1zM29,23h1v1h-1zM30,23h1v1h-1zM2,24h1v1h-1zM3,24h1v1h-1zM4,24h1v1h-1zM5,24h1v1h-1zM6,24h1v1h-1zM7,24h1v1h-1zM8,24h1v1h-1zM10,24h1v1h-1zM12,24h1v1h-1zM18,24h1v1h-1zM19,24h1v1h-1zM21,24h1v1h-1zM22,24h1v1h-1zM24,24h1v1h-1zM26,24h1v1h-1zM27,24h1v1h-1zM29,24h1v1h-1zM30,24h1v1h-1zM2,25h1v1h-1zM8,25h1v1h-1zM10,25h1v1h-1zM13,25h1v1h-1zM14,25h1v1h-1zM15,25h1v1h-1zM17,25h1v1h-1zM18,25h1v1h-1zM19,25h1v1h-1zM20,25h1v1h-1zM21,25h1v1h-1zM22,25h1v1h-1zM26,25h1v1h-1zM27,25h1v1h-1zM29,25h1v1h-1zM30,25h1v1h-1zM2,26h1v1h-1zM4,26h1v1h-1zM5,26h1v1h-1zM6,26h1v1h-1zM8,26h1v1h-1zM10,26h1v1h-1zM11,26h1v1h-1zM12,26h1v1h-1zM13,26h1v1h-1zM14,26h1v1h-1zM15,26h1v1h-1zM17,26h1v1h-1zM18,26h1v1h-1zM19,26h1v1h-1zM22,26h1v1h-1zM23,26h1v1h-1zM24,26h1v1h-1zM25,26h1v1h-1zM26,26h1v1h-1zM30,26h1v1h-1zM2,27h1v1h-1zM4,27h1v1h-1zM5,27h1v1h-1zM6,27h1v1h-1zM8,27h1v1h-1zM12,27h1v1h-1zM15,27h1v1h-1zM18,27h1v1h-1zM19,27h1v1h-1zM20,27h1v1h-1zM23,27h1v1h-1zM25,27h1v1h-1zM26,27h1v1h-1zM28,27h1v1h-1zM30,27h1v1h-1zM2,28h1v1h-1zM4,28h1v1h-1zM5,28h1v1h-1zM6,28h1v1h-1zM8,28h1v1h-1zM10,28h1v1h-1zM14,28h1v1h-1zM18,28h1v1h-1zM21,28h1v1h-1zM22,28h1v1h-1zM23,28h1v1h-1zM25,28h1v1h-1zM26,28h1v1h-1zM27,28h1v1h-1zM30,28h1v1h-1zM2,29h1v1h-1zM8,29h1v1h-1zM10,29h1v1h-1zM15,29h1v1h-1zM16,29h1v1h-1zM17,29h1v1h-1zM18,29h1v1h-1zM19,29h1v1h-1zM22,29h1v1h-1zM23,29h1v1h-1zM24,29h1v1h-1zM29,29h1v1h-1zM2,30h1v1h-1zM3,30h1v1h-1zM4,30h1v1h-1zM5,30h1v1h-1zM6,30h1v1h-1zM7,30h1v1h-1zM8,30h1v1h-1zM10,30h1v1h-1zM15,30h1v1h-1zM17,30h1v1h-1zM18,30h1v1h-1zM19,30h1v1h-1zM22,30h1v1h-1zM23,30h1v1h-1zM24,30h1v1h-1zM26,30h1v1h-1zM29,30h1v1h-1zM30,30h1v1h-1z" fill="#0f172a"/></svg>
+          <div class="qr-meta">
+            <small>CLOUDFLARE WORKERS ARCHITECTURE</small>
+            <strong>엣지 스타터 코드킷 (Dual-PG/GEO)</strong>
+            <p>듀얼 PG 결제 웹훅 &amp; AI 검색 최적화(llms.txt v2) 프로덕션 코드 아키텍처 검증</p>
+            <span class="qr-url">aljjang95.github.io/tll-edge-starter-kits</span>
+          </div>
+        </a>
+
+        <a class="qr-card highlight" href="https://tllhouse.com/apply/?kind=outsource&mode=48h" target="_blank" rel="noopener">
+          <svg class="qr-svg" viewBox="0 0 33 33" shape-rendering="crispEdges" aria-label="apply48h QR"><rect width="100%" height="100%" fill="#ffffff"/><path d="M2,2h1v1h-1zM3,2h1v1h-1zM4,2h1v1h-1zM5,2h1v1h-1zM6,2h1v1h-1zM7,2h1v1h-1zM8,2h1v1h-1zM11,2h1v1h-1zM12,2h1v1h-1zM13,2h1v1h-1zM17,2h1v1h-1zM21,2h1v1h-1zM24,2h1v1h-1zM25,2h1v1h-1zM26,2h1v1h-1zM27,2h1v1h-1zM28,2h1v1h-1zM29,2h1v1h-1zM30,2h1v1h-1zM2,3h1v1h-1zM8,3h1v1h-1zM11,3h1v1h-1zM13,3h1v1h-1zM17,3h1v1h-1zM19,3h1v1h-1zM21,3h1v1h-1zM22,3h1v1h-1zM24,3h1v1h-1zM30,3h1v1h-1zM2,4h1v1h-1zM4,4h1v1h-1zM5,4h1v1h-1zM6,4h1v1h-1zM8,4h1v1h-1zM10,4h1v1h-1zM12,4h1v1h-1zM14,4h1v1h-1zM20,4h1v1h-1zM22,4h1v1h-1zM24,4h1v1h-1zM26,4h1v1h-1zM27,4h1v1h-1zM28,4h1v1h-1zM30,4h1v1h-1zM2,5h1v1h-1zM4,5h1v1h-1zM5,5h1v1h-1zM6,5h1v1h-1zM8,5h1v1h-1zM11,5h1v1h-1zM14,5h1v1h-1zM16,5h1v1h-1zM17,5h1v1h-1zM18,5h1v1h-1zM20,5h1v1h-1zM21,5h1v1h-1zM24,5h1v1h-1zM26,5h1v1h-1zM27,5h1v1h-1zM28,5h1v1h-1zM30,5h1v1h-1zM2,6h1v1h-1zM4,6h1v1h-1zM5,6h1v1h-1zM6,6h1v1h-1zM8,6h1v1h-1zM11,6h1v1h-1zM12,6h1v1h-1zM13,6h1v1h-1zM14,6h1v1h-1zM15,6h1v1h-1zM16,6h1v1h-1zM17,6h1v1h-1zM21,6h1v1h-1zM24,6h1v1h-1zM26,6h1v1h-1zM27,6h1v1h-1zM28,6h1v1h-1zM30,6h1v1h-1zM2,7h1v1h-1zM8,7h1v1h-1zM12,7h1v1h-1zM13,7h1v1h-1zM16,7h1v1h-1zM17,7h1v1h-1zM18,7h1v1h-1zM19,7h1v1h-1zM21,7h1v1h-1zM22,7h1v1h-1zM24,7h1v1h-1zM30,7h1v1h-1zM2,8h1v1h-1zM3,8h1v1h-1zM4,8h1v1h-1zM5,8h1v1h-1zM6,8h1v1h-1zM7,8h1v1h-1zM8,8h1v1h-1zM10,8h1v1h-1zM12,8h1v1h-1zM14,8h1v1h-1zM16,8h1v1h-1zM18,8h1v1h-1zM20,8h1v1h-1zM22,8h1v1h-1zM24,8h1v1h-1zM25,8h1v1h-1zM26,8h1v1h-1zM27,8h1v1h-1zM28,8h1v1h-1zM29,8h1v1h-1zM30,8h1v1h-1zM10,9h1v1h-1zM13,9h1v1h-1zM14,9h1v1h-1zM15,9h1v1h-1zM16,9h1v1h-1zM17,9h1v1h-1zM18,9h1v1h-1zM19,9h1v1h-1zM22,9h1v1h-1zM2,10h1v1h-1zM3,10h1v1h-1zM4,10h1v1h-1zM6,10h1v1h-1zM7,10h1v1h-1zM8,10h1v1h-1zM9,10h1v1h-1zM10,10h1v1h-1zM15,10h1v1h-1zM19,10h1v1h-1zM21,10h1v1h-1zM22,10h1v1h-1zM23,10h1v1h-1zM24,10h1v1h-1zM28,10h1v1h-1zM2,11h1v1h-1zM6,11h1v1h-1zM7,11h1v1h-1zM9,11h1v1h-1zM11,11h1v1h-1zM15,11h1v1h-1zM16,11h1v1h-1zM18,11h1v1h-1zM23,11h1v1h-1zM24,11h1v1h-1zM27,11h1v1h-1zM30,11h1v1h-1zM2,12h1v1h-1zM4,12h1v1h-1zM5,12h1v1h-1zM6,12h1v1h-1zM7,12h1v1h-1zM8,12h1v1h-1zM9,12h1v1h-1zM10,12h1v1h-1zM12,12h1v1h-1zM23,12h1v1h-1zM26,12h1v1h-1zM28,12h1v1h-1zM29,12h1v1h-1zM30,12h1v1h-1zM4,13h1v1h-1zM7,13h1v1h-1zM9,13h1v1h-1zM10,13h1v1h-1zM11,13h1v1h-1zM12,13h1v1h-1zM13,13h1v1h-1zM14,13h1v1h-1zM15,13h1v1h-1zM16,13h1v1h-1zM18,13h1v1h-1zM19,13h1v1h-1zM21,13h1v1h-1zM22,13h1v1h-1zM24,13h1v1h-1zM25,13h1v1h-1zM26,13h1v1h-1zM29,13h1v1h-1zM2,14h1v1h-1zM7,14h1v1h-1zM8,14h1v1h-1zM9,14h1v1h-1zM10,14h1v1h-1zM12,14h1v1h-1zM13,14h1v1h-1zM15,14h1v1h-1zM17,14h1v1h-1zM18,14h1v1h-1zM19,14h1v1h-1zM21,14h1v1h-1zM22,14h1v1h-1zM23,14h1v1h-1zM24,14h1v1h-1zM27,14h1v1h-1zM29,14h1v1h-1zM30,14h1v1h-1zM2,15h1v1h-1zM4,15h1v1h-1zM5,15h1v1h-1zM7,15h1v1h-1zM9,15h1v1h-1zM10,15h1v1h-1zM12,15h1v1h-1zM15,15h1v1h-1zM16,15h1v1h-1zM18,15h1v1h-1zM20,15h1v1h-1zM22,15h1v1h-1zM24,15h1v1h-1zM27,15h1v1h-1zM30,15h1v1h-1zM3,16h1v1h-1zM4,16h1v1h-1zM7,16h1v1h-1zM8,16h1v1h-1zM9,16h1v1h-1zM10,16h1v1h-1zM12,16h1v1h-1zM15,16h1v1h-1zM16,16h1v1h-1zM20,16h1v1h-1zM23,16h1v1h-1zM24,16h1v1h-1zM26,16h1v1h-1zM27,16h1v1h-1zM29,16h1v1h-1zM30,16h1v1h-1zM4,17h1v1h-1zM6,17h1v1h-1zM9,17h1v1h-1zM10,17h1v1h-1zM13,17h1v1h-1zM14,17h1v1h-1zM15,17h1v1h-1zM17,17h1v1h-1zM18,17h1v1h-1zM19,17h1v1h-1zM20,17h1v1h-1zM22,17h1v1h-1zM26,17h1v1h-1zM27,17h1v1h-1zM29,17h1v1h-1zM2,18h1v1h-1zM3,18h1v1h-1zM4,18h1v1h-1zM6,18h1v1h-1zM8,18h1v1h-1zM10,18h1v1h-1zM14,18h1v1h-1zM15,18h1v1h-1zM17,18h1v1h-1zM19,18h1v1h-1zM20,18h1v1h-1zM21,18h1v1h-1zM22,18h1v1h-1zM23,18h1v1h-1zM24,18h1v1h-1zM27,18h1v1h-1zM29,18h1v1h-1zM30,18h1v1h-1zM4,19h1v1h-1zM5,19h1v1h-1zM7,19h1v1h-1zM9,19h1v1h-1zM14,19h1v1h-1zM15,19h1v1h-1zM22,19h1v1h-1zM24,19h1v1h-1zM27,19h1v1h-1zM28,19h1v1h-1zM30,19h1v1h-1zM2,20h1v1h-1zM4,20h1v1h-1zM5,20h1v1h-1zM8,20h1v1h-1zM10,20h1v1h-1zM11,20h1v1h-1zM12,20h1v1h-1zM14,20h1v1h-1zM15,20h1v1h-1zM16,20h1v1h-1zM18,20h1v1h-1zM19,20h1v1h-1zM24,20h1v1h-1zM26,20h1v1h-1zM29,20h1v1h-1zM30,20h1v1h-1zM3,21h1v1h-1zM5,21h1v1h-1zM7,21h1v1h-1zM11,21h1v1h-1zM13,21h1v1h-1zM14,21h1v1h-1zM15,21h1v1h-1zM16,21h1v1h-1zM17,21h1v1h-1zM18,21h1v1h-1zM19,21h1v1h-1zM20,21h1v1h-1zM24,21h1v1h-1zM26,21h1v1h-1zM27,21h1v1h-1zM29,21h1v1h-1zM2,22h1v1h-1zM4,22h1v1h-1zM5,22h1v1h-1zM7,22h1v1h-1zM8,22h1v1h-1zM11,22h1v1h-1zM14,22h1v1h-1zM15,22h1v1h-1zM18,22h1v1h-1zM19,22h1v1h-1zM20,22h1v1h-1zM22,22h1v1h-1zM23,22h1v1h-1zM24,22h1v1h-1zM25,22h1v1h-1zM26,22h1v1h-1zM10,23h1v1h-1zM11,23h1v1h-1zM12,23h1v1h-1zM14,23h1v1h-1zM15,23h1v1h-1zM18,23h1v1h-1zM20,23h1v1h-1zM21,23h1v1h-1zM22,23h1v1h-1zM26,23h1v1h-1zM28,23h1v1h-1zM29,23h1v1h-1zM30,23h1v1h-1zM2,24h1v1h-1zM3,24h1v1h-1zM4,24h1v1h-1zM5,24h1v1h-1zM6,24h1v1h-1zM7,24h1v1h-1zM8,24h1v1h-1zM10,24h1v1h-1zM18,24h1v1h-1zM19,24h1v1h-1zM21,24h1v1h-1zM22,24h1v1h-1zM24,24h1v1h-1zM26,24h1v1h-1zM27,24h1v1h-1zM29,24h1v1h-1zM30,24h1v1h-1zM2,25h1v1h-1zM8,25h1v1h-1zM10,25h1v1h-1zM12,25h1v1h-1zM14,25h1v1h-1zM15,25h1v1h-1zM16,25h1v1h-1zM18,25h1v1h-1zM19,25h1v1h-1zM20,25h1v1h-1zM22,25h1v1h-1zM26,25h1v1h-1zM27,25h1v1h-1zM30,25h1v1h-1zM2,26h1v1h-1zM4,26h1v1h-1zM5,26h1v1h-1zM6,26h1v1h-1zM8,26h1v1h-1zM10,26h1v1h-1zM13,26h1v1h-1zM14,26h1v1h-1zM15,26h1v1h-1zM16,26h1v1h-1zM17,26h1v1h-1zM18,26h1v1h-1zM19,26h1v1h-1zM22,26h1v1h-1zM23,26h1v1h-1zM24,26h1v1h-1zM25,26h1v1h-1zM26,26h1v1h-1zM30,26h1v1h-1zM2,27h1v1h-1zM4,27h1v1h-1zM5,27h1v1h-1zM6,27h1v1h-1zM8,27h1v1h-1zM12,27h1v1h-1zM14,27h1v1h-1zM15,27h1v1h-1zM18,27h1v1h-1zM21,27h1v1h-1zM22,27h1v1h-1zM25,27h1v1h-1zM26,27h1v1h-1zM28,27h1v1h-1zM30,27h1v1h-1zM2,28h1v1h-1zM4,28h1v1h-1zM5,28h1v1h-1zM6,28h1v1h-1zM8,28h1v1h-1zM10,28h1v1h-1zM15,28h1v1h-1zM19,28h1v1h-1zM20,28h1v1h-1zM21,28h1v1h-1zM25,28h1v1h-1zM26,28h1v1h-1zM27,28h1v1h-1zM30,28h1v1h-1zM2,29h1v1h-1zM8,29h1v1h-1zM10,29h1v1h-1zM11,29h1v1h-1zM12,29h1v1h-1zM13,29h1v1h-1zM14,29h1v1h-1zM15,29h1v1h-1zM17,29h1v1h-1zM19,29h1v1h-1zM20,29h1v1h-1zM21,29h1v1h-1zM22,29h1v1h-1zM25,29h1v1h-1zM29,29h1v1h-1zM2,30h1v1h-1zM3,30h1v1h-1zM4,30h1v1h-1zM5,30h1v1h-1zM6,30h1v1h-1zM7,30h1v1h-1zM8,30h1v1h-1zM10,30h1v1h-1zM11,30h1v1h-1zM12,30h1v1h-1zM13,30h1v1h-1zM14,30h1v1h-1zM15,30h1v1h-1zM17,30h1v1h-1zM18,30h1v1h-1zM19,30h1v1h-1zM22,30h1v1h-1zM23,30h1v1h-1zM24,30h1v1h-1zM25,30h1v1h-1zM26,30h1v1h-1zM27,30h1v1h-1zM29,30h1v1h-1zM30,30h1v1h-1z" fill="#1d4ed8"/></svg>
+          <div class="qr-meta">
+            <small>48-HOUR PROTOTYPE DESK (PRIMARY CTA)</small>
+            <strong>본진 48시간 외주 수주 데스크</strong>
+            <p>만들고 싶은 결과만 남기면 48시간 내 작동 웹 시안과 확정 턴키 견적을 직통 제안</p>
+            <span class="qr-url">tllhouse.com/apply/?kind=outsource&amp;mode=48h</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <footer class="sheet-foot">
+      <span>© THE LUXURY LORD (TLL HOUSE) · 100% Remote Solo Full-Stack Enterprise Turnkey Studio</span>
+      <span>크로스 허브: tllhouse.com · outwork.tllhouse.com · club.tllhouse.com · whitelabel.tllhouse.com</span>
+    </footer>
+  </article>
+
+  <!-- ==================== ENGLISH 1-PAGE SHEET ==================== -->
+  <article class="sheet" id="sheet-en" lang="en">
+    <header class="sheet-head">
+      <div>
+        <div class="kicker">ENTERPRISE TURNKEY CAPABILITY BRIEF · V10_40CUTS VERIFIED</div>
+        <h1 class="headline">THE LUXURY LORD (TLL HOUSE) — 100% Remote · Solo Full-Stack Turnkey Studio</h1>
+        <p class="subline">Zero agency handoff loss or subcontracting. One principal full-stack architect designs, builds, and deploys your production system—proven first with a <strong>working web prototype within 48 hours</strong>.</p>
+      </div>
+      <div class="entity-box">
+        <strong>THE LUXURY LORD (TLL HOUSE)</strong><br/>
+        KR Business Reg: 849-09-03410<br/>
+        D-U-N-S® Number: 696-696-021<br/>
+        Direct: hello@tllhouse.com
+      </div>
+    </header>
+
+    <section class="kpi-strip">
+      <div class="kpi-cell">
+        <small>Verified Production Reference Suites</small>
+        <strong>10 Verticals · 40 Cuts</strong>
+        <span>97~98/100 Audit · 0 Console Errors</span>
+      </div>
+      <div class="kpi-cell emerald">
+        <small>De-Risked Pre-Contract SLA</small>
+        <strong>48-Hour Prototype</strong>
+        <span>Live Working URL Before Kickoff</span>
+      </div>
+      <div class="kpi-cell">
+        <small>Execution &amp; Engineering Ownership</small>
+        <strong>100% Solo Turnkey</strong>
+        <span>100% Remote · Single Point of Contact</span>
+      </div>
+      <div class="kpi-cell emerald">
+        <small>Financial &amp; Security Grade</small>
+        <strong>Zero-Drift Ledger</strong>
+        <span>Double-Entry · Atomic CAS · AES-256</span>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-bar">
+        <h2 class="sec-title"><span class="sec-num">1</span> V10_40CUTS Production-Grade Reference Architecture Matrix (10 Enterprise Verticals)</h2>
+        <span class="sec-tag">100% Solo Architect Ownership · 4-Stage Engineering Specs</span>
+      </div>
+      <table class="suite-table">
+        <thead>
+          <tr>
+            <th style="width:66px">Suite</th>
+            <th style="width:162px">Enterprise Vertical</th>
+            <th>Core System Architecture &amp; State Engineering Highlights</th>
+            <th style="width:150px;text-align:right">Verified Benchmark</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="code-badge">SUITE 01</span></td>
+            <td><strong>Cloud ERP &amp; eHR Staging</strong></td>
+            <td>Interval-locked asset reservation FSM, two-phase shift/overtime payroll staging ledger, RBAC PII masking</td>
+            <td class="metric-mono">0 Collisions · -78% Close</td>
+          </tr>
+          <tr>
+            <td><span class="code-badge">SUITE 02</span></td>
+            <td><strong>Hybrid RAG &amp; K8s Canary</strong></td>
+            <td>Pre-filtered ACL Hybrid RAG (BM25+Vector RRF), Airflow/DBT column lineage SLA, ArgoCD auto-rollback</td>
+            <td class="metric-mono">96.8% Cited · 4.2s Rollback</td>
+          </tr>
+          <tr>
+            <td><span class="code-badge">SUITE 03</span></td>
+            <td><strong>Fintech &amp; 300DPI Vector</strong></td>
+            <td>Atomic Blue-Green rate disclosure swap, payment reconciliation ledger, multi-layer 300DPI Canvas editor</td>
+            <td class="metric-mono">0ms Cutover · 300DPI QA</td>
+          </tr>
+          <tr>
+            <td><span class="code-badge">SUITE 04</span></td>
+            <td><strong>Commerce &amp; Bid Crawler</strong></td>
+            <td>Token-bucket distributed crawler pool, self-healing DOM parser, price-undercut/stockout alerts &amp; CSV</td>
+            <td class="metric-mono">99.7% Parse · 18s Alert</td>
+          </tr>
+          <tr>
+            <td><span class="code-badge">SUITE 05</span></td>
+            <td><strong>Ad-Law &amp; 9:16 Studio</strong></td>
+            <td>Regulatory ad-copy scanner &amp; safe rewriter, Reels/Shorts/TikTok 9:16 UI safe-zone check, golden-time queue</td>
+            <td class="metric-mono">-91% Rejects · -85% QA</td>
+          </tr>
+          <tr>
+            <td><span class="code-badge">SUITE 06</span></td>
+            <td><strong>B2B SaaS Proration Billing</strong></td>
+            <td>Exact integer seat proration, idempotent PG webhook lock, smart dunning retry, 3-way partner split ledger</td>
+            <td class="metric-mono">81.4% Dunning · ₩0 Drift</td>
+          </tr>
+          <tr>
+            <td><span class="code-badge">SUITE 07</span></td>
+            <td><strong>Smart Factory IoT &amp; PdM</strong></td>
+            <td>OPC-UA/MQTT store-and-forward telemetry, real-time FFT bearing spectrum anomaly, RUL safety interlock</td>
+            <td class="metric-mono">-74% Downtime · 91.8% OEE</td>
+          </tr>
+          <tr>
+            <td><span class="code-badge">SUITE 08</span></td>
+            <td><strong>Clinic Booking &amp; Billing</strong></td>
+            <td>3-way CAS slot lock &amp; 3s waitlist auto-promotion, AES-256 HL7 FHIR conditional e-Intake, copay ledger</td>
+            <td class="metric-mono">-84% No-Show · -81% Wait</td>
+          </tr>
+          <tr>
+            <td><span class="code-badge">SUITE 09</span></td>
+            <td><strong>3PL WMS &amp; CBM Freight</strong></td>
+            <td>Multi-tenant FEFO LOT stock CAS invariants, S-shape wave &amp; GS1 barcode ZPL interlock, CBM EDI billing</td>
+            <td class="metric-mono">-98% Mis-Ship · 142 UPH</td>
+          </tr>
+          <tr>
+            <td><span class="code-badge">SUITE 10</span></td>
+            <td><strong>EdTech LMS &amp; Digital Cert</strong></td>
+            <td>Signed HLS 5s segment bitmap anti-seek progress, statutory refund &amp; pro-rata royalty ledger, SHA-256 cert</td>
+            <td class="metric-mono">86.4% Completion · -88% Ops</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="mid-grid">
+      <div class="box-card">
+        <div class="sec-bar">
+          <h2 class="sec-title"><span class="sec-num">2</span> 48-Hour Working Prototype &amp; Turnkey Delivery Workflow</h2>
+        </div>
+        <div class="step-list">
+          <div class="step-row">
+            <span class="step-time">01 · 0~4h</span>
+            <div><strong>Scope &amp; Base Mapping</strong>: Audit bottlenecks &amp; map onto proven V10 reference modules</div>
+          </div>
+          <div class="step-row">
+            <span class="step-time">02 · 4~48h</span>
+            <div><strong>Working Web Prototype</strong>: Deliver an interactive live URL of your core workflow before contract</div>
+          </div>
+          <div class="step-row">
+            <span class="step-time">03 · W1~W3</span>
+            <div><strong>Solo Full-Stack Build</strong>: Direct DB, API, UI, double-entry ledger &amp; RBAC crypto implementation</div>
+          </div>
+          <div class="step-row">
+            <span class="step-time">04 · W3~W4</span>
+            <div><strong>QA &amp; Full IP Handoff</strong>: Automated unit/E2E pass, cloud deploy, 100% Git repo &amp; runbook transfer</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="box-card">
+        <div class="sec-bar">
+          <h2 class="sec-title"><span class="sec-num">3</span> 100% Remote · Solo Full-Stack Turnkey Engagement Terms</h2>
+        </div>
+        <ul class="term-list">
+          <li><strong>Execution Model</strong>: 100% remote fixed-scope turnkey delivery (0% onsite dispatch, 0% outsourcing)</li>
+          <li><strong>Prototype-First Gate</strong>: Verify live UI, state transitions &amp; architecture in 48h prior to milestone kickoff</li>
+          <li><strong>Global Billing &amp; Escrow</strong>: Compatible with Contra, Upwork, corporate card Dual-PG (MoR), or B2B invoice</li>
+          <li><strong>Clean IP &amp; Reliability</strong>: Full source ownership, zero-drift integer accounting, and post-launch warranty</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-bar">
+        <h2 class="sec-title"><span class="sec-num">4</span> Direct Verification Hubs &amp; 48-Hour Prototype Application (Scan QR or Click Link)</h2>
+        <span class="sec-tag">ISO/IEC 18004 REAL QR VERIFIED</span>
+      </div>
+      <div class="qr-hub-grid">
+        <a class="qr-card" href="https://outwork.tllhouse.com/?lang=en" target="_blank" rel="noopener">
+          <svg class="qr-svg" viewBox="0 0 29 29" shape-rendering="crispEdges" aria-label="outwork QR"><rect width="100%" height="100%" fill="#ffffff"/><path d="M2,2h1v1h-1zM3,2h1v1h-1zM4,2h1v1h-1zM5,2h1v1h-1zM6,2h1v1h-1zM7,2h1v1h-1zM8,2h1v1h-1zM11,2h1v1h-1zM12,2h1v1h-1zM14,2h1v1h-1zM15,2h1v1h-1zM16,2h1v1h-1zM17,2h1v1h-1zM20,2h1v1h-1zM21,2h1v1h-1zM22,2h1v1h-1zM23,2h1v1h-1zM24,2h1v1h-1zM25,2h1v1h-1zM26,2h1v1h-1zM2,3h1v1h-1zM8,3h1v1h-1zM12,3h1v1h-1zM13,3h1v1h-1zM14,3h1v1h-1zM15,3h1v1h-1zM16,3h1v1h-1zM17,3h1v1h-1zM20,3h1v1h-1zM26,3h1v1h-1zM2,4h1v1h-1zM4,4h1v1h-1zM5,4h1v1h-1zM6,4h1v1h-1zM8,4h1v1h-1zM10,4h1v1h-1zM11,4h1v1h-1zM12,4h1v1h-1zM13,4h1v1h-1zM16,4h1v1h-1zM20,4h1v1h-1zM22,4h1v1h-1zM23,4h1v1h-1zM24,4h1v1h-1zM26,4h1v1h-1zM2,5h1v1h-1zM4,5h1v1h-1zM5,5h1v1h-1zM6,5h1v1h-1zM8,5h1v1h-1zM11,5h1v1h-1zM12,5h1v1h-1zM16,5h1v1h-1zM17,5h1v1h-1zM18,5h1v1h-1zM20,5h1v1h-1zM22,5h1v1h-1zM23,5h1v1h-1zM24,5h1v1h-1zM26,5h1v1h-1zM2,6h1v1h-1zM4,6h1v1h-1zM5,6h1v1h-1zM6,6h1v1h-1zM8,6h1v1h-1zM12,6h1v1h-1zM13,6h1v1h-1zM14,6h1v1h-1zM15,6h1v1h-1zM16,6h1v1h-1zM17,6h1v1h-1zM20,6h1v1h-1zM22,6h1v1h-1zM23,6h1v1h-1zM24,6h1v1h-1zM26,6h1v1h-1zM2,7h1v1h-1zM8,7h1v1h-1zM11,7h1v1h-1zM13,7h1v1h-1zM14,7h1v1h-1zM15,7h1v1h-1zM16,7h1v1h-1zM17,7h1v1h-1zM20,7h1v1h-1zM26,7h1v1h-1zM2,8h1v1h-1zM3,8h1v1h-1zM4,8h1v1h-1zM5,8h1v1h-1zM6,8h1v1h-1zM7,8h1v1h-1zM8,8h1v1h-1zM10,8h1v1h-1zM12,8h1v1h-1zM14,8h1v1h-1zM16,8h1v1h-1zM18,8h1v1h-1zM20,8h1v1h-1zM21,8h1v1h-1zM22,8h1v1h-1zM23,8h1v1h-1zM24,8h1v1h-1zM25,8h1v1h-1zM26,8h1v1h-1zM10,9h1v1h-1zM11,9h1v1h-1zM12,9h1v1h-1zM13,9h1v1h-1zM14,9h1v1h-1zM15,9h1v1h-1zM18,9h1v1h-1zM2,10h1v1h-1zM3,10h1v1h-1zM4,10h1v1h-1zM6,10h1v1h-1zM7,10h1v1h-1zM8,10h1v1h-1zM9,10h1v1h-1zM10,10h1v1h-1zM12,10h1v1h-1zM13,10h1v1h-1zM14,10h1v1h-1zM15,10h1v1h-1zM17,10h1v1h-1zM18,10h1v1h-1zM19,10h1v1h-1zM20,10h1v1h-1zM24,10h1v1h-1zM2,11h1v1h-1zM3,11h1v1h-1zM6,11h1v1h-1zM7,11h1v1h-1zM9,11h1v1h-1zM10,11h1v1h-1zM12,11h1v1h-1zM14,11h1v1h-1zM20,11h1v1h-1zM26,11h1v1h-1zM2,12h1v1h-1zM3,12h1v1h-1zM4,12h1v1h-1zM5,12h1v1h-1zM8,12h1v1h-1zM11,12h1v1h-1zM16,12h1v1h-1zM19,12h1v1h-1zM20,12h1v1h-1zM21,12h1v1h-1zM24,12h1v1h-1zM25,12h1v1h-1zM26,12h1v1h-1zM3,13h1v1h-1zM10,13h1v1h-1zM14,13h1v1h-1zM15,13h1v1h-1zM22,13h1v1h-1zM25,13h1v1h-1zM2,14h1v1h-1zM3,14h1v1h-1zM5,14h1v1h-1zM7,14h1v1h-1zM8,14h1v1h-1zM9,14h1v1h-1zM10,14h1v1h-1zM13,14h1v1h-1zM14,14h1v1h-1zM15,14h1v1h-1zM17,14h1v1h-1zM18,14h1v1h-1zM19,14h1v1h-1zM20,14h1v1h-1zM23,14h1v1h-1zM25,14h1v1h-1zM26,14h1v1h-1zM3,15h1v1h-1zM5,15h1v1h-1zM9,15h1v1h-1zM10,15h1v1h-1zM14,15h1v1h-1zM18,15h1v1h-1zM20,15h1v1h-1zM23,15h1v1h-1zM26,15h1v1h-1zM2,16h1v1h-1zM4,16h1v1h-1zM5,16h1v1h-1zM6,16h1v1h-1zM7,16h1v1h-1zM8,16h1v1h-1zM10,16h1v1h-1zM15,16h1v1h-1zM18,16h1v1h-1zM19,16h1v1h-1zM20,16h1v1h-1zM21,16h1v1h-1zM24,16h1v1h-1zM25,16h1v1h-1zM26,16h1v1h-1zM3,17h1v1h-1zM4,17h1v1h-1zM9,17h1v1h-1zM11,17h1v1h-1zM12,17h1v1h-1zM15,17h1v1h-1zM16,17h1v1h-1zM19,17h1v1h-1zM22,17h1v1h-1zM25,17h1v1h-1zM2,18h1v1h-1zM5,18h1v1h-1zM8,18h1v1h-1zM11,18h1v1h-1zM14,18h1v1h-1zM15,18h1v1h-1zM18,18h1v1h-1zM19,18h1v1h-1zM20,18h1v1h-1zM21,18h1v1h-1zM22,18h1v1h-1zM23,18h1v1h-1zM10,19h1v1h-1zM12,19h1v1h-1zM14,19h1v1h-1zM15,19h1v1h-1zM16,19h1v1h-1zM18,19h1v1h-1zM22,19h1v1h-1zM23,19h1v1h-1zM25,19h1v1h-1zM26,19h1v1h-1zM2,20h1v1h-1zM3,20h1v1h-1zM4,20h1v1h-1zM5,20h1v1h-1zM6,20h1v1h-1zM7,20h1v1h-1zM8,20h1v1h-1zM10,20h1v1h-1zM11,20h1v1h-1zM14,20h1v1h-1zM17,20h1v1h-1zM18,20h1v1h-1zM20,20h1v1h-1zM22,20h1v1h-1zM23,20h1v1h-1zM25,20h1v1h-1zM26,20h1v1h-1zM2,21h1v1h-1zM8,21h1v1h-1zM10,21h1v1h-1zM11,21h1v1h-1zM14,21h1v1h-1zM15,21h1v1h-1zM16,21h1v1h-1zM18,21h1v1h-1zM22,21h1v1h-1zM23,21h1v1h-1zM2,22h1v1h-1zM4,22h1v1h-1zM5,22h1v1h-1zM6,22h1v1h-1zM8,22h1v1h-1zM10,22h1v1h-1zM11,22h1v1h-1zM13,22h1v1h-1zM14,22h1v1h-1zM15,22h1v1h-1zM18,22h1v1h-1zM19,22h1v1h-1zM20,22h1v1h-1zM21,22h1v1h-1zM22,22h1v1h-1zM23,22h1v1h-1zM25,22h1v1h-1zM2,23h1v1h-1zM4,23h1v1h-1zM5,23h1v1h-1zM6,23h1v1h-1zM8,23h1v1h-1zM11,23h1v1h-1zM12,23h1v1h-1zM15,23h1v1h-1zM16,23h1v1h-1zM18,23h1v1h-1zM21,23h1v1h-1zM22,23h1v1h-1zM23,23h1v1h-1zM24,23h1v1h-1zM2,24h1v1h-1zM4,24h1v1h-1zM5,24h1v1h-1zM6,24h1v1h-1zM8,24h1v1h-1zM10,24h1v1h-1zM15,24h1v1h-1zM16,24h1v1h-1zM17,24h1v1h-1zM19,24h1v1h-1zM22,24h1v1h-1zM26,24h1v1h-1zM2,25h1v1h-1zM8,25h1v1h-1zM10,25h1v1h-1zM11,25h1v1h-1zM13,25h1v1h-1zM14,25h1v1h-1zM15,25h1v1h-1zM16,25h1v1h-1zM17,25h1v1h-1zM18,25h1v1h-1zM22,25h1v1h-1zM23,25h1v1h-1zM25,25h1v1h-1zM2,26h1v1h-1zM3,26h1v1h-1zM4,26h1v1h-1zM5,26h1v1h-1zM6,26h1v1h-1zM7,26h1v1h-1zM8,26h1v1h-1zM10,26h1v1h-1zM11,26h1v1h-1zM12,26h1v1h-1zM14,26h1v1h-1zM15,26h1v1h-1zM17,26h1v1h-1zM18,26h1v1h-1zM19,26h1v1h-1zM21,26h1v1h-1zM25,26h1v1h-1zM26,26h1v1h-1z" fill="#0f172a"/></svg>
+          <div class="qr-meta">
+            <small>68+ PAGE LIVE DIAGNOSTIC HUB</small>
+            <strong>Outwork 68+ Solution Hub</strong>
+            <p>48 zero-login business/ROI web tools + 20 commercial pSEO benchmarks live in browser</p>
+            <span class="qr-url">outwork.tllhouse.com</span>
+          </div>
+        </a>
+
+        <a class="qr-card" href="https://aljjang95.github.io/tll-edge-starter-kits/" target="_blank" rel="noopener">
+          <svg class="qr-svg" viewBox="0 0 33 33" shape-rendering="crispEdges" aria-label="edgekits QR"><rect width="100%" height="100%" fill="#ffffff"/><path d="M2,2h1v1h-1zM3,2h1v1h-1zM4,2h1v1h-1zM5,2h1v1h-1zM6,2h1v1h-1zM7,2h1v1h-1zM8,2h1v1h-1zM11,2h1v1h-1zM12,2h1v1h-1zM14,2h1v1h-1zM15,2h1v1h-1zM16,2h1v1h-1zM17,2h1v1h-1zM18,2h1v1h-1zM21,2h1v1h-1zM24,2h1v1h-1zM25,2h1v1h-1zM26,2h1v1h-1zM27,2h1v1h-1zM28,2h1v1h-1zM29,2h1v1h-1zM30,2h1v1h-1zM2,3h1v1h-1zM8,3h1v1h-1zM12,3h1v1h-1zM13,3h1v1h-1zM14,3h1v1h-1zM15,3h1v1h-1zM16,3h1v1h-1zM17,3h1v1h-1zM18,3h1v1h-1zM19,3h1v1h-1zM20,3h1v1h-1zM21,3h1v1h-1zM24,3h1v1h-1zM30,3h1v1h-1zM2,4h1v1h-1zM4,4h1v1h-1zM5,4h1v1h-1zM6,4h1v1h-1zM8,4h1v1h-1zM10,4h1v1h-1zM11,4h1v1h-1zM12,4h1v1h-1zM13,4h1v1h-1zM22,4h1v1h-1zM24,4h1v1h-1zM26,4h1v1h-1zM27,4h1v1h-1zM28,4h1v1h-1zM30,4h1v1h-1zM2,5h1v1h-1zM4,5h1v1h-1zM5,5h1v1h-1zM6,5h1v1h-1zM8,5h1v1h-1zM11,5h1v1h-1zM12,5h1v1h-1zM16,5h1v1h-1zM17,5h1v1h-1zM20,5h1v1h-1zM24,5h1v1h-1zM26,5h1v1h-1zM27,5h1v1h-1zM28,5h1v1h-1zM30,5h1v1h-1zM2,6h1v1h-1zM4,6h1v1h-1zM5,6h1v1h-1zM6,6h1v1h-1zM8,6h1v1h-1zM12,6h1v1h-1zM13,6h1v1h-1zM14,6h1v1h-1zM17,6h1v1h-1zM20,6h1v1h-1zM21,6h1v1h-1zM24,6h1v1h-1zM26,6h1v1h-1zM27,6h1v1h-1zM28,6h1v1h-1zM30,6h1v1h-1zM2,7h1v1h-1zM8,7h1v1h-1zM11,7h1v1h-1zM13,7h1v1h-1zM14,7h1v1h-1zM17,7h1v1h-1zM18,7h1v1h-1zM21,7h1v1h-1zM24,7h1v1h-1zM30,7h1v1h-1zM2,8h1v1h-1zM3,8h1v1h-1zM4,8h1v1h-1zM5,8h1v1h-1zM6,8h1v1h-1zM7,8h1v1h-1zM8,8h1v1h-1zM10,8h1v1h-1zM12,8h1v1h-1zM14,8h1v1h-1zM16,8h1v1h-1zM18,8h1v1h-1zM20,8h1v1h-1zM22,8h1v1h-1zM24,8h1v1h-1zM25,8h1v1h-1zM26,8h1v1h-1zM27,8h1v1h-1zM28,8h1v1h-1zM29,8h1v1h-1zM30,8h1v1h-1zM10,9h1v1h-1zM11,9h1v1h-1zM12,9h1v1h-1zM15,9h1v1h-1zM16,9h1v1h-1zM18,9h1v1h-1zM19,9h1v1h-1zM21,9h1v1h-1zM22,9h1v1h-1zM2,10h1v1h-1zM3,10h1v1h-1zM4,10h1v1h-1zM6,10h1v1h-1zM7,10h1v1h-1zM8,10h1v1h-1zM9,10h1v1h-1zM10,10h1v1h-1zM12,10h1v1h-1zM15,10h1v1h-1zM18,10h1v1h-1zM19,10h1v1h-1zM20,10h1v1h-1zM23,10h1v1h-1zM24,10h1v1h-1zM28,10h1v1h-1zM3,11h1v1h-1zM6,11h1v1h-1zM7,11h1v1h-1zM12,11h1v1h-1zM14,11h1v1h-1zM15,11h1v1h-1zM16,11h1v1h-1zM18,11h1v1h-1zM22,11h1v1h-1zM23,11h1v1h-1zM24,11h1v1h-1zM27,11h1v1h-1zM30,11h1v1h-1zM2,12h1v1h-1zM4,12h1v1h-1zM6,12h1v1h-1zM8,12h1v1h-1zM9,12h1v1h-1zM11,12h1v1h-1zM14,12h1v1h-1zM18,12h1v1h-1zM19,12h1v1h-1zM24,12h1v1h-1zM28,12h1v1h-1zM29,12h1v1h-1zM30,12h1v1h-1zM2,13h1v1h-1zM4,13h1v1h-1zM5,13h1v1h-1zM6,13h1v1h-1zM7,13h1v1h-1zM10,13h1v1h-1zM13,13h1v1h-1zM14,13h1v1h-1zM15,13h1v1h-1zM17,13h1v1h-1zM18,13h1v1h-1zM19,13h1v1h-1zM21,13h1v1h-1zM25,13h1v1h-1zM26,13h1v1h-1zM29,13h1v1h-1zM2,14h1v1h-1zM5,14h1v1h-1zM7,14h1v1h-1zM8,14h1v1h-1zM15,14h1v1h-1zM18,14h1v1h-1zM19,14h1v1h-1zM21,14h1v1h-1zM22,14h1v1h-1zM23,14h1v1h-1zM24,14h1v1h-1zM27,14h1v1h-1zM29,14h1v1h-1zM30,14h1v1h-1zM3,15h1v1h-1zM4,15h1v1h-1zM5,15h1v1h-1zM10,15h1v1h-1zM11,15h1v1h-1zM14,15h1v1h-1zM15,15h1v1h-1zM18,15h1v1h-1zM22,15h1v1h-1zM23,15h1v1h-1zM24,15h1v1h-1zM27,15h1v1h-1zM30,15h1v1h-1zM3,16h1v1h-1zM4,16h1v1h-1zM5,16h1v1h-1zM7,16h1v1h-1zM8,16h1v1h-1zM10,16h1v1h-1zM16,16h1v1h-1zM20,16h1v1h-1zM23,16h1v1h-1zM27,16h1v1h-1zM29,16h1v1h-1zM30,16h1v1h-1zM4,17h1v1h-1zM5,17h1v1h-1zM6,17h1v1h-1zM9,17h1v1h-1zM10,17h1v1h-1zM12,17h1v1h-1zM13,17h1v1h-1zM15,17h1v1h-1zM16,17h1v1h-1zM17,17h1v1h-1zM18,17h1v1h-1zM19,17h1v1h-1zM20,17h1v1h-1zM22,17h1v1h-1zM23,17h1v1h-1zM24,17h1v1h-1zM25,17h1v1h-1zM26,17h1v1h-1zM27,17h1v1h-1zM29,17h1v1h-1zM8,18h1v1h-1zM11,18h1v1h-1zM13,18h1v1h-1zM14,18h1v1h-1zM15,18h1v1h-1zM18,18h1v1h-1zM19,18h1v1h-1zM22,18h1v1h-1zM23,18h1v1h-1zM24,18h1v1h-1zM27,18h1v1h-1zM29,18h1v1h-1zM30,18h1v1h-1zM3,19h1v1h-1zM5,19h1v1h-1zM6,19h1v1h-1zM11,19h1v1h-1zM12,19h1v1h-1zM14,19h1v1h-1zM15,19h1v1h-1zM16,19h1v1h-1zM18,19h1v1h-1zM22,19h1v1h-1zM23,19h1v1h-1zM24,19h1v1h-1zM27,19h1v1h-1zM28,19h1v1h-1zM30,19h1v1h-1zM2,20h1v1h-1zM4,20h1v1h-1zM5,20h1v1h-1zM6,20h1v1h-1zM7,20h1v1h-1zM8,20h1v1h-1zM9,20h1v1h-1zM10,20h1v1h-1zM11,20h1v1h-1zM15,20h1v1h-1zM16,20h1v1h-1zM19,20h1v1h-1zM22,20h1v1h-1zM23,20h1v1h-1zM24,20h1v1h-1zM26,20h1v1h-1zM29,20h1v1h-1zM30,20h1v1h-1zM3,21h1v1h-1zM4,21h1v1h-1zM6,21h1v1h-1zM7,21h1v1h-1zM12,21h1v1h-1zM15,21h1v1h-1zM17,21h1v1h-1zM18,21h1v1h-1zM19,21h1v1h-1zM20,21h1v1h-1zM22,21h1v1h-1zM24,21h1v1h-1zM26,21h1v1h-1zM27,21h1v1h-1zM29,21h1v1h-1zM2,22h1v1h-1zM7,22h1v1h-1zM8,22h1v1h-1zM11,22h1v1h-1zM12,22h1v1h-1zM13,22h1v1h-1zM14,22h1v1h-1zM15,22h1v1h-1zM17,22h1v1h-1zM18,22h1v1h-1zM19,22h1v1h-1zM20,22h1v1h-1zM21,22h1v1h-1zM22,22h1v1h-1zM23,22h1v1h-1zM24,22h1v1h-1zM25,22h1v1h-1zM26,22h1v1h-1zM10,23h1v1h-1zM11,23h1v1h-1zM12,23h1v1h-1zM14,23h1v1h-1zM15,23h1v1h-1zM16,23h1v1h-1zM21,23h1v1h-1zM22,23h1v1h-1zM26,23h1v1h-1zM28,23h1v1h-1zM29,23h1v1h-1zM30,23h1v1h-1zM2,24h1v1h-1zM3,24h1v1h-1zM4,24h1v1h-1zM5,24h1v1h-1zM6,24h1v1h-1zM7,24h1v1h-1zM8,24h1v1h-1zM10,24h1v1h-1zM12,24h1v1h-1zM18,24h1v1h-1zM19,24h1v1h-1zM21,24h1v1h-1zM22,24h1v1h-1zM24,24h1v1h-1zM26,24h1v1h-1zM27,24h1v1h-1zM29,24h1v1h-1zM30,24h1v1h-1zM2,25h1v1h-1zM8,25h1v1h-1zM10,25h1v1h-1zM13,25h1v1h-1zM14,25h1v1h-1zM15,25h1v1h-1zM17,25h1v1h-1zM18,25h1v1h-1zM19,25h1v1h-1zM20,25h1v1h-1zM21,25h1v1h-1zM22,25h1v1h-1zM26,25h1v1h-1zM27,25h1v1h-1zM29,25h1v1h-1zM30,25h1v1h-1zM2,26h1v1h-1zM4,26h1v1h-1zM5,26h1v1h-1zM6,26h1v1h-1zM8,26h1v1h-1zM10,26h1v1h-1zM11,26h1v1h-1zM12,26h1v1h-1zM13,26h1v1h-1zM14,26h1v1h-1zM15,26h1v1h-1zM17,26h1v1h-1zM18,26h1v1h-1zM19,26h1v1h-1zM22,26h1v1h-1zM23,26h1v1h-1zM24,26h1v1h-1zM25,26h1v1h-1zM26,26h1v1h-1zM30,26h1v1h-1zM2,27h1v1h-1zM4,27h1v1h-1zM5,27h1v1h-1zM6,27h1v1h-1zM8,27h1v1h-1zM12,27h1v1h-1zM15,27h1v1h-1zM18,27h1v1h-1zM19,27h1v1h-1zM20,27h1v1h-1zM23,27h1v1h-1zM25,27h1v1h-1zM26,27h1v1h-1zM28,27h1v1h-1zM30,27h1v1h-1zM2,28h1v1h-1zM4,28h1v1h-1zM5,28h1v1h-1zM6,28h1v1h-1zM8,28h1v1h-1zM10,28h1v1h-1zM14,28h1v1h-1zM18,28h1v1h-1zM21,28h1v1h-1zM22,28h1v1h-1zM23,28h1v1h-1zM25,28h1v1h-1zM26,28h1v1h-1zM27,28h1v1h-1zM30,28h1v1h-1zM2,29h1v1h-1zM8,29h1v1h-1zM10,29h1v1h-1zM15,29h1v1h-1zM16,29h1v1h-1zM17,29h1v1h-1zM18,29h1v1h-1zM19,29h1v1h-1zM22,29h1v1h-1zM23,29h1v1h-1zM24,29h1v1h-1zM29,29h1v1h-1zM2,30h1v1h-1zM3,30h1v1h-1zM4,30h1v1h-1zM5,30h1v1h-1zM6,30h1v1h-1zM7,30h1v1h-1zM8,30h1v1h-1zM10,30h1v1h-1zM15,30h1v1h-1zM17,30h1v1h-1zM18,30h1v1h-1zM19,30h1v1h-1zM22,30h1v1h-1zM23,30h1v1h-1zM24,30h1v1h-1zM26,30h1v1h-1zM29,30h1v1h-1zM30,30h1v1h-1z" fill="#0f172a"/></svg>
+          <div class="qr-meta">
+            <small>PRODUCTION WORKER CODE KITS</small>
+            <strong>Edge Starter Code Kits</strong>
+            <p>Inspect production Dual-PG billing webhook &amp; GEO llms.txt v2 Cloudflare Worker kits</p>
+            <span class="qr-url">aljjang95.github.io/tll-edge-starter-kits</span>
+          </div>
+        </a>
+
+        <a class="qr-card highlight" href="https://tllhouse.com/apply/?kind=outsource&mode=48h&lang=en" target="_blank" rel="noopener">
+          <svg class="qr-svg" viewBox="0 0 33 33" shape-rendering="crispEdges" aria-label="apply48h QR"><rect width="100%" height="100%" fill="#ffffff"/><path d="M2,2h1v1h-1zM3,2h1v1h-1zM4,2h1v1h-1zM5,2h1v1h-1zM6,2h1v1h-1zM7,2h1v1h-1zM8,2h1v1h-1zM11,2h1v1h-1zM12,2h1v1h-1zM13,2h1v1h-1zM17,2h1v1h-1zM21,2h1v1h-1zM24,2h1v1h-1zM25,2h1v1h-1zM26,2h1v1h-1zM27,2h1v1h-1zM28,2h1v1h-1zM29,2h1v1h-1zM30,2h1v1h-1zM2,3h1v1h-1zM8,3h1v1h-1zM11,3h1v1h-1zM13,3h1v1h-1zM17,3h1v1h-1zM19,3h1v1h-1zM21,3h1v1h-1zM22,3h1v1h-1zM24,3h1v1h-1zM30,3h1v1h-1zM2,4h1v1h-1zM4,4h1v1h-1zM5,4h1v1h-1zM6,4h1v1h-1zM8,4h1v1h-1zM10,4h1v1h-1zM12,4h1v1h-1zM14,4h1v1h-1zM20,4h1v1h-1zM22,4h1v1h-1zM24,4h1v1h-1zM26,4h1v1h-1zM27,4h1v1h-1zM28,4h1v1h-1zM30,4h1v1h-1zM2,5h1v1h-1zM4,5h1v1h-1zM5,5h1v1h-1zM6,5h1v1h-1zM8,5h1v1h-1zM11,5h1v1h-1zM14,5h1v1h-1zM16,5h1v1h-1zM17,5h1v1h-1zM18,5h1v1h-1zM20,5h1v1h-1zM21,5h1v1h-1zM24,5h1v1h-1zM26,5h1v1h-1zM27,5h1v1h-1zM28,5h1v1h-1zM30,5h1v1h-1zM2,6h1v1h-1zM4,6h1v1h-1zM5,6h1v1h-1zM6,6h1v1h-1zM8,6h1v1h-1zM11,6h1v1h-1zM12,6h1v1h-1zM13,6h1v1h-1zM14,6h1v1h-1zM15,6h1v1h-1zM16,6h1v1h-1zM17,6h1v1h-1zM21,6h1v1h-1zM24,6h1v1h-1zM26,6h1v1h-1zM27,6h1v1h-1zM28,6h1v1h-1zM30,6h1v1h-1zM2,7h1v1h-1zM8,7h1v1h-1zM12,7h1v1h-1zM13,7h1v1h-1zM16,7h1v1h-1zM17,7h1v1h-1zM18,7h1v1h-1zM19,7h1v1h-1zM21,7h1v1h-1zM22,7h1v1h-1zM24,7h1v1h-1zM30,7h1v1h-1zM2,8h1v1h-1zM3,8h1v1h-1zM4,8h1v1h-1zM5,8h1v1h-1zM6,8h1v1h-1zM7,8h1v1h-1zM8,8h1v1h-1zM10,8h1v1h-1zM12,8h1v1h-1zM14,8h1v1h-1zM16,8h1v1h-1zM18,8h1v1h-1zM20,8h1v1h-1zM22,8h1v1h-1zM24,8h1v1h-1zM25,8h1v1h-1zM26,8h1v1h-1zM27,8h1v1h-1zM28,8h1v1h-1zM29,8h1v1h-1zM30,8h1v1h-1zM10,9h1v1h-1zM13,9h1v1h-1zM14,9h1v1h-1zM15,9h1v1h-1zM16,9h1v1h-1zM17,9h1v1h-1zM18,9h1v1h-1zM19,9h1v1h-1zM22,9h1v1h-1zM2,10h1v1h-1zM3,10h1v1h-1zM4,10h1v1h-1zM6,10h1v1h-1zM7,10h1v1h-1zM8,10h1v1h-1zM9,10h1v1h-1zM10,10h1v1h-1zM15,10h1v1h-1zM19,10h1v1h-1zM21,10h1v1h-1zM22,10h1v1h-1zM23,10h1v1h-1zM24,10h1v1h-1zM28,10h1v1h-1zM2,11h1v1h-1zM6,11h1v1h-1zM7,11h1v1h-1zM9,11h1v1h-1zM11,11h1v1h-1zM15,11h1v1h-1zM16,11h1v1h-1zM18,11h1v1h-1zM23,11h1v1h-1zM24,11h1v1h-1zM27,11h1v1h-1zM30,11h1v1h-1zM2,12h1v1h-1zM4,12h1v1h-1zM5,12h1v1h-1zM6,12h1v1h-1zM7,12h1v1h-1zM8,12h1v1h-1zM9,12h1v1h-1zM10,12h1v1h-1zM12,12h1v1h-1zM23,12h1v1h-1zM26,12h1v1h-1zM28,12h1v1h-1zM29,12h1v1h-1zM30,12h1v1h-1zM4,13h1v1h-1zM7,13h1v1h-1zM9,13h1v1h-1zM10,13h1v1h-1zM11,13h1v1h-1zM12,13h1v1h-1zM13,13h1v1h-1zM14,13h1v1h-1zM15,13h1v1h-1zM16,13h1v1h-1zM18,13h1v1h-1zM19,13h1v1h-1zM21,13h1v1h-1zM22,13h1v1h-1zM24,13h1v1h-1zM25,13h1v1h-1zM26,13h1v1h-1zM29,13h1v1h-1zM2,14h1v1h-1zM7,14h1v1h-1zM8,14h1v1h-1zM9,14h1v1h-1zM10,14h1v1h-1zM12,14h1v1h-1zM13,14h1v1h-1zM15,14h1v1h-1zM17,14h1v1h-1zM18,14h1v1h-1zM19,14h1v1h-1zM21,14h1v1h-1zM22,14h1v1h-1zM23,14h1v1h-1zM24,14h1v1h-1zM27,14h1v1h-1zM29,14h1v1h-1zM30,14h1v1h-1zM2,15h1v1h-1zM4,15h1v1h-1zM5,15h1v1h-1zM7,15h1v1h-1zM9,15h1v1h-1zM10,15h1v1h-1zM12,15h1v1h-1zM15,15h1v1h-1zM16,15h1v1h-1zM18,15h1v1h-1zM20,15h1v1h-1zM22,15h1v1h-1zM24,15h1v1h-1zM27,15h1v1h-1zM30,15h1v1h-1zM3,16h1v1h-1zM4,16h1v1h-1zM7,16h1v1h-1zM8,16h1v1h-1zM9,16h1v1h-1zM10,16h1v1h-1zM12,16h1v1h-1zM15,16h1v1h-1zM16,16h1v1h-1zM20,16h1v1h-1zM23,16h1v1h-1zM24,16h1v1h-1zM26,16h1v1h-1zM27,16h1v1h-1zM29,16h1v1h-1zM30,16h1v1h-1zM4,17h1v1h-1zM6,17h1v1h-1zM9,17h1v1h-1zM10,17h1v1h-1zM13,17h1v1h-1zM14,17h1v1h-1zM15,17h1v1h-1zM17,17h1v1h-1zM18,17h1v1h-1zM19,17h1v1h-1zM20,17h1v1h-1zM22,17h1v1h-1zM26,17h1v1h-1zM27,17h1v1h-1zM29,17h1v1h-1zM2,18h1v1h-1zM3,18h1v1h-1zM4,18h1v1h-1zM6,18h1v1h-1zM8,18h1v1h-1zM10,18h1v1h-1zM14,18h1v1h-1zM15,18h1v1h-1zM17,18h1v1h-1zM19,18h1v1h-1zM20,18h1v1h-1zM21,18h1v1h-1zM22,18h1v1h-1zM23,18h1v1h-1zM24,18h1v1h-1zM27,18h1v1h-1zM29,18h1v1h-1zM30,18h1v1h-1zM4,19h1v1h-1zM5,19h1v1h-1zM7,19h1v1h-1zM9,19h1v1h-1zM14,19h1v1h-1zM15,19h1v1h-1zM22,19h1v1h-1zM24,19h1v1h-1zM27,19h1v1h-1zM28,19h1v1h-1zM30,19h1v1h-1zM2,20h1v1h-1zM4,20h1v1h-1zM5,20h1v1h-1zM8,20h1v1h-1zM10,20h1v1h-1zM11,20h1v1h-1zM12,20h1v1h-1zM14,20h1v1h-1zM15,20h1v1h-1zM16,20h1v1h-1zM18,20h1v1h-1zM19,20h1v1h-1zM24,20h1v1h-1zM26,20h1v1h-1zM29,20h1v1h-1zM30,20h1v1h-1zM3,21h1v1h-1zM5,21h1v1h-1zM7,21h1v1h-1zM11,21h1v1h-1zM13,21h1v1h-1zM14,21h1v1h-1zM15,21h1v1h-1zM16,21h1v1h-1zM17,21h1v1h-1zM18,21h1v1h-1zM19,21h1v1h-1zM20,21h1v1h-1zM24,21h1v1h-1zM26,21h1v1h-1zM27,21h1v1h-1zM29,21h1v1h-1zM2,22h1v1h-1zM4,22h1v1h-1zM5,22h1v1h-1zM7,22h1v1h-1zM8,22h1v1h-1zM11,22h1v1h-1zM14,22h1v1h-1zM15,22h1v1h-1zM18,22h1v1h-1zM19,22h1v1h-1zM20,22h1v1h-1zM22,22h1v1h-1zM23,22h1v1h-1zM24,22h1v1h-1zM25,22h1v1h-1zM26,22h1v1h-1zM10,23h1v1h-1zM11,23h1v1h-1zM12,23h1v1h-1zM14,23h1v1h-1zM15,23h1v1h-1zM18,23h1v1h-1zM20,23h1v1h-1zM21,23h1v1h-1zM22,23h1v1h-1zM26,23h1v1h-1zM28,23h1v1h-1zM29,23h1v1h-1zM30,23h1v1h-1zM2,24h1v1h-1zM3,24h1v1h-1zM4,24h1v1h-1zM5,24h1v1h-1zM6,24h1v1h-1zM7,24h1v1h-1zM8,24h1v1h-1zM10,24h1v1h-1zM18,24h1v1h-1zM19,24h1v1h-1zM21,24h1v1h-1zM22,24h1v1h-1zM24,24h1v1h-1zM26,24h1v1h-1zM27,24h1v1h-1zM29,24h1v1h-1zM30,24h1v1h-1zM2,25h1v1h-1zM8,25h1v1h-1zM10,25h1v1h-1zM12,25h1v1h-1zM14,25h1v1h-1zM15,25h1v1h-1zM16,25h1v1h-1zM18,25h1v1h-1zM19,25h1v1h-1zM20,25h1v1h-1zM22,25h1v1h-1zM26,25h1v1h-1zM27,25h1v1h-1zM30,25h1v1h-1zM2,26h1v1h-1zM4,26h1v1h-1zM5,26h1v1h-1zM6,26h1v1h-1zM8,26h1v1h-1zM10,26h1v1h-1zM13,26h1v1h-1zM14,26h1v1h-1zM15,26h1v1h-1zM16,26h1v1h-1zM17,26h1v1h-1zM18,26h1v1h-1zM19,26h1v1h-1zM22,26h1v1h-1zM23,26h1v1h-1zM24,26h1v1h-1zM25,26h1v1h-1zM26,26h1v1h-1zM30,26h1v1h-1zM2,27h1v1h-1zM4,27h1v1h-1zM5,27h1v1h-1zM6,27h1v1h-1zM8,27h1v1h-1zM12,27h1v1h-1zM14,27h1v1h-1zM15,27h1v1h-1zM18,27h1v1h-1zM21,27h1v1h-1zM22,27h1v1h-1zM25,27h1v1h-1zM26,27h1v1h-1zM28,27h1v1h-1zM30,27h1v1h-1zM2,28h1v1h-1zM4,28h1v1h-1zM5,28h1v1h-1zM6,28h1v1h-1zM8,28h1v1h-1zM10,28h1v1h-1zM15,28h1v1h-1zM19,28h1v1h-1zM20,28h1v1h-1zM21,28h1v1h-1zM25,28h1v1h-1zM26,28h1v1h-1zM27,28h1v1h-1zM30,28h1v1h-1zM2,29h1v1h-1zM8,29h1v1h-1zM10,29h1v1h-1zM11,29h1v1h-1zM12,29h1v1h-1zM13,29h1v1h-1zM14,29h1v1h-1zM15,29h1v1h-1zM17,29h1v1h-1zM19,29h1v1h-1zM20,29h1v1h-1zM21,29h1v1h-1zM22,29h1v1h-1zM25,29h1v1h-1zM29,29h1v1h-1zM2,30h1v1h-1zM3,30h1v1h-1zM4,30h1v1h-1zM5,30h1v1h-1zM6,30h1v1h-1zM7,30h1v1h-1zM8,30h1v1h-1zM10,30h1v1h-1zM11,30h1v1h-1zM12,30h1v1h-1zM13,30h1v1h-1zM14,30h1v1h-1zM15,30h1v1h-1zM17,30h1v1h-1zM18,30h1v1h-1zM19,30h1v1h-1zM22,30h1v1h-1zM23,30h1v1h-1zM24,30h1v1h-1zM25,30h1v1h-1zM26,30h1v1h-1zM27,30h1v1h-1zM29,30h1v1h-1zM30,30h1v1h-1z" fill="#1d4ed8"/></svg>
+          <div class="qr-meta">
+            <small>48-HOUR PROTOTYPE DESK (PRIMARY CTA)</small>
+            <strong>48h Turnkey Intake Desk</strong>
+            <p>Submit your target outcome to receive a working web prototype &amp; fixed quote within 48h</p>
+            <span class="qr-url">tllhouse.com/apply/?kind=outsource&amp;mode=48h</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <footer class="sheet-foot">
+      <span>© THE LUXURY LORD (TLL HOUSE) · 100% Remote Solo Full-Stack Enterprise Turnkey Studio (D-U-N-S 696-696-021)</span>
+      <span>Ecosystem: tllhouse.com · outwork.tllhouse.com · club.tllhouse.com · whitelabel.tllhouse.com</span>
+    </footer>
+  </article>
+</main>
+
+<div class="toast no-print" id="toast">복사되었습니다.</div>
+
+<script>
+  const state = { mode: 'ko' };
+
+  try {
+    const sp = new URLSearchParams(window.location.search);
+    if (sp.get('lang') === 'en') state.mode = 'en';
+    if (sp.get('mode') === 'dual') state.mode = 'dual';
+  } catch (e) {}
+
+  function renderMode() {
+    const ko = document.getElementById('sheet-ko');
+    const en = document.getElementById('sheet-en');
+    document.getElementById('btn-mode-ko').classList.toggle('active', state.mode === 'ko');
+    document.getElementById('btn-mode-en').classList.toggle('active', state.mode === 'en');
+    document.getElementById('btn-mode-dual').classList.toggle('active', state.mode === 'dual');
+
+    if (state.mode === 'ko') {
+      document.documentElement.lang = 'ko';
+      ko.classList.add('visible');
+      ko.classList.remove('page-break-after');
+      en.classList.remove('visible');
+      document.getElementById('btn-copy-pitch').textContent = '5분 즉응 제안문 복사';
+      document.getElementById('btn-print-pdf').textContent = 'A4 1페이지 인쇄 / PDF 저장';
+    } else if (state.mode === 'en') {
+      document.documentElement.lang = 'en';
+      ko.classList.remove('visible');
+      ko.classList.remove('page-break-after');
+      en.classList.add('visible');
+      document.getElementById('btn-copy-pitch').textContent = 'Copy 5-Min Proposal Pitch';
+      document.getElementById('btn-print-pdf').textContent = 'Print / Save 1-Page A4 PDF';
+    } else {
+      document.documentElement.lang = 'ko';
+      ko.classList.add('visible');
+      ko.classList.add('page-break-after');
+      en.classList.add('visible');
+      document.getElementById('btn-copy-pitch').textContent = '한/영 즉응 제안문 복사';
+      document.getElementById('btn-print-pdf').textContent = '한·영 2페이지 인쇄 / PDF 저장';
+    }
+  }
+
+  function showToast(msg) {
+    const t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    if (window.__t) clearTimeout(window.__t);
+    window.__t = setTimeout(() => t.classList.remove('show'), 2200);
+  }
+
+  document.getElementById('btn-mode-ko').addEventListener('click', () => { state.mode = 'ko'; renderMode(); });
+  document.getElementById('btn-mode-en').addEventListener('click', () => { state.mode = 'en'; renderMode(); });
+  document.getElementById('btn-mode-dual').addEventListener('click', () => { state.mode = 'dual'; renderMode(); });
+
+  document.getElementById('btn-print-pdf').addEventListener('click', () => {
+    window.print();
+  });
+
+  document.getElementById('btn-copy-pitch').addEventListener('click', () => {
+    const pitchKo = `[100% 원격 · 1인 단독 총괄 엔터프라이즈 턴키 제안 — 더 럭셔리 로드(TLL HOUSE)]
+안녕하세요, 기획·DB·백엔드·프론트·복식정산·보안·클라우드 배포까지 단일 창구로 직접 완공하는 1인 풀스택 아키텍트입니다.
+ERP·RAG·핀테크·크롤러·구독정산·IoT·병의원·3PL WMS·LMS 등 10대 산업군 프로덕트(V10_40CUTS)를 기구축 보유하고 있으며, 계약 확정 전 48시간 내 귀사 핵심 워크플로우 작동 웹 시안부터 선제공해 드립니다.
+• 무료 실무 진단 허브(68+면): https://outwork.tllhouse.com/
+• 프로덕션 엣지 스타터 코드킷: https://aljjang95.github.io/tll-edge-starter-kits/
+• 48시간 작동 시안 직통 신청: https://tllhouse.com/apply/?kind=outsource&mode=48h`;
+
+    const pitchEn = `[100% Remote · Solo Full-Stack Enterprise Turnkey Proposal — THE LUXURY LORD (TLL HOUSE)]
+Hi—I architect, build, and deploy full-stack production SaaS/ERP/AI systems end-to-end as a single principal engineer (0% agency handoff or subcontracting).
+Backed by 10 verified enterprise reference suites (V10_40CUTS), I deliver a live working web prototype of your core workflow within 48 hours before contract kickoff.
+• 66-Page Live Diagnostic Tools Hub: https://outwork.tllhouse.com/?lang=en
+• Production Cloudflare Edge Starter Kits: https://aljjang95.github.io/tll-edge-starter-kits/
+• Request Your 48-Hour Working Prototype: https://tllhouse.com/apply/?kind=outsource&mode=48h&lang=en`;
+
+    const txt = state.mode === 'en' ? pitchEn : (state.mode === 'dual' ? pitchKo + '\n\n' + pitchEn : pitchKo);
+    const done = () => showToast(state.mode === 'en' ? '5-minute reply pitch copied.' : '5분 즉응 제안 메시지가 복사되었습니다.');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(txt).then(done).catch(() => fallback(txt, done));
+    } else {
+      fallback(txt, done);
+    }
+  });
+
+  function fallback(txt, cb) {
+    const ta = document.createElement('textarea');
+    ta.value = txt;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch (e) {}
+    document.body.removeChild(ta);
+    cb();
+  }
+
+  renderMode();
+</script>
+</body>
+</html>
