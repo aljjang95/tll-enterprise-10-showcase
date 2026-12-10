@@ -1,0 +1,2142 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>THE LUXURY LORD — Enterprise 10 Turnkey Product Showcase Hub (V10_40CUTS · KO/EN)</title>
+<style>
+  :root {
+    --bg: #f8fafc;
+    --paper: #ffffff;
+    --subtle-bg: #f1f5f9;
+    --tint-blue: #eff6ff;
+    --tint-emerald: #ecfdf5;
+    --tint-amber: #fffbeb;
+    --ink: #0f172a;
+    --ink-2: #334155;
+    --muted: #64748b;
+    --line: #e2e8f0;
+    --line-strong: #cbd5e1;
+    --primary: #1d4ed8;
+    --primary-dark: #1e40af;
+    --emerald: #047857;
+    --amber: #b45309;
+    --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.05);
+    --shadow-md: 0 10px 28px -8px rgba(15, 23, 42, 0.09), 0 4px 10px -4px rgba(15, 23, 42, 0.04);
+    --shadow-lg: 0 24px 48px -12px rgba(15, 23, 42, 0.18);
+    --radius: 14px;
+    --font-sans: "Pretendard Variable", "Pretendard", "Inter", "Noto Sans CJK KR", "Noto Sans KR", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    --font-serif: "Georgia", "Noto Serif KR", serif;
+    --font-mono: "JetBrains Mono", "Cascadia Mono", "SFMono-Regular", Consolas, monospace;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-size: 15px;
+    line-height: 1.6;
+    word-break: keep-all;
+    overflow-x: hidden;
+  }
+
+  a { color: inherit; text-decoration: none; }
+  button, input, select { font-family: inherit; }
+
+  .container {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* Top Masthead */
+  .masthead {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .masthead-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    min-height: 68px;
+    padding: 10px 0;
+    flex-wrap: wrap;
+  }
+  .brand-lockup {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .brand-seal {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    background: var(--ink);
+    color: #fff;
+    display: grid;
+    place-items: center;
+    font-family: var(--font-mono);
+    font-weight: 800;
+    font-size: 13px;
+    letter-spacing: 0.04em;
+  }
+  .brand-kicker {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    color: var(--primary);
+    text-transform: uppercase;
+  }
+  .brand-name {
+    font-size: 16px;
+    font-weight: 850;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+  }
+  .nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .lang-switch {
+    display: inline-flex;
+    background: var(--subtle-bg);
+    border: 1px solid var(--line-strong);
+    border-radius: 9px;
+    padding: 3px;
+  }
+  .lang-btn {
+    border: none;
+    background: transparent;
+    color: var(--ink-2);
+    font-size: 12.5px;
+    font-weight: 750;
+    padding: 5px 11px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .lang-btn.active {
+    background: var(--paper);
+    color: var(--primary);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    background: var(--primary);
+    color: #ffffff;
+    font-weight: 750;
+    font-size: 13.5px;
+    padding: 9px 16px;
+    border-radius: 9px;
+    border: 1px solid var(--primary-dark);
+    cursor: pointer;
+    transition: background 0.15s ease, transform 0.1s ease;
+    white-space: nowrap;
+  }
+  .btn-primary:hover { background: var(--primary-dark); }
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    background: var(--paper);
+    color: var(--ink);
+    font-weight: 700;
+    font-size: 13px;
+    padding: 8px 14px;
+    border-radius: 9px;
+    border: 1px solid var(--line-strong);
+    cursor: pointer;
+    transition: all 0.15s ease;
+    white-space: nowrap;
+  }
+  .btn-secondary:hover {
+    background: var(--subtle-bg);
+    border-color: #94a3b8;
+  }
+
+  /* Editorial Hero */
+  .hero {
+    background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+    border-bottom: 1px solid var(--line);
+    padding: 44px 0 36px;
+  }
+  .hero-eyebrow-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 16px;
+  }
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    font-weight: 750;
+    padding: 4px 11px;
+    border-radius: 999px;
+    border: 1px solid var(--line-strong);
+    background: var(--paper);
+    color: var(--ink-2);
+  }
+  .badge.blue { background: var(--tint-blue); border-color: #bfdbfe; color: var(--primary); }
+  .badge.emerald { background: var(--tint-emerald); border-color: #a7f3d0; color: var(--emerald); }
+  .badge.amber { background: var(--tint-amber); border-color: #fde68a; color: var(--amber); }
+
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.35fr 1fr;
+    gap: 28px;
+    align-items: start;
+  }
+  .hero-title {
+    font-size: clamp(26px, 3.1vw, 40px);
+    font-weight: 900;
+    line-height: 1.22;
+    letter-spacing: -0.03em;
+    color: var(--ink);
+    margin-bottom: 14px;
+  }
+  .hero-lead {
+    font-size: 16px;
+    color: var(--ink-2);
+    line-height: 1.68;
+    margin-bottom: 22px;
+  }
+  .hero-cta-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .guarantee-card {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 20px 22px;
+    box-shadow: var(--shadow-md);
+    display: grid;
+    gap: 12px;
+  }
+  .guarantee-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 10px;
+  }
+  .guarantee-head strong {
+    font-size: 13.5px;
+    letter-spacing: -0.01em;
+  }
+  .kpi-quartet {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+  .kpi-tile {
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 11px 13px;
+  }
+  .kpi-tile small {
+    display: block;
+    font-size: 11.5px;
+    color: var(--muted);
+    font-weight: 650;
+  }
+  .kpi-tile strong {
+    display: block;
+    font-size: 19px;
+    font-weight: 900;
+    color: var(--ink);
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.02em;
+    margin: 2px 0;
+  }
+  .kpi-tile span {
+    display: block;
+    font-size: 11px;
+    color: var(--emerald);
+    font-family: var(--font-mono);
+    font-weight: 700;
+  }
+
+  /* Filter & Search Toolbar */
+  .toolbar-section {
+    padding: 24px 0 12px;
+  }
+  .toolbar-card {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 16px 18px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .filter-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .filter-pills {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .filter-btn {
+    border: 1px solid var(--line-strong);
+    background: var(--bg);
+    color: var(--ink-2);
+    font-size: 13px;
+    font-weight: 700;
+    padding: 7px 14px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .filter-btn:hover { border-color: var(--primary); color: var(--primary); }
+  .filter-btn.active {
+    background: var(--ink);
+    border-color: var(--ink);
+    color: #ffffff;
+  }
+  .search-box {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex: 1;
+    min-width: 250px;
+    max-width: 400px;
+  }
+  .search-input {
+    width: 100%;
+    padding: 8px 13px;
+    border: 1px solid var(--line-strong);
+    border-radius: 9px;
+    font-size: 13.5px;
+    background: var(--bg);
+    color: var(--ink);
+  }
+  .search-input:focus {
+    outline: 2px solid rgba(29, 78, 216, 0.25);
+    border-color: var(--primary);
+    background: var(--paper);
+  }
+  .toolbar-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 12.5px;
+    color: var(--muted);
+    border-top: 1px solid var(--line);
+    padding-top: 10px;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  /* 10-Product Editorial Grid */
+  .catalog-section {
+    padding: 14px 0 44px;
+  }
+  .product-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+  .prod-card {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 22px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 16px;
+    transition: box-shadow 0.18s ease, border-color 0.18s ease;
+  }
+  .prod-card:hover {
+    box-shadow: var(--shadow-md);
+    border-color: #93c5fd;
+  }
+  .card-top-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .suite-num {
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    font-weight: 800;
+    color: var(--primary);
+    background: var(--tint-blue);
+    border: 1px solid #bfdbfe;
+    padding: 3px 9px;
+    border-radius: 6px;
+  }
+  .audit-pill {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 750;
+    color: var(--emerald);
+    background: var(--tint-emerald);
+    border: 1px solid #a7f3d0;
+    padding: 3px 9px;
+    border-radius: 6px;
+  }
+  .prod-title {
+    font-size: 18.5px;
+    font-weight: 850;
+    line-height: 1.35;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    margin-top: 8px;
+  }
+  .prod-code {
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    color: var(--muted);
+    margin-top: 3px;
+  }
+  .prod-summary {
+    font-size: 13.8px;
+    color: var(--ink-2);
+    line-height: 1.58;
+    margin-top: 8px;
+  }
+
+  /* Interactive Visual Cut Preview Frame inside Card */
+  .preview-stage {
+    background: #f8fafc;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 12px;
+    display: grid;
+    gap: 9px;
+  }
+  .cut-tabs {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5px;
+  }
+  .cut-tab-btn {
+    border: 1px solid var(--line-strong);
+    background: var(--paper);
+    color: var(--muted);
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 700;
+    padding: 5px 6px;
+    border-radius: 6px;
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.14s ease;
+  }
+  .cut-tab-btn.active {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: #fff;
+  }
+  .cut-canvas-wrap {
+    width: 100%;
+    height: 168px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid var(--line-strong);
+    background: #ffffff;
+  }
+  .cut-canvas {
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+  .cut-caption {
+    font-size: 12px;
+    color: var(--ink-2);
+    font-weight: 650;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .card-kpi-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+  }
+  .card-kpi {
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: 9px;
+    padding: 8px 10px;
+  }
+  .card-kpi span {
+    display: block;
+    font-size: 11px;
+    color: var(--muted);
+  }
+  .card-kpi strong {
+    display: block;
+    font-size: 13.5px;
+    font-weight: 850;
+    color: var(--ink);
+    font-family: var(--font-mono);
+    margin-top: 2px;
+  }
+
+  .stack-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .stack-chip {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: var(--ink-2);
+    background: var(--subtle-bg);
+    border: 1px solid var(--line);
+    padding: 3px 8px;
+    border-radius: 6px;
+  }
+
+  .card-actions {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    gap: 10px;
+    padding-top: 10px;
+    border-top: 1px solid var(--line);
+  }
+
+  /* 48-Hour Prototype Composer Section */
+  .composer-section {
+    background: var(--paper);
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    padding: 44px 0;
+  }
+  .composer-grid {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    gap: 26px;
+    margin-top: 20px;
+  }
+  .composer-panel {
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 20px 22px;
+    display: grid;
+    gap: 14px;
+  }
+  .form-label {
+    display: block;
+    font-size: 12.5px;
+    font-weight: 800;
+    color: var(--ink);
+    margin-bottom: 6px;
+  }
+  .select-control {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 9px;
+    border: 1px solid var(--line-strong);
+    background: var(--paper);
+    color: var(--ink);
+    font-size: 13.5px;
+    font-weight: 700;
+  }
+  .addon-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 9px;
+  }
+  .addon-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    background: var(--paper);
+    border: 1px solid var(--line-strong);
+    border-radius: 9px;
+    padding: 10px 11px;
+    cursor: pointer;
+    font-size: 12.5px;
+    font-weight: 650;
+  }
+  .addon-item input { margin-top: 3px; accent-color: var(--primary); }
+  .brief-preview {
+    background: var(--paper);
+    border: 1px solid var(--line-strong);
+    border-radius: 10px;
+    padding: 14px;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--ink-2);
+    line-height: 1.62;
+    white-space: pre-wrap;
+  }
+
+  /* Footer Cross-Bridge */
+  .footer {
+    padding: 32px 0 48px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  .footer-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .footer-links {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    font-weight: 700;
+    color: var(--primary);
+  }
+
+  /* Deep-Dive 4-Stage Spec Modal */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 80;
+    background: rgba(15, 23, 42, 0.52);
+    backdrop-filter: blur(4px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .modal-backdrop.open { display: flex; }
+  .modal-dialog {
+    background: var(--paper);
+    border: 1px solid var(--line-strong);
+    border-radius: 18px;
+    max-width: 1040px;
+    width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+    box-shadow: var(--shadow-lg);
+    padding: 26px 28px;
+    display: grid;
+    gap: 18px;
+  }
+  .modal-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 14px;
+  }
+  .spec-stages {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+  .stage-box {
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 15px 17px;
+  }
+  .stage-box h4 {
+    font-size: 13.5px;
+    font-weight: 850;
+    color: var(--primary);
+    margin-bottom: 6px;
+  }
+  .stage-box p {
+    font-size: 13.3px;
+    color: var(--ink-2);
+    line-height: 1.65;
+  }
+
+  /* Toast */
+  .toast {
+    position: fixed;
+    bottom: 22px;
+    right: 22px;
+    z-index: 100;
+    background: var(--ink);
+    color: #fff;
+    padding: 11px 16px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 700;
+    box-shadow: var(--shadow-lg);
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(10px);
+    transition: all 0.2s ease;
+  }
+  .toast.show {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  @media (max-width: 980px) {
+    .hero-grid, .product-grid, .composer-grid, .spec-stages {
+      grid-template-columns: 1fr;
+    }
+    .card-actions, .addon-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+  @media (max-width: 640px) {
+    .container { padding: 0 14px; }
+    .card-kpi-row, .kpi-quartet { grid-template-columns: 1fr; }
+    .search-box { min-width: 0; width: 100%; max-width: 100%; }
+    .prod-card, .guarantee-card, .composer-panel, .toolbar-card { padding: 14px; min-width: 0; }
+    .btn-primary, .btn-secondary, .badge { white-space: normal; text-align: center; }
+    .toolbar-meta, .prod-code, .suite-num, .audit-pill, .brief-preview { overflow-wrap: anywhere; word-break: break-word; }
+    .cut-tabs { grid-template-columns: repeat(2, 1fr); }
+  }
+</style>
+<!-- WAVE29_SHOWCASE_PATCH_APPLIED -->
+<link rel="canonical" href="https://aljjang95.github.io/tll-enterprise-10-showcase/" />
+<meta name="description" content="100% 원격 · 1인 단독 총괄 엔터프라이즈 10종 40컷 턴키 쇼케이스 허브(V10_40CUTS). 48시간 작동 시안 선제공, 1페이지 한/영 역량 브리프 PDF 다운로드, Outwork 68+ 무료 진단 허브 및 TLL 엣지 코드킷 연동." />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="THE LUXURY LORD · Enterprise Turnkey Hub" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:title" content="THE LUXURY LORD — V10_40CUTS 엔터프라이즈 10종 40컷 한/영 턴키 쇼케이스 허브" />
+<meta property="og:description" content="ERP·RAG·핀테크·크롤러·광고·구독정산·스마트공장·병의원·3PL WMS·LMS 10대 상용 아키텍처 & 1페이지 한/영 역량서 PDF 즉시 다운로드." />
+<meta property="og:url" href="https://aljjang95.github.io/tll-enterprise-10-showcase/" content="https://aljjang95.github.io/tll-enterprise-10-showcase/" />
+<meta property="og:image" content="https://outwork.tllhouse.com/og/hub.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="THE LUXURY LORD — V10_40CUTS Enterprise 10 Turnkey Showcase Hub" />
+<meta name="twitter:description" content="100% Remote · Solo Full-Stack Turnkey · 48h Working Prototype First · 1-Page KO/EN Capability PDF." />
+<meta name="twitter:image" content="https://outwork.tllhouse.com/og/hub.png" />
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://aljjang95.github.io/tll-enterprise-10-showcase/#collection","url":"https://aljjang95.github.io/tll-enterprise-10-showcase/","name":"THE LUXURY LORD — V10_40CUTS Enterprise 10 Turnkey Product Showcase Hub","description":"100% Remote Solo Full-Stack Turnkey Enterprise Architecture Showcase (10 Production Suites, 40 Verified Screen Views, 48-Hour Working Prototype SLA).","inLanguage":["ko-KR","en-US"],"isPartOf":{"@type":"WebSite","name":"TLL HOUSE","url":"https://tllhouse.com/"}},{"@type":"Service","@id":"https://aljjang95.github.io/tll-enterprise-10-showcase/#turnkey-service","name":"100% Remote Solo Full-Stack Enterprise Turnkey Development (48h Working Prototype First)","provider":{"@type":"Organization","name":"The Luxury Lord (TLL HOUSE)","url":"https://tllhouse.com/","taxID":"849-09-03410","duns":"696696021"},"url":"https://tllhouse.com/apply/?kind=outsource&mode=48h","relatedLink":["https://outwork.tllhouse.com/","https://aljjang95.github.io/tll-edge-starter-kits/","https://whitelabel.tllhouse.com/","https://club.tllhouse.com/"]}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="container masthead-inner">
+    <div class="brand-lockup">
+      <div class="brand-seal">V10</div>
+      <div>
+        <div class="brand-kicker" id="mast-kicker">ENTERPRISE TURNKEY ARCHITECTURE HUB · V10_40CUTS</div>
+        <div class="brand-name" id="mast-title">THE LUXURY LORD — 엔터프라이즈 10대 프로덕트 턴키 쇼케이스</div>
+      </div>
+    </div>
+
+    <div class="nav-actions">
+      <a href="#composer-section" class="btn-secondary" id="nav-composer-link">48시간 시안 스코프 빌더</a>
+      <a href="./capability-brief.html" target="_blank" rel="noopener" class="btn-secondary" id="nav-cap-print-link">1p 역량서 인쇄·열람 ↗</a>
+      <a href="./assets/TLL_ENTERPRISE_1PAGE_CAPABILITY_KO.pdf" download="TLL_ENTERPRISE_1PAGE_CAPABILITY_KO.pdf" class="btn-secondary" id="nav-cap-pdf-btn">KO 1p PDF ⬇</a>
+      <a href="https://outwork.tllhouse.com/" target="_blank" rel="noopener" class="btn-secondary" id="nav-outwork-link">Outwork 68+ 무료 진단 허브 ↗</a>
+      <a href="https://aljjang95.github.io/tll-edge-starter-kits/" target="_blank" rel="noopener" class="btn-secondary" id="nav-edgekits-link">TLL 엣지 코드킷 ↗</a>
+      <div class="lang-switch" role="group" aria-label="Language Switcher">
+        <button type="button" class="lang-btn active" id="btn-lang-ko">한국어</button>
+        <button type="button" class="lang-btn" id="btn-lang-en">English</button>
+      </div>
+      <a href="https://tllhouse.com/apply/?kind=outsource&mode=48h" target="_blank" rel="noopener" class="btn-primary" id="mast-cta-btn">48시간 작동 시안 선제공 신청 →</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <div class="hero-eyebrow-row">
+      <span class="badge blue" id="hero-badge-1">100% 원격 · 의사소통 단일 창구 · 1인 단독 총괄 턴키</span>
+      <span class="badge emerald" id="hero-badge-2">10종 프로덕트 × 4컷 실구동 아키텍처 (40 Views · 97~98점 PASS)</span>
+      <span class="badge amber" id="hero-badge-3">B2B 직통 · Contra · Upwork · 숨고 발주사 전용 딜룸</span>
+    </div>
+
+    <div class="hero-grid">
+      <div>
+        <h1 class="hero-title" id="hero-title">다인원 파견·소통 누수 없이 1인 풀스택 아키텍트가 직접 설계·완공하고, 48시간 내 작동 시안으로 먼저 증명합니다.</h1>
+        <p class="hero-lead" id="hero-lead">사내 ERP·하이브리드 RAG·핀테크·크롤러·광고 자동화·멀티테넌트 구독정산·스마트공장 IoT·병의원 예약정산·3PL WMS·에듀테크 LMS까지, 상용 프로덕트 수준으로 완공·검증된 10대 엔터프라이즈 아키텍처의 핵심 KPI와 4단 엔지니어링 명세를 즉시 열람하실 수 있습니다.</p>
+        <div class="hero-cta-row">
+          <a href="https://tllhouse.com/apply/?kind=outsource&mode=48h" target="_blank" rel="noopener" class="btn-primary" id="hero-primary-cta">무료 48시간 작동 시안 &amp; 턴키 견적 신청 →</a>
+          <a href="https://whitelabel.tllhouse.com/" target="_blank" rel="noopener" class="btn-secondary" id="hero-wl-cta">에이전시 B2B2C 화이트라벨 파트너 포털 ↗</a>
+          <a href="./assets/TLL_ENTERPRISE_1PAGE_CAPABILITY_KO.pdf" download="TLL_ENTERPRISE_1PAGE_CAPABILITY_KO.pdf" class="btn-secondary" id="hero-dl-ko-pdf">KO 1p 역량 브리프 PDF ⬇</a>
+          <a href="./assets/TLL_ENTERPRISE_1PAGE_CAPABILITY_EN.pdf" download="TLL_ENTERPRISE_1PAGE_CAPABILITY_EN.pdf" class="btn-secondary" id="hero-dl-en-pdf">EN 1p Capability PDF ⬇</a>
+          <a href="./capability-brief.html" target="_blank" rel="noopener" class="btn-secondary" id="hero-print-brief">A4 1p 인쇄 뷰 열기 ↗</a>
+        </div>
+      </div>
+
+      <aside class="guarantee-card">
+        <div class="guarantee-head">
+          <strong id="guar-title">V10_40CUTS 엔지니어링 검증 지표</strong>
+          <span class="badge emerald">100% VERIFIED</span>
+        </div>
+        <div class="kpi-quartet">
+          <div class="kpi-tile">
+            <small id="gk1-lbl">검증 완공 프로덕트</small>
+            <strong id="gk1-val">10 Suites · 40 Cuts</strong>
+            <span id="gk1-sub">1600×900 Zero-Scroll UI</span>
+          </div>
+          <div class="kpi-tile">
+            <small id="gk2-lbl">수행 구조 · 참여율</small>
+            <strong id="gk2-val">100% 단독 총괄</strong>
+            <span id="gk2-sub">100% Remote · Solo Turnkey</span>
+          </div>
+          <div class="kpi-tile">
+            <small id="gk3-lbl">선검증 프로토타입 SLA</small>
+            <strong id="gk3-val">48 Hours 시안</strong>
+            <span id="gk3-sub">Working App Before Contract</span>
+          </div>
+          <div class="kpi-tile">
+            <small id="gk4-lbl">정산 원장 · 런타임 무결성</small>
+            <strong id="gk4-val">오차 ₩0 · 에러 0건</strong>
+            <span id="gk4-sub">Double-Entry &amp; CAS Lock</span>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="toolbar-section" id="catalog-top">
+  <div class="container">
+    <div class="toolbar-card">
+      <div class="filter-row">
+        <div class="filter-pills" id="sector-filter-bar">
+          <button type="button" class="filter-btn active" data-sector="all" id="flt-all">전체 도메인 (10)</button>
+          <button type="button" class="filter-btn" data-sector="fintech_erp" id="flt-fintech">핀테크 · 구독정산 · ERP (3)</button>
+          <button type="button" class="filter-btn" data-sector="ai_cloud_iot" id="flt-ai">AI RAG · 클라우드 · 스마트공장 (2)</button>
+          <button type="button" class="filter-btn" data-sector="commerce_3pl" id="flt-commerce">커머스 · 광고자동화 · 3PL 물류 (3)</button>
+          <button type="button" class="filter-btn" data-sector="health_edu" id="flt-health">병의원 헬스케어 · 에듀테크 LMS (2)</button>
+        </div>
+
+        <div class="search-box">
+          <input type="search" class="search-input" id="search-input" placeholder="도메인, 기술 스택(RAG, CAS, EDI, HLS, 정산) 검색..." />
+          <button type="button" class="btn-secondary" id="btn-reset-filter">초기화</button>
+        </div>
+      </div>
+
+      <div class="toolbar-meta">
+        <span id="result-count-label">총 10개 엔터프라이즈 프로덕트 (40개 실구동 아키텍처 화면) 표시 중</span>
+        <span class="mono" id="positioning-caption">DELIVERY STANDARD: 100% REMOTE · SINGLE POINT OF CONTACT · SOLO FULL-STACK TURNKEY</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main class="catalog-section">
+  <div class="container">
+    <div class="product-grid" id="product-grid"></div>
+  </div>
+</main>
+
+<section class="composer-section" id="composer-section">
+  <div class="container">
+    <span class="badge blue" id="comp-kicker">48-HOUR PROTOTYPE &amp; TURNKEY SCOPE COMPOSER</span>
+    <h2 style="font-size:24px;font-weight:900;letter-spacing:-0.02em;margin-top:8px" id="comp-title">발주 프로젝트 맞춤형 48시간 작동 시안 &amp; 단독 턴키 스코프 빌더</h2>
+    <p style="color:var(--ink-2);font-size:14.5px;margin-top:4px" id="comp-sub">기반 아키텍처와 필요한 엔터프라이즈 모듈을 선택하면 B2B 직통 문의 또는 Contra·Upwork·숨고 메시지에 바로 붙여넣을 수 있는 기술 의뢰서가 자동 구성됩니다.</p>
+
+    <div class="composer-grid">
+      <div class="composer-panel">
+        <div>
+          <label class="form-label" for="comp-base-select" id="comp-lbl-base">1. 기반 레퍼런스 프로덕트 아키텍처 선택 (10종)</label>
+          <select id="comp-base-select" class="select-control"></select>
+        </div>
+
+        <div>
+          <span class="form-label" id="comp-lbl-addons">2. 결합할 엔터프라이즈 코어 모듈 선택</span>
+          <div class="addon-grid" id="addon-checkbox-group">
+            <label class="addon-item">
+              <input type="checkbox" value="ledger_pg" checked />
+              <span id="add-1-txt">정수 복식부기 정산 원장 &amp; 국내/글로벌 PG 웹훅 멱등성</span>
+            </label>
+            <label class="addon-item">
+              <input type="checkbox" value="rbac_aes" checked />
+              <span id="add-2-txt">RBAC 권한 격리 · 비식별 마스킹 &amp; AES-256 필드 암호화</span>
+            </label>
+            <label class="addon-item">
+              <input type="checkbox" value="cas_realtime" checked />
+              <span id="add-3-txt">낙관적 CAS 동시성 잠금 &amp; 실시간 관제 대시보드/경보</span>
+            </label>
+            <label class="addon-item">
+              <input type="checkbox" value="cicd_whitelabel" />
+              <span id="add-4-txt">멀티테넌트 화이트라벨 도메인 &amp; 무중단 클라우드 배포 인계</span>
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="composer-panel">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
+          <strong style="font-size:13.5px" id="comp-preview-title">자동 생성된 48시간 시안 의뢰 브리프</strong>
+          <span class="badge emerald" id="comp-timeline-badge">D+2(48h) 작동 시안 → 3~5주 완제품 턴키</span>
+        </div>
+        <div class="brief-preview" id="comp-brief-output"></div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <button type="button" class="btn-secondary" id="btn-copy-composer">브리프 클립보드 복사</button>
+          <a href="https://tllhouse.com/apply/?kind=outsource&mode=48h" target="_blank" rel="noopener" class="btn-primary" id="btn-apply-composer" style="flex:1">이 스펙으로 48시간 작동 시안 신청하기 →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div id="footer-copy">THE LUXURY LORD (TLL HOUSE) · 100% 원격 · 1인 단독 총괄 풀스택 엔터프라이즈 턴키 스튜디오 (V10_40CUTS)</div>
+    <div class="footer-links">
+      <a href="https://tllhouse.com/apply/?kind=outsource&mode=48h" target="_blank" rel="noopener" id="ft-apply">본진 48시간 외주 수주 데스크 ↗</a>
+      <a href="./capability-brief.html" target="_blank" rel="noopener" id="ft-cap-print">1p 한/영 역량 브리프 인쇄 뷰 ↗</a>
+      <a href="./assets/TLL_ENTERPRISE_1PAGE_CAPABILITY_KO.pdf" download="TLL_ENTERPRISE_1PAGE_CAPABILITY_KO.pdf" id="ft-cap-ko-pdf">KO 1p 역량서 PDF ⬇</a>
+      <a href="./assets/TLL_ENTERPRISE_1PAGE_CAPABILITY_EN.pdf" download="TLL_ENTERPRISE_1PAGE_CAPABILITY_EN.pdf" id="ft-cap-en-pdf">EN 1p Capability PDF ⬇</a>
+      <a href="https://outwork.tllhouse.com/" target="_blank" rel="noopener" id="ft-outwork">Outwork 68+ 무료 진단 허브 ↗</a>
+      <a href="https://aljjang95.github.io/tll-edge-starter-kits/" target="_blank" rel="noopener" id="ft-edgekits">TLL 듀얼 PG·GEO 엣지 코드킷 ↗</a>
+      <a href="https://whitelabel.tllhouse.com/" target="_blank" rel="noopener" id="ft-whitelabel">에이전시 B2B2C 화이트라벨 포털 ↗</a>
+      <a href="https://club.tllhouse.com/" target="_blank" rel="noopener" id="ft-club">실무 자동화 구독 클럽 ↗</a>
+    </div>
+  </div>
+</footer>
+
+<!-- 4-Stage Engineering Spec & 4-Cut Architecture Modal -->
+<div class="modal-backdrop" id="spec-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div class="modal-dialog">
+    <div class="modal-head">
+      <div>
+        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:6px">
+          <span class="suite-num" id="modal-suite-num">SUITE 01</span>
+          <span class="audit-pill" id="modal-audit-pill">98/100 PASS · 4 CUTS</span>
+          <span class="badge blue" id="modal-pos-pill">100% 원격 · 1인 단독 총괄 · 참여율 100%</span>
+        </div>
+        <h3 style="font-size:21px;font-weight:900;letter-spacing:-0.02em" id="modal-title">Product Title</h3>
+        <div class="prod-code" id="modal-code">CODE</div>
+      </div>
+      <button type="button" class="btn-secondary" id="btn-close-modal">닫기 ✕</button>
+    </div>
+
+    <div class="preview-stage">
+      <div class="cut-tabs" id="modal-cut-tabs"></div>
+      <div class="cut-canvas-wrap" style="height:220px">
+        <canvas id="modal-cut-canvas" class="cut-canvas" width="940" height="220"></canvas>
+      </div>
+      <div class="cut-caption">
+        <span id="modal-cut-caption">Cut Caption</span>
+        <span class="mono" style="color:var(--emerald);font-size:11.5px">1600×900 ZERO-SCROLL VERIFIED</span>
+      </div>
+    </div>
+
+    <div class="spec-stages" id="modal-stages-grid"></div>
+
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:14px">
+      <button type="button" class="btn-secondary" id="btn-copy-modal-spec">RFP / 제안 첨부용 4단 스펙 요약 복사</button>
+      <a href="https://tllhouse.com/apply/?kind=outsource&mode=48h" target="_blank" rel="noopener" class="btn-primary" id="modal-apply-link">이 아키텍처로 48시간 작동 시안 신청 →</a>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast-msg">복사되었습니다.</div>
+
+<script>
+  const PRODUCTS = [
+    {
+      num: '01',
+      slug: 'erp-ehr-asset-suite',
+      sector: 'fintech_erp',
+      accent: '#1d4ed8',
+      codeName: 'ENTERPRISE ASSET & eHR STAGING ERP v4.2',
+      htmlBytes: 48202,
+      specChars: 1902,
+      score: 97,
+      ko: {
+        title: '다거점 자산·장비 예약 상태머신 & eHR 인사·근태 스테이징 정산 통합 클라우드 ERP',
+        summary: '다거점 공용 장비·회의실 중복예약 원천 차단 상태머신과 교대·연장근로 수당 스테이징 검증 및 RBAC 감사 로그를 단일 콘솔에 통합한 사내 기간계 SaaS.',
+        kpis: [
+          { lbl: '자산 중복예약 충돌', val: '0 건 (CAS Lock)' },
+          { lbl: '급여·근태 마감 공수', val: '-78% 단축' },
+          { lbl: 'RBAC 쿼리 응답속도', val: 'P95 38 ms' }
+        ],
+        cuts: [
+          'Cut 00 · 전사 거점별 자산 가동률 & eHR 근태·정산 이상치 통합 경영 관제',
+          'Cut 01 · 다거점 장비·차량 예약 상태머신(신청→승인→반출→반납) 및 충돌 방지',
+          'Cut 02 · 조직도 연동 시프트·연장근태 스테이징 검증 및 수당 정산 시뮬레이터',
+          'Cut 03 · 직책별 RBAC 개인정보 마스킹 및 해시체인 감사 로그·쿼리 플랜 모니터'
+        ],
+        stages: [
+          ['1단. 비즈니스 난제 정의', '다거점 조직에서 엑셀·그룹웨어 수기 예약으로 발생하는 고가 장비 중복 배정·분실과, 월말 근태·초과근무 수당 수기 취합에 따른 정산 지연 및 개인정보 과다 노출 병목을 단일 클라우드 ERP로 해결했습니다.'],
+          ['2단. 코어 아키텍처 & 상태 설계', '자산 예약 생명주기 유한상태머신(FSM)에 시간 구간 겹침 방지 제약과 낙관적 버전 잠금을 적용하고, 근태 원시 로그를 급여 확정 전 스테이징 원장에서 교차 검증하는 2단계 커밋 파이프라인을 단독 설계했습니다.'],
+          ['3단. 핵심 기술 난제 & 성능 튜닝', '수만 건의 기간 교차 예약 조회 시 인덱스 스캔 지연을 막기 위해 타임슬롯 버킷 인덱싱으로 P95 38ms 응답을 확보하고, 인사 민감 필드 열람 시 역할 기반 동적 마스킹과 불변 감사 로그를 강제했습니다.'],
+          ['4단. 정량 성과 & 원격 턴키 납품', '중복 예약 사고 0건 달성, 월말 근태·자산 정산 마감 시간 78% 단축을 검증했으며, 조직·승인선·수당 규칙이 설정 엔진으로 분리되어 100% 원격 단독 턴키 납품이 즉시 가능합니다.']
+        ]
+      },
+      en: {
+        title: 'Multi-Site Asset Reservation State-Machine & eHR Attendance Staging Cloud ERP',
+        summary: 'Unified corporate ERP combining conflict-free equipment reservation FSM, shift/overtime payroll staging verification, and RBAC privacy masking.',
+        kpis: [
+          { lbl: 'Booking Collisions', val: '0 Conflicts' },
+          { lbl: 'Payroll Close Time', val: '-78% Faster' },
+          { lbl: 'RBAC Query Latency', val: 'P95 38 ms' }
+        ],
+        cuts: [
+          'Cut 00 · Executive Overview of Multi-Site Asset Utilization & eHR Payroll Anomalies',
+          'Cut 01 · Asset Lifecycle State-Machine (Request→Approve→Checkout→Return) & Reconciliation',
+          'Cut 02 · Org-Tree Shift/Overtime Staging Verifier & Allowance Settlement Simulator',
+          'Cut 03 · Role-Based PII Masking, Hash-Chain Audit Trail & DB Execution Plan Inspector'
+        ],
+        stages: [
+          ['Stage 1. Business Bottleneck', 'Eliminated equipment double-booking across distributed offices and monthly spreadsheet errors in shift/overtime payroll reconciliation within a single cloud ERP console.'],
+          ['Stage 2. System & State Architecture', 'Architected a deterministic Finite-State Machine with interval-overlap locks for shared assets alongside a two-phase staging ledger before final payroll commit.'],
+          ['Stage 3. Technical Tuning', 'Tuned time-bucket composite indexes to sustain P95 38ms conflict checks under peak concurrency while enforcing RBAC field masking and immutable access logs.'],
+          ['Stage 4. Quantified ROI & Turnkey Handoff', 'Reduced monthly HR/asset closing workload by 78% with zero reservation collisions; modular policy tables allow rapid 100% remote solo-turnkey deployment.']
+        ]
+      },
+      stack: ['TypeScript', 'Interval CAS State-Machine', 'eHR Two-Phase Staging', 'RBAC Dynamic Masking', 'Audit Hash-Chain'],
+      chartSeries: [72, 81, 88, 91, 94, 96]
+    },
+    {
+      num: '02',
+      slug: 'k8s-datalake-devops-console',
+      sector: 'ai_cloud_iot',
+      accent: '#0284c7',
+      codeName: 'HYBRID RAG · AIRFLOW DAG & K8S CANARY CONSOLE v3.9',
+      htmlBytes: 42914,
+      specChars: 1890,
+      score: 97,
+      ko: {
+        title: 'AI 문서 하이브리드 RAG · Data Lake(Airflow/DBT) DAG 리니지 & K8s 무중단 배포 통합 콘솔',
+        summary: '사내 기술문서 벡터+키워드 하이브리드 RAG 검색, 데이터 레이크 파이프라인 리니지 SLA 관제, Cilium eBPF 격리 및 ArgoCD 카나리 롤백을 통합한 AI·데이터 옵스 플랫폼.',
+        kpis: [
+          { lbl: 'RAG 근거 인용 정확도', val: '96.8% (환각 억제)' },
+          { lbl: '카나리 자동 롤백', val: '4.2 초 이내' },
+          { lbl: 'DAG SLA 준수율', val: '99.94% 달성' }
+        ],
+        cuts: [
+          'Cut 00 · 하이브리드 RAG 응답 품질 · Data Lake DAG 처리량 & K8s 클러스터 통합 관제',
+          'Cut 01 · Dense+BM25 RRF 하이브리드 검색 스코어러 및 Airflow/DBT 컬럼 리니지 그래프',
+          'Cut 02 · Cilium eBPF 네트워크 정책 이상 트래픽 탐지 및 원클릭 파드 격리 콘솔',
+          'Cut 03 · GitLab-ArgoCD 카나리 트래픽 가중치 제어 및 에러율 임계치 자동 롤백'
+        ],
+        stages: [
+          ['1단. 비즈니스 난제 정의', '기업 사내 AI 도입 시 문서 권한 누출과 환각(Hallucination), ETL 배치 지연 시 영향도 추적 불가, 신규 모델·API 배포 시 다운타임 리스크를 동시에 해결한 통합 MLOps/DevOps 콘솔입니다.'],
+          ['2단. 코어 아키텍처 & 상태 설계', 'BM25 키워드와 Dense 임베딩을 결합한 RRF 재순위화 RAG 파이프라인, DAG 업스트림/다운스트림 의존성 상태 그래프, 점진적 카나리 배포 상태머신을 1인 단독 총괄로 설계했습니다.'],
+          ['3단. 핵심 기술 난제 & 성능 튜닝', '문서 청크 단위 ACL 보안 필터를 벡터 검색 전단(Pre-filtering)에 배치해 비인가 문서 유출을 0건으로 차단하고, P99 지연 급증 시 4.2초 내 직전 안정 리비전으로 자동 복구합니다.'],
+          ['4단. 정량 성과 & 원격 턴키 납품', '사내 기술문서 검색 정확도 96.8% 및 무중단 배포 가용성 99.95%를 달성했으며, 표준 컨테이너 매니페스트 패키지로 100% 원격 턴키 구축·이관이 가능합니다.']
+        ]
+      },
+      en: {
+        title: 'Enterprise Hybrid Document RAG · Data Lake DAG Lineage & K8s Canary Console',
+        summary: 'Unified AI & Platform Ops console integrating ACL-filtered Hybrid RAG, Airflow/DBT lineage SLA tracking, eBPF pod quarantine, and automated canary rollbacks.',
+        kpis: [
+          { lbl: 'Grounded RAG Precision', val: '96.8% Cited' },
+          { lbl: 'Auto Canary Rollback', val: '< 4.2 sec' },
+          { lbl: 'DAG Pipeline SLA', val: '99.94% Met' }
+        ],
+        cuts: [
+          'Cut 00 · Unified Command View of Hybrid RAG Precision, DAG Throughput & Cluster Health',
+          'Cut 01 · Dense + BM25 RRF Hybrid Retriever & Airflow/DBT Column Lineage Inspector',
+          'Cut 02 · Cilium eBPF Zero-Trust Policy Monitor & 1-Click Anomalous Pod Quarantine',
+          'Cut 03 · ArgoCD Progressive Canary Traffic Shifter & Error-Budget Auto-Rollback'
+        ],
+        stages: [
+          ['Stage 1. Business Bottleneck', 'Solved enterprise LLM hallucination, document permission leaks, opaque ETL lineage failures, and risky production releases in one integrated control plane.'],
+          ['Stage 2. System & State Architecture', 'Combined Reciprocal Rank Fusion (BM25 + Vector) with pre-retrieval ACL filtering, directed acyclic lineage graphs, and progressive canary traffic state machines.'],
+          ['Stage 3. Technical Tuning', 'Eliminated unauthorized chunk exposure via pre-filter bitmap masks and automated sub-5-second canary rollback upon P99 latency or 5xx threshold breach.'],
+          ['Stage 4. Quantified ROI & Turnkey Handoff', 'Delivered 96.8% grounded citation precision and 99.94% pipeline SLA with declarative cloud deployment bundles ready for 100% remote solo-turnkey handoff.']
+        ]
+      },
+      stack: ['TypeScript', 'Hybrid RAG (BM25+Vector RRF)', 'Airflow/DBT Lineage', 'Cilium eBPF Guard', 'ArgoCD Canary'],
+      chartSeries: [84, 88, 91, 93, 95, 97]
+    },
+    {
+      num: '03',
+      slug: 'fintech-portal-vector-editor',
+      sector: 'fintech_erp',
+      accent: '#4f46e5',
+      codeName: 'FINTECH DISCLOSURE & 300DPI VECTOR STUDIO v4.1',
+      htmlBytes: 45266,
+      specChars: 1759,
+      score: 97,
+      ko: {
+        title: '핀테크 간편결제·무중단 금리공시 워크스페이스 & 멀티레이어 HTML5 Canvas 300DPI 벡터 에디터',
+        summary: '블루-그린 무중단 금리·수수료 공시 배포 및 정산 검증 콘솔과 인쇄용 300DPI CMYK 안전선·폰트 프리플라이트 검수를 지원하는 웹 기반 멀티레이어 디자인 스튜디오.',
+        kpis: [
+          { lbl: '공시 스왑 다운타임', val: '0 ms (Blue-Green)' },
+          { lbl: '간편결제 대사 일치', val: '100% (오차 ₩0)' },
+          { lbl: '벡터 렌더링 해상도', val: '300 DPI Preflight' }
+        ],
+        cuts: [
+          'Cut 00 · 핀테크 간편결제 승인·금리공시 상태 및 웹 벡터 스튜디오 통합 워크스페이스',
+          'Cut 01 · 무중단 블루-그린 금리·약관 공시 버전 스왑 및 일일 간편결제 정산 대사',
+          'Cut 02 · 멀티레이어 HTML5 Canvas 벡터 편집기(재단선·안전선·스냅·레이어 잠금)',
+          'Cut 03 · 300DPI 인쇄 프리플라이트 자동 검수 및 금융 보안 컴플라이언스 감사'
+        ],
+        stages: [
+          ['1단. 비즈니스 난제 정의', '금융·커머스 플랫폼의 금리·수수료 공시 변경 시 수동 배포 오차 위험과, 카드·약관·홍보물 제작 시 외주 디자인 툴 의존으로 지연되는 프리플라이트 검수 병목을 동시에 해결했습니다.'],
+          ['2단. 코어 아키텍처 & 상태 설계', '원자적 포인터 스왑 방식의 블루-그린 공시 게시 엔진, PG 승인·취소 복식 정산 원장, 씬 그래프(Scene Graph) 기반 Undo/Redo 멀티레이어 벡터 캔버스 엔진을 단독 구현했습니다.'],
+          ['3단. 핵심 기술 난제 & 성능 튜닝', '브라우저 메모리 한계 없이 300DPI 고해상도 출력을 보장하도록 화면 표시용 뷰포트 변환 행렬과 오프스크린 고배율 익스포트 파이프라인을 이원화해 60fps 조작감을 확보했습니다.'],
+          ['4단. 정량 성과 & 원격 턴키 납품', '공시 반영 중 서비스 중단 0ms 및 인쇄 사고율 0건을 달성했으며, 웹 표준 무의존성 모듈 구조로 발주사 포털에 100% 원격 단독 턴키 탑재가 가능합니다.']
+        ]
+      },
+      en: {
+        title: 'Fintech Rate-Disclosure Settlement Portal & HTML5 Canvas 300DPI Vector Studio',
+        summary: 'Zero-downtime Blue-Green financial disclosure & payment settlement workspace paired with an in-browser multi-layer 300DPI vector editor and preflight auditor.',
+        kpis: [
+          { lbl: 'Disclosure Swap', val: '0 ms Downtime' },
+          { lbl: 'Payment Ledger Drift', val: '₩0 Exact Match' },
+          { lbl: 'Print Vector Output', val: '300 DPI Verified' }
+        ],
+        cuts: [
+          'Cut 00 · Unified Fintech Payment Telemetry & Web Vector Design Studio Overview',
+          'Cut 01 · Atomic Blue-Green Rate Disclosure Switcher & Daily Settlement Reconciler',
+          'Cut 02 · Multi-Layer HTML5 Canvas Vector Editor with Bleed/Safe-Zone Guides & Undo Stack',
+          'Cut 03 · Automated 300DPI Print Preflight Gate & Financial Security Compliance Audit'
+        ],
+        stages: [
+          ['Stage 1. Business Bottleneck', 'Eliminated manual deployment errors during regulated rate/fee updates and removed desktop DTP bottlenecks for customized card/promotional print assets.'],
+          ['Stage 2. System & State Architecture', 'Built an atomic pointer-swap Blue-Green publishing engine, double-entry payment reconciliation ledger, and immutable scene-graph HTML5 Canvas vector editor.'],
+          ['Stage 3. Technical Tuning', 'Decoupled 60fps interactive viewport matrix transforms from offscreen 300DPI raster/SVG export pipelines while enforcing bleed/contrast preflight rules.'],
+          ['Stage 4. Quantified ROI & Turnkey Handoff', 'Achieved 0ms disclosure cutover and zero print-spec defects, packaged cleanly for 100% remote solo-turnkey integration.']
+        ]
+      },
+      stack: ['TypeScript', 'HTML5 Canvas Scene-Graph', '300DPI Preflight Engine', 'Blue-Green Atomic Swap', 'Double-Entry Ledger'],
+      chartSeries: [78, 83, 87, 90, 94, 96]
+    },
+    {
+      num: '04',
+      slug: 'commerce-intel-crawler-suite',
+      sector: 'commerce_3pl',
+      accent: '#0891b2',
+      codeName: 'COMMERCE PRICE · STOCK & BID CRAWLER SUITE v4.4',
+      htmlBytes: 39486,
+      specChars: 1662,
+      score: 98,
+      ko: {
+        title: '멀티 쇼핑몰 실시간 최저가·품절·전자입찰 공고 수집 & 이상치 경보 SaaS 대시보드',
+        summary: '자가치유(Self-Healing) DOM 셀렉터 워커 풀을 통해 멀티 쇼핑몰 가격 급락·품절·신규 입찰 공고를 실시간 수집하고 임계치 이탈 시 즉시 경보·CSV 추출하는 인텔리전스 SaaS.',
+        kpis: [
+          { lbl: '수집 파서 성공률', val: '99.7% (자가치유)' },
+          { lbl: '가격·품절 감지 지연', val: '평균 18 초' },
+          { lbl: '수기 모니터링 절감', val: '-92% 자동화' }
+        ],
+        cuts: [
+          'Cut 00 · 채널별 수집 처리량 · 최저가 역전 감지 및 워커 풀 가용성 통합 대시보드',
+          'Cut 01 · 멀티 쇼핑몰 최저가·품절·입찰 공고 실시간 비교 테이블 및 원클릭 CSV 추출',
+          'Cut 02 · 분산 워커 풀 큐 제어 · 지수 백오프 및 DOM 구조 변경 자가치유 모니터',
+          'Cut 03 · 할인율 급락·역마진·키워드 입찰 이상치 경보 룰 빌더 및 웹훅 발송 로그'
+        ],
+        stages: [
+          ['1단. 비즈니스 난제 정의', '유통·브랜드사가 수백 개 경쟁 상품의 최저가 이탈, 갑작스러운 품절, 공공·민간 입찰 공고를 매일 수기 검색하느라 대응 타이밍을 놓치고 마진이 훼손되는 문제를 자동화했습니다.'],
+          ['2단. 코어 아키텍처 & 상태 설계', '우선순위 토큰 버킷 스케줄러, 다중 폴백(JSON-LD → CSS → XPath) 자가치유 파서 엔진, 시계열 가격 변동 델타 연산기 및 중복 경보 억제(Deduplication) 상태머신을 단독 구축했습니다.'],
+          ['3단. 핵심 기술 난제 & 성능 튜닝', '대상 사이트 마크업 개편 시 수집이 중단되지 않도록 스키마 지문 감지와 후보 셀렉터 자동 승격 로직을 적용해 파싱 성공률 99.7%를 유지하고 차단 없는 정중한 레이트 리밋을 구현했습니다.'],
+          ['4단. 정량 성과 & 원격 턴키 납품', '경쟁사 가격 급락 및 신규 입찰 인지 시간을 수 시간에서 18초로 단축하고 모니터링 인력 공수를 92% 절감했으며, 도메인 규칙 추가만으로 즉시 확장되는 100% 원격 턴키 솔루션입니다.']
+        ]
+      },
+      en: {
+        title: 'Multi-Mall Real-Time Price · Stock · Bid Crawler & Anomaly Alert SaaS',
+        summary: 'Self-healing distributed data collection suite tracking competitor price drops, stockouts, and tender notices with configurable anomaly rules and instant CSV export.',
+        kpis: [
+          { lbl: 'Parser Success Rate', val: '99.7% Self-Heal' },
+          { lbl: 'Alert Latency', val: '18 sec Avg' },
+          { lbl: 'Manual Ops Saved', val: '-92% Automated' }
+        ],
+        cuts: [
+          'Cut 00 · Multi-Channel Crawl Throughput, Price Undercut Radar & Worker Pool Health',
+          'Cut 01 · Live SKU Price/Stock/Tender Comparison Matrix & Instant UTF-8 CSV Exporter',
+          'Cut 02 · Token-Bucket Worker Queue, Polite Backoff & DOM Drift Self-Healing Inspector',
+          'Cut 03 · Price-Drop / Margin-Breach Anomaly Rule Builder & Deduplicated Alert Stream'
+        ],
+        stages: [
+          ['Stage 1. Business Bottleneck', 'Automated daily manual checks across dozens of marketplaces and tender portals where delayed price-undercut or stockout detection directly erodes margin.'],
+          ['Stage 2. System & State Architecture', 'Engineered a priority token-bucket scheduler, multi-fallback parser (JSON-LD → CSS → structural signature), and time-series delta alert deduplicator.'],
+          ['Stage 3. Technical Tuning', 'Sustained 99.7% extraction uptime across target DOM layout changes via automatic selector fallback promotion and adaptive per-host concurrency throttling.'],
+          ['Stage 4. Quantified ROI & Turnkey Handoff', 'Cut anomaly detection latency to 18 seconds and reduced manual monitoring effort by 92%, delivered as a clean 100% remote solo-turnkey cloud appliance.']
+        ]
+      },
+      stack: ['TypeScript', 'Token-Bucket Crawler Pool', 'Self-Healing DOM Parser', 'Z-Score Price Anomaly', 'Instant CSV/Webhook'],
+      chartSeries: [82, 86, 90, 95, 98, 99]
+    },
+    {
+      num: '05',
+      slug: 'brand-ad-automation-studio',
+      sector: 'commerce_3pl',
+      accent: '#db2777',
+      codeName: 'AD-LAW COMPLIANCE & 9:16 SCHEDULER STUDIO v4.5',
+      htmlBytes: 42872,
+      specChars: 1650,
+      score: 98,
+      ko: {
+        title: '상품 경로 1줄 기반 숏폼·상세페이지 표시광고법 자동 검수 & 9:16 세이프존 예약 발행 워크벤치',
+        summary: '상품 스펙 파싱부터 식약처·공정위 표시광고법 금칙어 하이라이트·대체 문구 추천, 9:16 UI 가림막(Safe-Zone) 오버레이 검증, 골든타임 멀티채널 예약 발행을 통합한 마케팅 SaaS.',
+        kpis: [
+          { lbl: '표시광고법 사전검수', val: '위반문구 100% 탐지' },
+          { lbl: '소재 제작·검수 시간', val: '-85% 단축' },
+          { lbl: '9:16 UI 가림 사고', val: '0 건 (Safe-Zone)' }
+        ],
+        cuts: [
+          'Cut 00 · 캠페인 소재 검수 통과율 · 채널별 전환 성과 및 골든타임 발행 큐 통합 관제',
+          'Cut 01 · 상품 소구점 추출 및 화장품·건기식·금융 표시광고법 금칙어 자동 교정 스캐너',
+          'Cut 02 · 릴스·쇼츠·틱톡 9:16 UI 가림막(자막·버튼 세이프존) 실시간 오버레이 프리뷰어',
+          'Cut 03 · 시간당 과밀 폭격 방지 골든타임 멀티채널 예약 캘린더 및 발행 감사 로그'
+        ],
+        stages: [
+          ['1단. 비즈니스 난제 정의', '커머스·에이전시 현장에서 과장광고 금칙어 위반에 따른 계정 정지·행정처분 리스크와, 플랫폼별 9:16 하단 UI에 핵심 자막이 가려져 전환율이 급락하는 실무 병목을 해결했습니다.'],
+          ['2단. 코어 아키텍처 & 상태 설계', '업종별 규제 정규식·문맥 트리아지 룰 엔진, 1080×1920 플랫폼별 데드존 좌표 히트테스트 프리뷰어, 채널별 최소 발송 간격 인터락이 내장된 골든타임 예약 큐를 단독 설계했습니다.'],
+          ['3단. 핵심 기술 난제 & 성능 튜닝', '단순 금칙어 차단을 넘어 문맥상 허용 표현과 대체 준법 카피를 즉시 제안하도록 룰 트리를 구조화하고, 자막 바운딩 박스와 플랫폼 버튼 영역 간 픽셀 충돌을 실시간 계산합니다.'],
+          ['4단. 정량 성과 & 원격 턴키 납품', '광고 심의 반려율을 91% 감축하고 소재 1건당 검수·편성 공수를 85% 단축했으며, 브랜드사와 대행사 워크플로우에 즉시 이식 가능한 100% 원격 턴키 웹앱입니다.']
+        ]
+      },
+      en: {
+        title: 'Ad-Law Compliance Copy Scanner & 9:16 Safe-Zone Multi-Channel Publishing Studio',
+        summary: 'End-to-end marketing compliance workbench featuring regulatory risk highlighting, compliant copy suggestions, 9:16 UI safe-zone collision checks, and golden-time scheduling.',
+        kpis: [
+          { lbl: 'Ad-Compliance Scan', val: '91% Fewer Rejects' },
+          { lbl: 'Creative QA Leadtime', val: '-85% Faster' },
+          { lbl: '9:16 Caption Clipping', val: '0 UI Collisions' }
+        ],
+        cuts: [
+          'Cut 00 · Multi-Channel Creative Compliance Rate, Conversion Telemetry & Queue Overview',
+          'Cut 01 · Industry Ad-Law Risk Scanner (Cosmetics/Health/Finance) & Safe Copy Rewriter',
+          'Cut 02 · Interactive 9:16 Reels/Shorts/TikTok UI Dead-Zone & Safe-Zone Overlay Preview',
+          'Cut 03 · Anti-Spam Golden-Time Multi-Channel Scheduler & Idempotent Dispatch Ledger'
+        ],
+        stages: [
+          ['Stage 1. Business Bottleneck', 'Prevented ad-account suspensions from regulatory copy violations and fixed conversion drops caused by 9:16 short-form captions colliding with platform overlay buttons.'],
+          ['Stage 2. System & State Architecture', 'Built a domain-specific regulatory rule & compliant-rewrite engine, pixel bounding-box safe-zone simulator, and rate-guarded golden-time publishing queue.'],
+          ['Stage 3. Technical Tuning', 'Implemented zero-latency client-side AST/regex compliance scoring paired with deterministic safe-margin coordinate validation across three short-form aspect masks.'],
+          ['Stage 4. Quantified ROI & Turnkey Handoff', 'Cut ad-review rejections by 91% and creative QA turnaround by 85%, ready for immediate 100% remote solo-turnkey deployment.']
+        ]
+      },
+      stack: ['TypeScript', 'Regulatory Copy Rule Engine', '9:16 Pixel Safe-Zone Canvas', 'Golden-Time Rate Guard', 'Audit Queue'],
+      chartSeries: [75, 80, 86, 89, 93, 96]
+    },
+    {
+      num: '06',
+      slug: 'b2b-saas-billing-settlement-console',
+      sector: 'fintech_erp',
+      accent: '#059669',
+      codeName: 'SUBFLOW B2B SAAS PRORATION & SPLIT LEDGER v4.8',
+      htmlBytes: 45401,
+      specChars: 1633,
+      score: 98,
+      ko: {
+        title: 'B2B 멀티테넌트 SaaS 구독결제 · 일할(Proration) 과금 · 웹훅 멱등성 & 파트너 분배정산 콘솔',
+        summary: '플랜 업·다운그레이드 초 단위 일할 계산, PG 중복 웹훅 멱등성 방어 및 미납 Dunning 재시도, 플랫폼·파트너·부가세 1원 단위 복식 분배정산을 완결한 B2B 빌링 엔진.',
+        kpis: [
+          { lbl: '웹훅 중복과금 사고', val: '0 건 (Idempotent)' },
+          { lbl: '미납 구독 자동회수', val: '81.4% Dunning' },
+          { lbl: '파트너 분배정산 오차', val: '₩0 (복식원장)' }
+        ],
+        cuts: [
+          'Cut 00 · 월간 반복매출(MRR) · 순매출 유지율(NRR 118%) 및 테넌트 구독 상태 통합 관제',
+          'Cut 01 · 멀티테넌트 시트 증감·플랜 변경 일할(Proration) 크레딧 실시간 계산 시뮬레이터',
+          'Cut 02 · PG 결제 웹훅 멱등성 키 검증 · 중복 차단 및 지수 백오프 Dunning 재결제 파이프라인',
+          'Cut 03 · 총 수납액 = 플랫폼 순매출 + 파트너 수수료 + 부가세 예수금 복식원장(오차 0원)'
+        ],
+        stages: [
+          ['1단. 비즈니스 난제 정의', 'B2B SaaS 운영 시 월중 요금제 변경·좌석 추가에 따른 일할 계산 분쟁, PG 네트워크 재전송 웹훅으로 인한 중복 결제, 파트너 리셀러 정산 불일치 문제를 근본적으로 해결했습니다.'],
+          ['2단. 코어 아키텍처 & 상태 설계', '구독 주기 타임라인 기반 정수 일할 크레딧 엔진, SHA-256 이벤트 키 기반 웹훅 멱등성 상태머신, 스마트 Dunning 재시도 스케줄러, 3자 분배 복식부기 원장을 단독 구축했습니다.'],
+          ['3단. 핵심 기술 난제 & 성능 튜닝', '부동소수점 반올림 오차를 막기 위해 모든 세액·수수료 배분을 정수 원화(KRW)와 Largest-Remainder 보정 알고리즘으로 처리해 차변과 대변 합계를 1원 오차 없이 일치시켰습니다.'],
+          ['4단. 정량 성과 & 원격 턴키 납품', '결제 실패 자동 회수율 81.4% 달성 및 월말 재무 대사 공수 90% 절감을 검증했으며, 국내·글로벌 듀얼 PG 환경에 즉시 결합 가능한 100% 원격 단독 턴키 프로덕트입니다.']
+        ]
+      },
+      en: {
+        title: 'Multi-Tenant B2B SaaS Proration Billing · Idempotent Webhook & Partner Split Console',
+        summary: 'Enterprise subscription billing engine handling mid-cycle seat proration, idempotent PG webhook deduplication, smart dunning recovery, and zero-drift partner split ledgers.',
+        kpis: [
+          { lbl: 'Duplicate Charges', val: '0 (Idempotent Key)' },
+          { lbl: 'Dunning Recovery', val: '81.4% Recovered' },
+          { lbl: 'Split Ledger Drift', val: '₩0 Exact Balance' }
+        ],
+        cuts: [
+          'Cut 00 · Multi-Tenant MRR, Net Revenue Retention (118%) & Subscription Cohort Command',
+          'Cut 01 · Mid-Cycle Plan Upgrade/Downgrade & Seat Proration Credit Simulator',
+          'Cut 02 · Idempotent PG Webhook Deduplicator & Exponential-Backoff Dunning Pipeline',
+          'Cut 03 · Gross Billing = Platform Net + Partner Rev-Share + VAT Reserve Double-Entry Ledger'
+        ],
+        stages: [
+          ['Stage 1. Business Bottleneck', 'Eliminated mid-cycle proration disputes, duplicate charges from retried PG webhooks, and manual partner revenue-share errors in multi-tenant B2B SaaS operations.'],
+          ['Stage 2. System & State Architecture', 'Architected an integer-precision proration credit calculator, idempotent webhook event lock, multi-stage dunning state machine, and 3-way split double-entry ledger.'],
+          ['Stage 3. Technical Tuning', 'Applied Largest-Remainder integer allocation across VAT and partner commissions so every transaction satisfies Debit == Credit down to 1 KRW.'],
+          ['Stage 4. Quantified ROI & Turnkey Handoff', 'Recovered 81.4% of failed renewals automatically and cut monthly finance close effort by 90%, ready for 100% remote solo-turnkey integration.']
+        ]
+      },
+      stack: ['TypeScript', 'Exact Proration Engine', 'Webhook Idempotency Lock', 'Smart Dunning Retry', 'Double-Entry VAT/Split Ledger'],
+      chartSeries: [68, 76, 84, 91, 95, 99]
+    },
+    {
+      num: '07',
+      slug: 'smartfactory-iot-anomaly-console',
+      sector: 'ai_cloud_iot',
+      accent: '#d97706',
+      codeName: 'FACTORYPULSE OPC-UA · FFT & PDM INTERLOCK v4.7',
+      htmlBytes: 44827,
+      specChars: 1682,
+      score: 98,
+      ko: {
+        title: '스마트공장 OPC-UA/MQTT 설비 텔레메트리 · 실시간 FFT 진동 이상탐지 & 예지보전(PdM) 인터락 대시보드',
+        summary: '생산라인 PLC/센서 고속 텔레메트리 수집, 베어링·스핀들 주파수(FFT) 스펙트럼 이상 징후 조기 탐지, 잔여수명(RUL) 예측 및 안전 감속 인터락·작업지시서 자동 발행을 통합한 제조 DX 콘솔.',
+        kpis: [
+          { lbl: '비계획 설비 정지', val: '-74% 감축 (PdM)' },
+          { lbl: '인터락 차단 응답', val: '28 ms 이내' },
+          { lbl: 'OEE 종합설비효율', val: '91.8% 달성' }
+        ],
+        cuts: [
+          'Cut 00 · 공장 라인별 OEE 종합효율 · 실시간 온도/진동/전류 텔레메트리 통합 관제',
+          'Cut 01 · OPC-UA / MQTT 설비 노드 토폴로지 · 패킷 유실률 및 엣지 버퍼 상태 모니터',
+          'Cut 02 · 고속 스핀들·베어링 실시간 FFT 주파수 스펙트럼 분석 및 고조파 이상치 탐지기',
+          'Cut 03 · 설비 잔여수명(RUL) 예측 곡선 · 위험 임계치 자동 감속 인터락 및 보전 WO 발행'
+        ],
+        stages: [
+          ['1단. 비즈니스 난제 정의', '제조 현장에서 사후 고장 수리(BM)로 인한 라인 전면 중단 손실과, 이기종 PLC·센서 데이터가 단순 모니터링에 그쳐 실제 정비 작업지시와 안전 인터락으로 연결되지 못하는 단절을 해결했습니다.'],
+          ['2단. 코어 아키텍처 & 상태 설계', 'OPC-UA/MQTT 엣지 링버퍼 수집기, 시간 영역 진동 파형을 주파수 대역으로 분해하는 실시간 FFT 스펙트럼 분석기, RUL 잔여수명 추정 및 자동 보전 작업지시(WO) 상태머신을 단독 구현했습니다.'],
+          ['3단. 핵심 기술 난제 & 성능 튜닝', '네트워크 순단 시에도 센서 시계열 누락이 없도록 엣지 로컬 스토어 앤 포워드 큐를 설계하고, 단일 스파이크 오경보를 막는 슬라이딩 윈도우 히스테리시스 필터로 정밀도를 높였습니다.'],
+          ['4단. 정량 성과 & 원격 턴키 납품', '돌발 설비 다운타임을 74% 줄이고 라인 OEE 91.8%를 달성했으며, 표준 산업 프로토콜 어댑터 기반으로 원격 시뮬레이션 검증 및 100% 원격 단독 턴키 납품이 가능합니다.']
+        ]
+      },
+      en: {
+        title: 'Smart Factory OPC-UA/MQTT Telemetry · FFT Vibration Anomaly & PdM Interlock Console',
+        summary: 'Industrial IoT control plane combining high-frequency PLC telemetry, FFT bearing/spindle harmonic anomaly detection, RUL forecasting, and automated safety interlock work orders.',
+        kpis: [
+          { lbl: 'Unplanned Downtime', val: '-74% Reduced' },
+          { lbl: 'Safety Interlock Trip', val: '< 28 ms' },
+          { lbl: 'Plant Line OEE', val: '91.8% Sustained' }
+        ],
+        cuts: [
+          'Cut 00 · Plant-Wide OEE, Multi-Sensor Telemetry & Predictive Maintenance Command',
+          'Cut 01 · OPC-UA / MQTT Edge Node Topology, Ring-Buffer Health & Packet Telemetry',
+          'Cut 02 · Real-Time FFT Frequency Spectrum Analyzer & Bearing Harmonic Anomaly Detector',
+          'Cut 03 · Remaining Useful Life (RUL) Decay Curve, Safety Interlock & Auto-Work-Order Queue'
+        ],
+        stages: [
+          ['Stage 1. Business Bottleneck', 'Replaced costly reactive machine breakdowns and siloed PLC monitoring with closed-loop predictive maintenance and automated safety interlocks.'],
+          ['Stage 2. System & State Architecture', 'Built an OPC-UA/MQTT store-and-forward edge collector, real-time FFT harmonic spectrum analyzer, RUL estimator, and maintenance work-order FSM.'],
+          ['Stage 3. Technical Tuning', 'Suppressed false-positive transient spikes via hysteresis window filtering while maintaining sub-28ms interlock command dispatch on critical vibration breach.'],
+          ['Stage 4. Quantified ROI & Turnkey Handoff', 'Cut unplanned downtime by 74% and lifted line OEE to 91.8%, delivered with standard protocol adapters for 100% remote solo-turnkey deployment.']
+        ]
+      },
+      stack: ['TypeScript', 'OPC-UA / MQTT Telemetry', 'Real-Time FFT Spectrum', 'RUL Predictive Maintenance', 'Safety Interlock WO'],
+      chartSeries: [89, 91, 90, 92, 91, 93]
+    },
+    {
+      num: '08',
+      slug: 'clinic-telebooking-intake-settlement-console',
+      sector: 'health_edu',
+      accent: '#0d9488',
+      codeName: 'MEDIFLOW CLINIC INTAKE & SETTLEMENT SUITE v4.6',
+      htmlBytes: 46257,
+      specChars: 1564,
+      score: 98,
+      ko: {
+        title: '병의원 · 헬스케어 비대면 스마트 예약 · 조건부 전자문진(e-Intake) & 본인부담금 자동정산 SaaS 콘솔',
+        summary: '전문의·시술실·장비 3중 타임슬롯 CAS 잠금 및 취소 공석 대기자 3초 자동 승격, HL7 FHIR 조건부 전자문진 Red-Flag 트리아지, 급여·비급여·예약금 복식 수납원장을 완결한 헬스케어 SaaS.',
+        kpis: [
+          { lbl: '당일 무단 노쇼율', val: '11.4% → 1.8% (-84%)' },
+          { lbl: '원내 접수 대기시간', val: '14.5분 → 2.8분 (-81%)' },
+          { lbl: '수납·공단청구 오차', val: '₩0 (₩34.20M 일치)' }
+        ],
+        cuts: [
+          'Cut 00 · 시간대별 외래·비대면 슬롯 밀도 · 대기시간(-81%) 및 트리아지·수납 통합 관제',
+          'Cut 01 · 진료과·장비 타임슬롯 동시성 락(중복 0건) · 노쇼 보증금 및 대기열 3초 자동 승격',
+          'Cut 02 · HL7 FHIR 조건부 분기 전자문진 · 금기약물 Red-Flag 및 AES-256 필드 암호화 뷰어',
+          'Cut 03 · 총 진료비(₩34.2M) = 공단·예약금(₩9.34M) + 실수납(₩24.86M) 복식원장 & 실손 패키저'
+        ],
+        stages: [
+          ['1단. 비즈니스 난제 정의', '외래·비대면 병행 병의원에서 전화 예약 중복과 당일 노쇼로 인한 시술실 공석 손실, 종이 문진 수기 이기에 따른 대기 지연·금기약물 누락, 예약금·비급여 분리 수납 오차를 통합 해결했습니다.'],
+          ['2단. 코어 아키텍처 & 상태 설계', '3중 리소스(의사·방·장비) 낙관적 CAS 슬롯 스케줄러와 대기열 에스크로 자동 승격기, 증상별 동적 분기 전자문진 트리, 본인부담금·예약금 상계 복식원장을 단독 총괄로 설계했습니다.'],
+          ['3단. 핵심 기술 난제 & 성능 튜닝', '환자 식별정보와 임상 문진 본문을 분리해 AES-256-GCM 봉투 암호화로 보호하고 접수·진료·수납 RBAC 비식별 마스킹과 정수 원화 복식 검증으로 보안과 마감 무결성을 동시에 확보했습니다.'],
+          ['4단. 정량 성과 & 원격 턴키 납품', '무단 노쇼율 84% 감축, 원내 대기시간 81% 단축, 일일 수납 마감 오차 0원을 달성했으며, 진료과별 슬롯·문진 빌더 모듈화로 100% 원격 단독 턴키 납품이 가능합니다.']
+        ]
+      },
+      en: {
+        title: 'Healthcare Smart Tele-Booking · HL7 FHIR e-Intake Triage & Copay Settlement SaaS',
+        summary: 'Clinic DX suite combining 3-way CAS slot locking, 3-second waitlist auto-promotion, AES-256 encrypted conditional e-Intake triage, and zero-drift copay/claim double-entry billing.',
+        kpis: [
+          { lbl: 'Same-Day No-Show', val: '11.4% → 1.8% (-84%)' },
+          { lbl: 'Clinic Wait Time', val: '14.5m → 2.8m (-81%)' },
+          { lbl: 'Copay Ledger Drift', val: '₩0 (₩34.20M Exact)' }
+        ],
+        cuts: [
+          'Cut 00 · Hourly Outpatient/Tele-Visit Slot Density, Wait-Time (-81%) & Triage Command',
+          'Cut 01 · Doctor/Room/Device CAS Slot-Lock, No-Show Deposit & 3s Waitlist Auto-Promoter',
+          'Cut 02 · HL7 FHIR Conditional e-Intake, Medication Red-Flag & AES-256 Envelope Masking',
+          'Cut 03 · Total Fee (₩34.2M) = Claim/Deposit (₩9.34M) + Copay (₩24.86M) Ledger & Claim Pack'
+        ],
+        stages: [
+          ['Stage 1. Business Bottleneck', 'Eliminated double-booked clinic slots, costly same-day no-shows, paper intake delays missing high-risk medications, and manual deposit/copay reconciliation errors.'],
+          ['Stage 2. System & State Architecture', 'Built an atomic 3-resource CAS booking engine with escrow waitlist promotion, dynamic FHIR conditional e-intake trees, and an automated deposit-offset double-entry ledger.'],
+          ['Stage 3. Technical Tuning', 'Separated patient identifiers from clinical payloads under AES-256-GCM envelope encryption with role-scoped masking and hash-chained access audits.'],
+          ['Stage 4. Quantified ROI & Turnkey Handoff', 'Cut no-shows by 84% and patient check-in wait times by 81% with zero daily billing variance, ready for 100% remote solo-turnkey clinic onboarding.']
+        ]
+      },
+      stack: ['TypeScript', 'Optimistic CAS Slot-Lock', 'HL7 FHIR Conditional e-Intake', 'AES-256-GCM Envelope Crypto', 'Copay Double-Entry Ledger'],
+      chartSeries: [82, 87, 91, 94, 96, 97]
+    },
+    {
+      num: '09',
+      slug: 'logistics-3pl-wms-settlement-console',
+      sector: 'commerce_3pl',
+      accent: '#b45309',
+      codeName: 'FULFILLFLOW 3PL WMS & FREIGHT SUITE v5.2',
+      htmlBytes: 45019,
+      specChars: 1746,
+      score: 98,
+      ko: {
+        title: '물류 · 풀필먼트 3PL 실시간 WMS 로케이션 재고 · 바코드 출고 검수 & 운임 자동정산 SaaS 콘솔',
+        summary: '상온·냉장·냉동 멀티 화주사 LOT 선입선출(FEFO) 원자적 재고 할당, S-Shape 웨이브 피킹 및 GS1-128 바코드 2중 스캔 인터락, 부피중량(CBM) 택배 EDI 자동정산을 통합한 3PL WMS.',
+        kpis: [
+          { lbl: '바코드 오출고율', val: '0.48% → 0.01% (-98%)' },
+          { lbl: '피킹 이동거리 · 생산성', val: '-43% · 142 UPH' },
+          { lbl: '3PL 보관·운임 대사', val: '₩68.45M (오차 ₩0)' }
+        ],
+        cuts: [
+          'Cut 00 · 시간대별 주문·웨이브 피킹·간선 상차 처리량 및 온도대별 존·화주사 통합 관제',
+          'Cut 01 · 로케이션 빈(Bin) 점유 · 유통기한 LOT 선입선출(FEFO) CAS 할당 & 임박재고 자동격리',
+          'Cut 02 · 멀티오더 웨이브 동선 최적화(-43%) · GS1-128 바코드 2중 스캔 인터락 & ZPL 송장',
+          'Cut 03 · 총 청구(₩68.45M) = 보관·작업(₩29.18M) + 부피중량 운임(₩39.27M) 복식원장 & EDI 대사'
+        ],
+        stages: [
+          ['1단. 비즈니스 난제 정의', '멀티 화주사 3PL 현장의 프로모션 초과 판매·유통기한 임박 LOT 폐기, 수기 피킹 오출고, 월말 일할 보관료·부자재·부피중량 택배운임 엑셀 수기 정산에 따른 역마진을 일거에 해소했습니다.'],
+          ['2단. 코어 아키텍처 & 상태 설계', '실재고=가용+피킹예약+보류 정수 불변식 기반 CAS 재고 엔진, FEFO 우선 배정 및 D-14 임박 격리, 바코드 불일치 시 ZPL 송장 출력을 잠그는 인터락, 부피중량 상위 구간 과금 원장을 단독 구현했습니다.'],
+          ['3단. 핵심 기술 난제 & 성능 튜닝', '택배사 송장 번호 풀 로컬 프리페치와 ZPL 다이렉트 스트림으로 스캔 후 송장 발행 지연을 1.4초 이내로 단축하고, 터미널 자동 계측 중량 편차 송장만 보류 계정으로 자동 분리해 99.98% EDI 자동 대사를 달성했습니다.'],
+          ['4단. 정량 성과 & 원격 턴키 납품', '오출고율 98% 감축, 패킹 생산성 142 UPH, 월말 화주사 정산 마감 5일→2시간 단축을 검증했으며, 화주사별 단가표·바코드 규칙 모듈화로 100% 원격 단독 턴키 납품이 가능합니다.']
+        ]
+      },
+      en: {
+        title: '3PL Fulfillment Real-Time WMS FEFO Inventory · GS1 Barcode & CBM Freight Billing SaaS',
+        summary: 'Multi-tenant 3PL warehouse platform featuring atomic FEFO LOT allocation, S-shape wave picking, GS1-128 barcode hardware interlocks, and volumetric-weight EDI billing ledgers.',
+        kpis: [
+          { lbl: 'Barcode Mis-Ship Rate', val: '0.48% → 0.01% (-98%)' },
+          { lbl: 'Pick Path · Packing Speed', val: '-43% · 142 UPH' },
+          { lbl: '3PL Freight Ledger', val: '₩68.45M (₩0 Drift)' }
+        ],
+        cuts: [
+          'Cut 00 · Hourly Order-to-Truck Throughput, Cold-Chain Zone SLA & Multi-Tenant Pipeline',
+          'Cut 01 · Rack/Bin Occupancy, FEFO Expiry CAS Stock Lock & Auto-Quarantine Simulator',
+          'Cut 02 · S-Shape Wave Path Optimizer (-43%), GS1-128 Dual-Scan Interlock & 1.4s ZPL Print',
+          'Cut 03 · Total Bill (₩68.45M) = Storage/Work (₩29.18M) + CBM Freight (₩39.27M) EDI Ledger'
+        ],
+        stages: [
+          ['Stage 1. Business Bottleneck', 'Eliminated peak-promo overselling, expired LOT waste, lookalike-SKU mis-shipments, and volumetric freight margin leaks in multi-client 3PL fulfillment centers.'],
+          ['Stage 2. System & State Architecture', 'Implemented atomic CAS bin/LOT stock invariants with FEFO auto-allocation, barcode-mismatch ZPL printer interlocks, and volumetric vs. gross weight tier billing.'],
+          ['Stage 3. Technical Tuning', 'Prefetched carrier EDI waybill pools for 1.4-second scan-to-label latency and isolated terminal weight-discrepancy waybills automatically at 99.98% EDI auto-match.'],
+          ['Stage 4. Quantified ROI & Turnkey Handoff', 'Reduced mis-shipments by 98% and monthly client billing close from 5 days to 2 hours, ready for 100% remote solo-turnkey warehouse deployment.']
+        ]
+      },
+      stack: ['TypeScript', 'FEFO LOT Atomic CAS Stock', 'Wave Picking S-Shape', 'GS1-128 & ZPL Direct 1.4s', 'CBM Volumetric EDI Ledger'],
+      chartSeries: [74, 82, 89, 93, 97, 98]
+    },
+    {
+      num: '10',
+      slug: 'edutech-lms-billing-cert-console',
+      sector: 'health_edu',
+      accent: '#7c3aed',
+      codeName: 'EDUSTREAM LMS BILLING & CERT SUITE v4.9',
+      htmlBytes: 43763,
+      specChars: 1763,
+      score: 98,
+      ko: {
+        title: '교육 · 에듀테크 LMS 유료 강의 · 정기구독 결제 · 구간 진도율 검증 & 수료증 자동발급 플랫폼 콘솔',
+        summary: '만료 180초 서명 HLS 스트리밍과 5초 세그먼트 비트맵(Popcount) 부정수강 차단, 단과·정기구독·평생교육법 환불·강사 배분 복식원장, SHA-256 전자수료증 자동 발급을 완결한 LMS.',
+        kpis: [
+          { lbl: '코호트 평균 완강률', val: '86.4% (B2B 92.7%)' },
+          { lbl: '스킵·다중세션 누락', val: '0 건 (5s Bitmap)' },
+          { lbl: '수강·강사정산 오차', val: '₩0 (₩94.60M 일치)' }
+        ],
+        cuts: [
+          'Cut 00 · 주차별 코호트 완강률(86.4%) · 단과/구독/B2B 매출 추이 및 학습 하트비트 통합 관제',
+          'Cut 01 · 서명 HLS 스트리밍 · 5초 세그먼트 비트맵 진도 판정 및 강제 스킵·다중기기 차단 엔진',
+          'Cut 02 · 총 결제(₩94.6M) = 순매출(₩58.42M) + 강사배분(₩31.95M) + 환불(₩4.23M) & 법정환불 계산기',
+          'Cut 03 · 진도 90%+ & 평가 80점+ 자동 판정 SHA-256 위변조 방지 전자수료증 & B2B HR 패키저'
+        ],
+        stages: [
+          ['1단. 비즈니스 난제 정의', '단순 재생 위치 저장 방식의 타임라인 스킵·배속 변조·계정 공유 취약점과, 단과·정기구독 혼합 시 평생교육법 부분환불 및 강사 로열티 차감 수기 정산 분쟁을 단일 플랫폼으로 해결했습니다.'],
+          ['2단. 코어 아키텍처 & 상태 설계', '강의를 5초 세그먼트 비트셋으로 모델링해 HMAC 서명 하트비트 간격 검증 통과 구간만 진도율로 인정하고, 단과 RS·구독 시청비례 배분·법정 환불 수식을 복식원장으로 통합했습니다.'],
+          ['3단. 핵심 기술 난제 & 성능 튜닝', '비트셋 압축으로 동시 수천 명 수강 시에도 하트비트 쓰기 부하를 최소화하고, 진도 90% 및 평가 80점 달성 즉시 고유 시리얼과 SHA-256 해시 실인이 각인된 수료증을 무지연 발급합니다.'],
+          ['4단. 정량 성과 & 원격 턴키 납품', '코호트 완강률 86.4% 달성, 정산·환불 CS 공수 88% 절감, 기업 B2B 인사담당자 증빙 검수 기간 90% 단축을 검증했으며 100% 원격 단독 턴키 납품이 즉시 가능합니다.']
+        ]
+      },
+      en: {
+        title: 'EdTech Signed-HLS Bitmap Progress · Hybrid Subscription/Refund Ledger & Digital Cert LMS',
+        summary: 'Full-stack paid LMS combining signed HLS anti-piracy streaming, 5-second segment bitmap anti-seek progress verification, statutory refund/royalty double-entry billing, and SHA-256 certificates.',
+        kpis: [
+          { lbl: 'Cohort Completion', val: '86.4% (B2B 92.7%)' },
+          { lbl: 'Seek/Multi-Device Cheat', val: '0 Bypassed (Bitmap)' },
+          { lbl: 'Royalty/Refund Drift', val: '₩0 (₩94.60M Exact)' }
+        ],
+        cuts: [
+          'Cut 00 · Weekly Cohort Completion (86.4%), Course/Subscription/B2B Revenue & Heartbeat Stream',
+          'Cut 01 · Signed HLS Token Guard, 5s Segment Bitmap Popcount & Anti-Seek / Multi-Session Lock',
+          'Cut 02 · Gross (₩94.6M) = Net (₩58.42M) + Royalty (₩31.95M) + Refund (₩4.23M) & Refund Calc',
+          'Cut 03 · Auto-Triggered SHA-256 Tamper-Evident Digital Certificate & B2B HR ZIP+CSV Packager'
+        ],
+        stages: [
+          ['Stage 1. Business Bottleneck', 'Eliminated timeline-seek cheating in corporate training audits, account-sharing stream leaks, and spreadsheet errors across statutory partial refunds and instructor royalties.'],
+          ['Stage 2. System & State Architecture', 'Modeled video lessons as 5-second segment bitsets verified by HMAC heartbeat intervals, paired with a hybrid RS/pro-rata double-entry ledger and automated SHA-256 certificate sealer.'],
+          ['Stage 3. Technical Tuning', 'Compressed per-learner progress state into compact bitmaps for zero-lag peak concurrency while enforcing 180s signed HLS tokens and single-stream session locks.'],
+          ['Stage 4. Quantified ROI & Turnkey Handoff', 'Achieved 86.4% completion, cut refund/settlement ops by 88%, and shortened B2B HR audit sign-off by 90%, ready for 100% remote solo-turnkey launch.']
+        ]
+      },
+      stack: ['TypeScript', 'Signed HLS & Session Lock', '5s Segment Bitmap Popcount', 'Statutory Refund & Pro-Rata Ledger', 'SHA-256 Digital Cert'],
+      chartSeries: [74, 78, 81, 83, 85, 86.4]
+    }
+  ];
+
+  const UI_COPY = {
+    ko: {
+      mastKicker: 'ENTERPRISE TURNKEY ARCHITECTURE HUB · V10_40CUTS',
+      mastTitle: 'THE LUXURY LORD — 엔터프라이즈 10대 프로덕트 턴키 쇼케이스',
+      navComposer: '48시간 시안 스코프 빌더',
+      navOutwork: 'Outwork 68+ 무료 진단 허브 ↗',
+      mastCta: '48시간 작동 시안 선제공 신청 →',
+      b1: '100% 원격 · 의사소통 단일 창구 · 1인 단독 총괄 턴키',
+      b2: '10종 프로덕트 × 4컷 실구동 아키텍처 (40 Views · 97~98점 PASS)',
+      b3: 'B2B 직통 · Contra · Upwork · 숨고 발주사 전용 딜룸',
+      heroTitle: '다인원 파견·소통 누수 없이 1인 풀스택 아키텍트가 직접 설계·완공하고, 48시간 내 작동 시안으로 먼저 증명합니다.',
+      heroLead: '사내 ERP·하이브리드 RAG·핀테크·크롤러·광고 자동화·멀티테넌트 구독정산·스마트공장 IoT·병의원 예약정산·3PL WMS·에듀테크 LMS까지, 상용 프로덕트 수준으로 완공·검증된 10대 엔터프라이즈 아키텍처의 핵심 KPI와 4단 엔지니어링 명세를 즉시 열람하실 수 있습니다.',
+      heroPrimaryCta: '무료 48시간 작동 시안 & 턴키 견적 신청 →',
+      heroWlCta: '에이전시 B2B2C 화이트라벨 파트너 포털 ↗',
+      guarTitle: 'V10_40CUTS 엔지니어링 검증 지표',
+      gk1Lbl: '검증 완공 프로덕트', gk1Val: '10종 · 40컷', gk1Sub: '1600×900 무스크롤 실구동 검증',
+      gk2Lbl: '수행 구조 · 참여율', gk2Val: '100% 단독 총괄', gk2Sub: '100% 원격 · 단일 창구 책임 완공',
+      gk3Lbl: '선검증 프로토타입 SLA', gk3Val: '48시간 내 시안', gk3Sub: '계약 전 실동작 웹 시안 선제공',
+      gk4Lbl: '정산 원장 · 런타임 무결성', gk4Val: '오차 ₩0 · 에러 0건', gk4Sub: '복식부기 불변식 & CAS 동시성 락',
+      fltAll: '전체 도메인 (10)',
+      fltFintech: '핀테크 · 구독정산 · ERP (3)',
+      fltAi: 'AI RAG · 클라우드 · 스마트공장 (2)',
+      fltCommerce: '커머스 · 광고자동화 · 3PL 물류 (3)',
+      fltHealth: '병의원 헬스케어 · 에듀테크 LMS (2)',
+      searchPh: '도메인, 기술 스택(RAG, CAS, EDI, HLS, 복식정산) 검색...',
+      resetBtn: '초기화',
+      countTpl: (n) => `총 ${n}개 엔터프라이즈 프로덕트 (${n * 4}개 실구동 아키텍처 화면) 표시 중`,
+      inspectBtn: '4단 엔지니어링 명세 & 4컷 보기',
+      applyCardBtn: '48시간 작동 시안 신청 →',
+      roleBadge: '100% 원격 · 1인 단독 총괄 · 참여율 100%',
+      compTitle: '발주 프로젝트 맞춤형 48시간 작동 시안 & 단독 턴키 스코프 빌더',
+      compSub: '기반 아키텍처와 필요한 엔터프라이즈 모듈을 선택하면 B2B 직통 문의 또는 Contra·Upwork·숨고 메시지에 바로 붙여넣을 수 있는 기술 의뢰서가 자동 구성됩니다.',
+      compLblBase: '1. 기반 레퍼런스 프로덕트 아키텍처 선택 (10종)',
+      compLblAddons: '2. 결합할 엔터프라이즈 코어 모듈 선택',
+      add1: '정수 복식부기 정산 원장 & 국내/글로벌 PG 웹훅 멱등성',
+      add2: 'RBAC 권한 격리 · 비식별 마스킹 & AES-256 필드 암호화',
+      add3: '낙관적 CAS 동시성 잠금 & 실시간 관제 대시보드/경보',
+      add4: '멀티테넌트 화이트라벨 도메인 & 무중단 클라우드 배포 인계',
+      compPrevTitle: '자동 생성된 48시간 시안 의뢰 브리프',
+      compTimeline: 'D+2(48h) 작동 시안 → 3~5주 완제품 턴키',
+      copyComposer: '브리프 클립보드 복사',
+      applyComposer: '이 스펙으로 48시간 작동 시안 신청하기 →',
+      footerCopy: 'THE LUXURY LORD (TLL HOUSE) · 100% 원격 · 1인 단독 총괄 풀스택 엔터프라이즈 턴키 스튜디오 (V10_40CUTS)',
+      ftApply: '본진 48시간 외주 수주 데스크 ↗',
+      ftOutwork: 'Outwork 68+ 무료 진단 허브 ↗',
+      ftWl: '에이전시 B2B2C 화이트라벨 포털 ↗',
+      ftClub: '실무 자동화 구독 클럽 ↗',
+      closeModal: '닫기 ✕',
+      copyModal: 'RFP / 제안 첨부용 4단 스펙 요약 복사',
+      modalApply: '이 아키텍처로 48시간 작동 시안 신청 →',
+      toastCopied: '클립보드에 기술 브리프가 복사되었습니다.'
+    },
+    en: {
+      mastKicker: 'ENTERPRISE TURNKEY ARCHITECTURE HUB · V10_40CUTS',
+      mastTitle: 'THE LUXURY LORD — 10 Enterprise Turnkey Product Showcase',
+      navComposer: '48h Prototype Scope Builder',
+      navOutwork: 'Outwork 68+ Free Diagnostic Hub ↗',
+      mastCta: 'Request 48h Working Prototype →',
+      b1: '100% Remote · Single Point of Contact · Solo Full-Stack Turnkey',
+      b2: '10 Production Suites × 4 Verified Views (40 Cuts · 97~98/100 PASS)',
+      b3: 'Executive Deal-Room for B2B Direct · Contra · Upwork · Enterprise',
+      heroTitle: 'Zero Agency Bloat or Handoff Friction — Architected End-to-End by One Solo Full-Stack Engineer, Proven With a Working Prototype in 48 Hours.',
+      heroLead: 'Explore 10 production-grade enterprise suites across Cloud ERP, Hybrid RAG/K8s, Fintech Vector Studio, Commerce Crawlers, Ad-Law Compliance, Multi-Tenant SaaS Billing, Industrial IoT, Healthcare Booking/Billing, 3PL WMS, and EdTech LMS—complete with live telemetry views and 4-stage engineering specs.',
+      heroPrimaryCta: 'Request Free 48-Hour Working Prototype →',
+      heroWlCta: 'Agency B2B2C White-Label Partner Portal ↗',
+      guarTitle: 'V10_40CUTS Engineering Verification Telemetry',
+      gk1Lbl: 'Verified Product Suites', gk1Val: '10 Suites · 40 Cuts', gk1Sub: '1600×900 Zero-Scroll UI',
+      gk2Lbl: 'Execution & Ownership', gk2Val: '100% Solo Turnkey', gk2Sub: '100% Remote · Direct Architect',
+      gk3Lbl: 'Pre-Contract Prototype SLA', gk3Val: '48-Hour Prototype', gk3Sub: 'Working App Before Kickoff',
+      gk4Lbl: 'Ledger & Runtime Integrity', gk4Val: '₩0 Drift · 0 Errors', gk4Sub: 'Double-Entry & Atomic CAS Lock',
+      fltAll: 'All Domains (10)',
+      fltFintech: 'Fintech · Billing · ERP (3)',
+      fltAi: 'AI RAG · Cloud · Smart Factory (2)',
+      fltCommerce: 'Commerce · AdTech · 3PL WMS (3)',
+      fltHealth: 'Healthcare · EdTech LMS (2)',
+      searchPh: 'Filter by domain, stack (RAG, CAS, EDI, HLS, Ledger)...',
+      resetBtn: 'Reset',
+      countTpl: (n) => `Showing ${n} Enterprise Turnkey Suites (${n * 4} verified screen architectures)`,
+      inspectBtn: 'Inspect 4-Stage Spec & 4 Cuts',
+      applyCardBtn: 'Request 48h Prototype →',
+      roleBadge: '100% Remote · Solo Full-Stack Turnkey · 100% Ownership',
+      compTitle: 'Interactive 48-Hour Prototype & Solo-Turnkey Scope Builder',
+      compSub: 'Select a reference product architecture and enterprise modules to auto-compose a technical brief ready for B2B direct submission, Contra, or Upwork.',
+      compLblBase: '1. Select Base Reference Architecture (10 Suites)',
+      compLblAddons: '2. Select Enterprise Core Modules',
+      add1: 'Integer Double-Entry Settlement Ledger & Idempotent Dual-PG Webhooks',
+      add2: 'RBAC Access Isolation · PII Masking & AES-256 Envelope Encryption',
+      add3: 'Optimistic CAS Concurrency Locks & Real-Time Telemetry Alerts',
+      add4: 'Multi-Tenant White-Label Custom Domain & Zero-Downtime Cloud CI/CD',
+      compPrevTitle: 'Auto-Generated 48-Hour Prototype Technical Brief',
+      compTimeline: 'D+2 (48h) Working Prototype → 3~5 Weeks Full Turnkey',
+      copyComposer: 'Copy Technical Brief',
+      applyComposer: 'Request 48-Hour Working Prototype With This Scope →',
+      footerCopy: 'THE LUXURY LORD (TLL HOUSE) · 100% Remote · Solo Full-Stack Enterprise Turnkey Studio (V10_40CUTS)',
+      ftApply: '48h Enterprise Outsource Desk ↗',
+      ftOutwork: 'Outwork 68+ Free Diagnostic Hub ↗',
+      ftWl: 'Agency B2B2C White-Label Portal ↗',
+      ftClub: 'Automation Subscription Club ↗',
+      closeModal: 'Close ✕',
+      copyModal: 'Copy 4-Stage RFP Engineering Summary',
+      modalApply: 'Request 48h Working Prototype With This Stack →',
+      toastCopied: 'Technical brief copied to clipboard.'
+    }
+  };
+
+  const state = {
+    lang: 'ko',
+    sector: 'all',
+    query: '',
+    cardCutIdx: {},
+    modalSlug: PRODUCTS[0].slug,
+    modalCutIdx: 0,
+    composerSlug: PRODUCTS[0].slug
+  };
+  PRODUCTS.forEach((p) => { state.cardCutIdx[p.slug] = 0; });
+
+  // Detect ?lang=en on initial load
+  try {
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('lang') === 'en') state.lang = 'en';
+  } catch (e) {}
+
+  function buildApplyUrl(refSlug) {
+    const base = 'https://tllhouse.com/apply/?kind=outsource&mode=48h';
+    const langPart = state.lang === 'en' ? '&lang=en' : '';
+    const refPart = refSlug ? '&ref=' + encodeURIComponent(refSlug) : '';
+    return base + langPart + refPart;
+  }
+
+  function showToast(msg) {
+    const el = document.getElementById('toast-msg');
+    el.textContent = msg;
+    el.classList.add('show');
+    if (window.__toastTimer) clearTimeout(window.__toastTimer);
+    window.__toastTimer = setTimeout(() => el.classList.remove('show'), 2200);
+  }
+
+  function copyTextSafe(text) {
+    const done = () => showToast(UI_COPY[state.lang].toastCopied);
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done).catch(() => fallbackCopy(text, done));
+    } else {
+      fallbackCopy(text, done);
+    }
+  }
+
+  function fallbackCopy(text, cb) {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch (e) {}
+    document.body.removeChild(ta);
+    cb();
+  }
+
+  // High-Key Architectural Telemetry Renderer for any Product × Cut (0..3)
+  function drawCutTelemetry(canvas, prod, cutIdx) {
+    if (!canvas) return;
+    const ctx = canvas.getContext('2d');
+    const W = canvas.width;
+    const H = canvas.height;
+    ctx.clearRect(0, 0, W, H);
+
+    // High-key editorial wireframe backdrop
+    ctx.fillStyle = '#ffffff';
+    ctx.fillRect(0, 0, W, H);
+
+    // Subtle dot grid
+    ctx.fillStyle = '#e2e8f0';
+    for (let x = 18; x < W; x += 22) {
+      for (let y = 16; y < H; y += 22) {
+        ctx.fillRect(x, y, 1.5, 1.5);
+      }
+    }
+
+    // Left Mini Sidebar Frame
+    ctx.fillStyle = '#f1f5f9';
+    ctx.fillRect(0, 0, 128, H);
+    ctx.strokeStyle = '#cbd5e1';
+    ctx.lineWidth = 1;
+    ctx.beginPath(); ctx.moveTo(128, 0); ctx.lineTo(128, H); ctx.stroke();
+
+    ctx.fillStyle = prod.accent;
+    ctx.fillRect(12, 12, 22, 22);
+    ctx.fillStyle = '#ffffff';
+    ctx.font = 'bold 10px monospace';
+    ctx.fillText(prod.num, 17, 27);
+
+    ctx.fillStyle = '#0f172a';
+    ctx.font = 'bold 10px sans-serif';
+    ctx.fillText('SUITE ' + prod.num, 40, 21);
+    ctx.fillStyle = '#64748b';
+    ctx.font = '9px monospace';
+    ctx.fillText('CUT 0' + cutIdx + ' / 03', 40, 32);
+
+    for (let i = 0; i < 4; i++) {
+      const y = 48 + i * 24;
+      ctx.fillStyle = i === cutIdx ? prod.accent : '#ffffff';
+      ctx.fillRect(10, y, 108, 19);
+      ctx.strokeStyle = i === cutIdx ? prod.accent : '#cbd5e1';
+      ctx.strokeRect(10, y, 108, 19);
+      ctx.fillStyle = i === cutIdx ? '#ffffff' : '#475569';
+      ctx.font = 'bold 9.5px monospace';
+      ctx.fillText('0' + i + (i === 0 ? ' · OVERVIEW' : ' · MODULE ' + i), 17, y + 13);
+    }
+
+    const loc = prod[state.lang];
+    // Top KPI Strip inside preview
+    const kpiW = (W - 156) / 3;
+    loc.kpis.forEach((k, idx) => {
+      const kx = 140 + idx * (kpiW + 6);
+      ctx.fillStyle = '#f8fafc';
+      ctx.fillRect(kx, 10, kpiW - 4, 42);
+      ctx.strokeStyle = '#cbd5e1';
+      ctx.strokeRect(kx, 10, kpiW - 4, 42);
+      ctx.fillStyle = '#64748b';
+      ctx.font = '9.5px sans-serif';
+      ctx.fillText(k.lbl.slice(0, 18), kx + 8, 24);
+      ctx.fillStyle = '#0f172a';
+      ctx.font = 'bold 11.5px monospace';
+      ctx.fillText(k.val, kx + 8, 42);
+    });
+
+    // Dynamic Cut Visualization Area (y: 62 .. H-10)
+    const vx = 140, vy = 62, vw = W - 152, vh = H - 72;
+    ctx.fillStyle = '#ffffff';
+    ctx.fillRect(vx, vy, vw, vh);
+    ctx.strokeStyle = '#cbd5e1';
+    ctx.strokeRect(vx, vy, vw, vh);
+
+    const series = prod.chartSeries.map((v, i) => {
+      const shift = ((cutIdx * 7 + i * 3) % 9) - 3;
+      return Math.max(55, Math.min(99, v + shift));
+    });
+
+    if (cutIdx === 0 || cutIdx === 2) {
+      // Bar + Trend Hybrid Telemetry
+      const plotW = vw * 0.62;
+      const step = (plotW - 24) / series.length;
+      series.forEach((val, idx) => {
+        const bx = vx + 16 + idx * step;
+        const bh = ((val / 100) * (vh - 34));
+        const by = vy + vh - 16 - bh;
+        ctx.fillStyle = idx === series.length - 1 ? prod.accent : 'rgba(29, 78, 216, 0.18)';
+        ctx.fillRect(bx, by, step * 0.58, bh);
+        ctx.fillStyle = '#334155';
+        ctx.font = '9px monospace';
+        ctx.fillText(val + '%', bx, by - 3);
+      });
+
+      // Right invariant ledger summary box
+      const rx = vx + plotW + 10;
+      const rw = vw - plotW - 20;
+      ctx.fillStyle = '#ecfdf5';
+      ctx.fillRect(rx, vy + 10, rw, vh - 20);
+      ctx.strokeStyle = '#a7f3d0';
+      ctx.strokeRect(rx, vy + 10, rw, vh - 20);
+      ctx.fillStyle = '#047857';
+      ctx.font = 'bold 10px monospace';
+      ctx.fillText('INVARIANT VERIFIED', rx + 10, vy + 28);
+      ctx.fillStyle = '#0f172a';
+      ctx.font = 'bold 10.5px sans-serif';
+      ctx.fillText(prod.stack[1].slice(0, 24), rx + 10, vy + 47);
+      ctx.fillStyle = '#475569';
+      ctx.font = '9.5px monospace';
+      ctx.fillText('SCORE: ' + prod.score + '/100 PASS', rx + 10, vy + 66);
+      ctx.fillText('CONSOLE ERR: 0', rx + 10, vy + 82);
+    } else {
+      // State-Machine / Double-Entry Table & Signal Curve
+      const rows = [
+        ['STATE-LOCK #01', prod.stack[1].slice(0, 26), 'VERIFIED'],
+        ['PIPELINE #02', prod.stack[2].slice(0, 26), '0ms DRIFT'],
+        ['LEDGER #03', prod.stack[4] ? prod.stack[4].slice(0, 26) : 'Double-Entry Ledger', 'BALANCED']
+      ];
+      rows.forEach((r, ri) => {
+        const ry = vy + 10 + ri * ((vh - 20) / 3);
+        const rh = (vh - 28) / 3;
+        ctx.fillStyle = ri % 2 === 0 ? '#f8fafc' : '#ffffff';
+        ctx.fillRect(vx + 10, ry, vw - 20, rh);
+        ctx.strokeStyle = '#e2e8f0';
+        ctx.strokeRect(vx + 10, ry, vw - 20, rh);
+
+        ctx.fillStyle = prod.accent;
+        ctx.font = 'bold 9.5px monospace';
+        ctx.fillText(r[0], vx + 18, ry + rh * 0.64);
+
+        ctx.fillStyle = '#0f172a';
+        ctx.font = '10px sans-serif';
+        ctx.fillText(r[1], vx + 122, ry + rh * 0.64);
+
+        ctx.fillStyle = '#047857';
+        ctx.font = 'bold 9.5px monospace';
+        ctx.fillText('● ' + r[2], vx + vw - 98, ry + rh * 0.64);
+      });
+    }
+  }
+
+  function getFilteredProducts() {
+    const q = state.query.trim().toLowerCase();
+    return PRODUCTS.filter((p) => {
+      if (state.sector !== 'all' && p.sector !== state.sector) return false;
+      if (!q) return true;
+      const hay = [
+        p.slug,
+        p.codeName,
+        p.stack.join(' '),
+        p.ko.title,
+        p.ko.summary,
+        p.en.title,
+        p.en.summary,
+        p.ko.kpis.map((k) => k.lbl + ' ' + k.val).join(' '),
+        p.en.kpis.map((k) => k.lbl + ' ' + k.val).join(' ')
+      ].join(' ').toLowerCase();
+      return hay.includes(q);
+    });
+  }
+
+  function renderGrid() {
+    const c = UI_COPY[state.lang];
+    const list = getFilteredProducts();
+    document.getElementById('result-count-label').textContent = c.countTpl(list.length);
+
+    const grid = document.getElementById('product-grid');
+    grid.innerHTML = '';
+
+    if (list.length === 0) {
+      const empty = document.createElement('div');
+      empty.className = 'prod-card';
+      empty.style.gridColumn = '1 / -1';
+      empty.style.textAlign = 'center';
+      empty.innerHTML = `<div style="padding:22px 0;color:var(--muted);font-weight:700">${
+        state.lang === 'ko'
+          ? '조건에 일치하는 프로덕트가 없습니다. 필터 초기화를 눌러 전체 10종을 확인하세요.'
+          : 'No matching suites found. Click Reset to view all 10 turnkey suites.'
+      }</div>`;
+      grid.appendChild(empty);
+      return;
+    }
+
+    list.forEach((p) => {
+      const loc = p[state.lang];
+      const cutIdx = state.cardCutIdx[p.slug] || 0;
+      const card = document.createElement('article');
+      card.className = 'prod-card';
+      card.dataset.slug = p.slug;
+
+      const cutBtnsHtml = [0, 1, 2, 3].map((idx) =>
+        `<button type="button" class="cut-tab-btn ${idx === cutIdx ? 'active' : ''}" data-action="switch-card-cut" data-slug="${p.slug}" data-cut="${idx}">CUT 0${idx}</button>`
+      ).join('');
+
+      const kpisHtml = loc.kpis.map((k) =>
+        `<div class="card-kpi"><span>${k.lbl}</span><strong>${k.val}</strong></div>`
+      ).join('');
+
+      const stackHtml = p.stack.map((s) => `<span class="stack-chip">${s}</span>`).join('');
+
+      card.innerHTML = `
+        <div>
+          <div class="card-top-meta">
+            <span class="suite-num">SUITE ${p.num} · ${p.slug}</span>
+            <span class="audit-pill">${p.score}/100 PASS · ${(p.htmlBytes / 1024).toFixed(1)}KB · ${p.specChars.toLocaleString()}자</span>
+          </div>
+          <h2 class="prod-title">${loc.title}</h2>
+          <div class="prod-code">${p.codeName} · ${c.roleBadge}</div>
+          <p class="prod-summary">${loc.summary}</p>
+        </div>
+
+        <div class="preview-stage">
+          <div class="cut-tabs">${cutBtnsHtml}</div>
+          <div class="cut-canvas-wrap">
+            <canvas class="cut-canvas" id="canvas-${p.slug}" width="580" height="168"></canvas>
+          </div>
+          <div class="cut-caption">
+            <span>${loc.cuts[cutIdx]}</span>
+            <span style="font-family:var(--font-mono);font-size:10.5px;color:var(--emerald)">1600×900</span>
+          </div>
+        </div>
+
+        <div class="card-kpi-row">${kpisHtml}</div>
+        <div class="stack-list">${stackHtml}</div>
+
+        <div class="card-actions">
+          <button type="button" class="btn-secondary" data-action="open-modal" data-slug="${p.slug}">${c.inspectBtn}</button>
+          <a href="${buildApplyUrl(p.slug)}" target="_blank" rel="noopener" class="btn-primary">${c.applyCardBtn}</a>
+        </div>
+      `;
+
+      grid.appendChild(card);
+      drawCutTelemetry(document.getElementById('canvas-' + p.slug), p, cutIdx);
+    });
+  }
+
+  function renderComposer() {
+    const sel = document.getElementById('comp-base-select');
+    const current = state.composerSlug || PRODUCTS[0].slug;
+    sel.innerHTML = PRODUCTS.map((p) =>
+      `<option value="${p.slug}" ${p.slug === current ? 'selected' : ''}>[SUITE ${p.num}] ${p[state.lang].title}</option>`
+    ).join('');
+
+    updateComposerBrief();
+  }
+
+  function updateComposerBrief() {
+    const prod = PRODUCTS.find((x) => x.slug === state.composerSlug) || PRODUCTS[0];
+    const loc = prod[state.lang];
+    const checked = Array.from(document.querySelectorAll('#addon-checkbox-group input:checked')).map((el) => el.parentElement.querySelector('span').textContent.trim());
+
+    const brief = state.lang === 'ko'
+      ? `[48시간 작동 시안 & 100% 원격 1인 단독 턴키 구축 의뢰]\n• 기준 레퍼런스: SUITE ${prod.num} (${prod.slug})\n  - ${loc.title}\n• 결합 코어 모듈 (${checked.length}종):\n${checked.map((m) => '  - ' + m).join('\n')}\n• 희망 납품 방식: 100% 원격 · 의사소통 단일 창구 · 1인 단독 총괄 턴키 (계약 전 48시간 작동 시안 선검증)`
+      : `[48-Hour Working Prototype & 100% Remote Solo-Turnkey Inquiry]\n• Reference Architecture: SUITE ${prod.num} (${prod.slug})\n  - ${loc.title}\n• Selected Enterprise Modules (${checked.length}):\n${checked.map((m) => '  - ' + m).join('\n')}\n• Delivery Model: 100% Remote · Single Point of Contact · Solo Full-Stack Turnkey (48h Working Prototype First)`;
+
+    document.getElementById('comp-brief-output').textContent = brief;
+    document.getElementById('btn-apply-composer').href = buildApplyUrl(prod.slug);
+  }
+
+  function openSpecModal(slug) {
+    state.modalSlug = slug;
+    state.modalCutIdx = state.cardCutIdx[slug] || 0;
+    renderModalContent();
+    document.getElementById('spec-modal').classList.add('open');
+  }
+
+  function renderModalContent() {
+    const prod = PRODUCTS.find((x) => x.slug === state.modalSlug) || PRODUCTS[0];
+    const loc = prod[state.lang];
+    const c = UI_COPY[state.lang];
+
+    document.getElementById('modal-suite-num').textContent = `SUITE ${prod.num} · ${prod.slug}`;
+    document.getElementById('modal-audit-pill').textContent = `${prod.score}/100 PASS · 4 CUTS (1600×900)`;
+    document.getElementById('modal-pos-pill').textContent = c.roleBadge;
+    document.getElementById('modal-title').textContent = loc.title;
+    document.getElementById('modal-code').textContent = `${prod.codeName} · ${prod.stack.join(' · ')}`;
+
+    const tabsEl = document.getElementById('modal-cut-tabs');
+    tabsEl.innerHTML = [0, 1, 2, 3].map((idx) =>
+      `<button type="button" class="cut-tab-btn ${idx === state.modalCutIdx ? 'active' : ''}" data-modal-cut="${idx}">CUT 0${idx}</button>`
+    ).join('');
+
+    document.getElementById('modal-cut-caption').textContent = loc.cuts[state.modalCutIdx];
+    drawCutTelemetry(document.getElementById('modal-cut-canvas'), prod, state.modalCutIdx);
+
+    const stagesGrid = document.getElementById('modal-stages-grid');
+    stagesGrid.innerHTML = loc.stages.map((st) =>
+      `<div class="stage-box"><h4>${st[0]}</h4><p>${st[1]}</p></div>`
+    ).join('');
+
+    document.getElementById('modal-apply-link').href = buildApplyUrl(prod.slug);
+    document.getElementById('modal-apply-link').textContent = c.modalApply;
+  }
+
+  function applyLanguage() {
+    const c = UI_COPY[state.lang];
+    document.documentElement.lang = state.lang;
+    document.getElementById('btn-lang-ko').classList.toggle('active', state.lang === 'ko');
+    document.getElementById('btn-lang-en').classList.toggle('active', state.lang === 'en');
+
+    document.getElementById('mast-kicker').textContent = c.mastKicker;
+    document.getElementById('mast-title').textContent = c.mastTitle;
+    document.getElementById('nav-composer-link').textContent = c.navComposer;
+    document.getElementById('nav-outwork-link').textContent = c.navOutwork;
+    document.getElementById('nav-outwork-link').href = state.lang === 'en' ? 'https://outwork.tllhouse.com/?lang=en' : 'https://outwork.tllhouse.com/';
+    document.getElementById('ft-outwork').href = state.lang === 'en' ? 'https://outwork.tllhouse.com/?lang=en' : 'https://outwork.tllhouse.com/';
+    document.getElementById('nav-edgekits-link').textContent = state.lang === 'en' ? 'TLL Edge Code Kits ↗' : 'TLL 엣지 코드킷 ↗';
+    document.getElementById('ft-edgekits').textContent = state.lang === 'en' ? 'Dual-PG & GEO Edge Starter Kits ↗' : 'TLL 듀얼 PG·GEO 엣지 코드킷 ↗';
+    document.getElementById('nav-cap-print-link').textContent = state.lang === 'en' ? '1p Capability Print ↗' : '1p 역량서 인쇄·열람 ↗';
+    document.getElementById('nav-cap-print-link').href = state.lang === 'en' ? './capability-brief.html?lang=en' : './capability-brief.html';
+    document.getElementById('hero-print-brief').textContent = state.lang === 'en' ? 'Open A4 1p Print View ↗' : 'A4 1p 인쇄 뷰 열기 ↗';
+    document.getElementById('hero-print-brief').href = state.lang === 'en' ? './capability-brief.html?lang=en' : './capability-brief.html';
+    document.getElementById('ft-cap-print').textContent = state.lang === 'en' ? '1p Capability Print View ↗' : '1p 한/영 역량 브리프 인쇄 뷰 ↗';
+    document.getElementById('ft-cap-print').href = state.lang === 'en' ? './capability-brief.html?lang=en' : './capability-brief.html';
+    const topPdfBtn = document.getElementById('nav-cap-pdf-btn');
+    topPdfBtn.textContent = state.lang === 'en' ? 'EN 1p PDF ⬇' : 'KO 1p PDF ⬇';
+    topPdfBtn.href = state.lang === 'en' ? './assets/TLL_ENTERPRISE_1PAGE_CAPABILITY_EN.pdf' : './assets/TLL_ENTERPRISE_1PAGE_CAPABILITY_KO.pdf';
+    topPdfBtn.setAttribute('download', state.lang === 'en' ? 'TLL_ENTERPRISE_1PAGE_CAPABILITY_EN.pdf' : 'TLL_ENTERPRISE_1PAGE_CAPABILITY_KO.pdf');
+    document.getElementById('mast-cta-btn').textContent = c.mastCta;
+    document.getElementById('mast-cta-btn').href = buildApplyUrl('');
+
+    document.getElementById('hero-badge-1').textContent = c.b1;
+    document.getElementById('hero-badge-2').textContent = c.b2;
+    document.getElementById('hero-badge-3').textContent = c.b3;
+    document.getElementById('hero-title').textContent = c.heroTitle;
+    document.getElementById('hero-lead').textContent = c.heroLead;
+    document.getElementById('hero-primary-cta').textContent = c.heroPrimaryCta;
+    document.getElementById('hero-primary-cta').href = buildApplyUrl('');
+    document.getElementById('hero-wl-cta').textContent = c.heroWlCta;
+
+    document.getElementById('guar-title').textContent = c.guarTitle;
+    document.getElementById('gk1-lbl').textContent = c.gk1Lbl;
+    document.getElementById('gk1-val').textContent = c.gk1Val;
+    document.getElementById('gk1-sub').textContent = c.gk1Sub;
+    document.getElementById('gk2-lbl').textContent = c.gk2Lbl;
+    document.getElementById('gk2-val').textContent = c.gk2Val;
+    document.getElementById('gk2-sub').textContent = c.gk2Sub;
+    document.getElementById('gk3-lbl').textContent = c.gk3Lbl;
+    document.getElementById('gk3-val').textContent = c.gk3Val;
+    document.getElementById('gk3-sub').textContent = c.gk3Sub;
+    document.getElementById('gk4-lbl').textContent = c.gk4Lbl;
+    document.getElementById('gk4-val').textContent = c.gk4Val;
+    document.getElementById('gk4-sub').textContent = c.gk4Sub;
+
+    document.getElementById('flt-all').textContent = c.fltAll;
+    document.getElementById('flt-fintech').textContent = c.fltFintech;
+    document.getElementById('flt-ai').textContent = c.fltAi;
+    document.getElementById('flt-commerce').textContent = c.fltCommerce;
+    document.getElementById('flt-health').textContent = c.fltHealth;
+    document.getElementById('search-input').placeholder = c.searchPh;
+    document.getElementById('btn-reset-filter').textContent = c.resetBtn;
+
+    document.getElementById('comp-title').textContent = c.compTitle;
+    document.getElementById('comp-sub').textContent = c.compSub;
+    document.getElementById('comp-lbl-base').textContent = c.compLblBase;
+    document.getElementById('comp-lbl-addons').textContent = c.compLblAddons;
+    document.getElementById('add-1-txt').textContent = c.add1;
+    document.getElementById('add-2-txt').textContent = c.add2;
+    document.getElementById('add-3-txt').textContent = c.add3;
+    document.getElementById('add-4-txt').textContent = c.add4;
+    document.getElementById('comp-preview-title').textContent = c.compPrevTitle;
+    document.getElementById('comp-timeline-badge').textContent = c.compTimeline;
+    document.getElementById('btn-copy-composer').textContent = c.copyComposer;
+    document.getElementById('btn-apply-composer').textContent = c.applyComposer;
+
+    document.getElementById('footer-copy').textContent = c.footerCopy;
+    document.getElementById('ft-apply').textContent = c.ftApply;
+    document.getElementById('ft-apply').href = buildApplyUrl('');
+    document.getElementById('ft-outwork').textContent = c.ftOutwork;
+    document.getElementById('ft-whitelabel').textContent = c.ftWl;
+    document.getElementById('ft-club').textContent = c.ftClub;
+
+    document.getElementById('btn-close-modal').textContent = c.closeModal;
+    document.getElementById('btn-copy-modal-spec').textContent = c.copyModal;
+
+    renderGrid();
+    renderComposer();
+    if (document.getElementById('spec-modal').classList.contains('open')) {
+      renderModalContent();
+    }
+  }
+
+  // Wire listeners
+  document.getElementById('btn-lang-ko').addEventListener('click', () => {
+    state.lang = 'ko';
+    applyLanguage();
+  });
+  document.getElementById('btn-lang-en').addEventListener('click', () => {
+    state.lang = 'en';
+    applyLanguage();
+  });
+
+  document.getElementById('sector-filter-bar').addEventListener('click', (e) => {
+    const btn = e.target.closest('button[data-sector]');
+    if (!btn) return;
+    state.sector = btn.dataset.sector;
+    document.querySelectorAll('#sector-filter-bar .filter-btn').forEach((b) => {
+      b.classList.toggle('active', b.dataset.sector === state.sector);
+    });
+    renderGrid();
+  });
+
+  document.getElementById('search-input').addEventListener('input', (e) => {
+    state.query = e.target.value;
+    renderGrid();
+  });
+
+  document.getElementById('btn-reset-filter').addEventListener('click', () => {
+    state.sector = 'all';
+    state.query = '';
+    document.getElementById('search-input').value = '';
+    document.querySelectorAll('#sector-filter-bar .filter-btn').forEach((b) => {
+      b.classList.toggle('active', b.dataset.sector === 'all');
+    });
+    renderGrid();
+  });
+
+  document.getElementById('product-grid').addEventListener('click', (e) => {
+    const cutBtn = e.target.closest('button[data-action="switch-card-cut"]');
+    if (cutBtn) {
+      const slug = cutBtn.dataset.slug;
+      const idx = Number(cutBtn.dataset.cut);
+      state.cardCutIdx[slug] = idx;
+      renderGrid();
+      return;
+    }
+    const modalBtn = e.target.closest('button[data-action="open-modal"]');
+    if (modalBtn) {
+      openSpecModal(modalBtn.dataset.slug);
+    }
+  });
+
+  document.getElementById('comp-base-select').addEventListener('change', (e) => {
+    state.composerSlug = e.target.value;
+    updateComposerBrief();
+  });
+
+  document.getElementById('addon-checkbox-group').addEventListener('change', updateComposerBrief);
+
+  document.getElementById('btn-copy-composer').addEventListener('click', () => {
+    copyTextSafe(document.getElementById('comp-brief-output').textContent);
+  });
+
+  document.getElementById('btn-close-modal').addEventListener('click', () => {
+    document.getElementById('spec-modal').classList.remove('open');
+  });
+
+  document.getElementById('spec-modal').addEventListener('click', (e) => {
+    if (e.target.id === 'spec-modal') {
+      document.getElementById('spec-modal').classList.remove('open');
+    }
+  });
+
+  document.getElementById('modal-cut-tabs').addEventListener('click', (e) => {
+    const btn = e.target.closest('button[data-modal-cut]');
+    if (!btn) return;
+    state.modalCutIdx = Number(btn.dataset.modalCut);
+    renderModalContent();
+  });
+
+  document.getElementById('btn-copy-modal-spec').addEventListener('click', () => {
+    const prod = PRODUCTS.find((x) => x.slug === state.modalSlug) || PRODUCTS[0];
+    const loc = prod[state.lang];
+    const summary = [
+      `[SUITE ${prod.num}] ${loc.title} (${prod.codeName})`,
+      `• Stack: ${prod.stack.join(' · ')}`,
+      ...loc.stages.map((s) => `• ${s[0]}: ${s[1]}`),
+      `• 48h Prototype Apply: ${buildApplyUrl(prod.slug)}`
+    ].join('\n');
+    copyTextSafe(summary);
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      document.getElementById('spec-modal').classList.remove('open');
+    }
+  });
+
+  applyLanguage();
+</script>
+</body>
+</html>
